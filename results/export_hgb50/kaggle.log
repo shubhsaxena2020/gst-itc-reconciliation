@@ -1,0 +1,11 @@
+[{"stream_name":"stdout","time":1.01218652,"data":"installing: ['rapidfuzz']\n"}
+,{"stream_name":"stdout","time":10.800666191,"data":"sklearn 1.6.1\n"}
+,{"stream_name":"stdout","time":290.705983671,"data":"EXPORT DONE {\"family\": \"hgb\", \"params\": {\"learning_rate\": 0.13453623138897747, \"max_leaf_nodes\": 22, \"l2_regularization\": 0.001967588408486994, \"min_samples_leaf\": 88}, \"thresholds\": {\"0.01\": 0.49809361013960923, \"0.005\": 0.49809361013960923, \"0.001\": 0.9813067207298595}, \"verify\": {\"cases\": {\"base\": 950600, \"n\": 3, \"noise\": \"high\"}, \"raw_sum\": 1021.638099, \"cleared\": 1016, \"automation\": 0.8389760528488852, \"fcr\": 0.0, \"decisions_sha256\": \"ca750adfd58aa318dfa413289dbe78ce30722bc4b49410d779a5cb97d6bdd23c\"}}\n"}
+,{"stream_name":"stdout","time":291.155769914,"data":"export exit 0\n"}
+,{"stream_name":"stderr","time":293.957498057,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":293.957535793,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":294.26061782,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":294.260645149,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":295.265397659,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":296.41405825,"data":"[NbConvertApp] Writing 438664 bytes to __results__.html\n"}
+]

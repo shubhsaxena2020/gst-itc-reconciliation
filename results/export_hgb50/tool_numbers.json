@@ -1,0 +1,30 @@
+ "demo": {
+  "n": 524,
+  "cleared": 433,
+  "wrong": 0,
+  "discrepancies": 74,
+  "discrepancies_referred": 74
+ },
+ "fixtures": {
+  "tally_v4json": {
+   "n": 116,
+   "cleared": 92,
+   "wrong": 0
+  },
+  "tally_v3json": {
+   "n": 116,
+   "cleared": 92,
+   "wrong": 0
+  },
+  "busy_excel": {
+   "n": 116,
+   "cleared": 92,
+   "wrong": 0
+  }
+ },
+ "external": {
+  "n": 3000,
+  "cleared": 2432,
+  "false": 0
+ }
+}

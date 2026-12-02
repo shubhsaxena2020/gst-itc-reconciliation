@@ -1,0 +1,789 @@
+{
+ "seed": 50,
+ "cfg": {
+  "trials": 12,
+  "wide_trials": 24,
+  "folds": 3,
+  "n_tr": 50,
+  "n_more": 100,
+  "n_ca": 20,
+  "n_te": 20,
+  "n_gr": 10,
+  "noise": "high",
+  "base": 9000000,
+  "disc_scale": 1.0
+ },
+ "families": {
+  "wide50": {
+   "params": {
+    "learning_rate": 0.05350884318301765,
+    "max_leaf_nodes": 21,
+    "l2_regularization": 0.00396239914417449,
+    "min_samples_leaf": 22,
+    "max_features": 0.32831230435732295,
+    "max_depth": 4,
+    "max_iter": 932,
+    "n_iter_no_change": 26,
+    "validation_fraction": 0.1328750233889307
+   },
+   "cv_logloss": 0.002872770826736147,
+   "trials": [
+    {
+     "params": {
+      "max_depth": "none",
+      "learning_rate": 0.19842858061007468,
+      "max_leaf_nodes": 28,
+      "l2_regularization": 1.2234211365581986,
+      "min_samples_leaf": 117,
+      "max_features": 0.5170065440797325,
+      "max_iter": 477,
+      "n_iter_no_change": 14,
+      "validation_fraction": 0.12182002847442325
+     },
+     "value": 0.0032110893695970048
+    },
+    {
+     "params": {
+      "max_depth": "none",
+      "learning_rate": 0.09453727101811325,
+      "max_leaf_nodes": 27,
+      "l2_regularization": 0.10684064363380219,
+      "min_samples_leaf": 83,
+      "max_features": 0.9496006494715867,
+      "max_iter": 657,
+      "n_iter_no_change": 22,
+      "validation_fraction": 0.1078388036659764
+     },
+     "value": 0.0031659356119699378
+    },
+    {
+     "params": {
+      "max_depth": "8",
+      "learning_rate": 0.10354346711914961,
+      "max_leaf_nodes": 48,
+      "l2_regularization": 0.0703057272612993,
+      "min_samples_leaf": 141,
+      "max_features": 0.5844941703385652,
+      "max_iter": 747,
+      "n_iter_no_change": 21,
+      "validation_fraction": 0.18981477679941733
+     },
+     "value": 0.003044408107659779
+    },
+    {
+     "params": {
+      "max_depth": "4",
+      "learning_rate": 0.16554200647528328,
+      "max_leaf_nodes": 51,
+      "l2_regularization": 0.7998363055379666,
+      "min_samples_leaf": 27,
+      "max_features": 0.941415914547038,
+      "max_iter": 510,
+      "n_iter_no_change": 12,
+      "validation_fraction": 0.19250971220837715
+     },
+     "value": 0.0030285271952753983
+    },
+    {
+     "params": {
+      "max_depth": "4",
+      "learning_rate": 0.09139163389657397,
+      "max_leaf_nodes": 33,
+      "l2_regularization": 0.0019669321061154808,
+      "min_samples_leaf": 29,
+      "max_features": 0.37861502854691587,
+      "max_iter": 582,
+      "n_iter_no_change": 19,
+      "validation_fraction": 0.24371065736553474
+     },
+     "value": 0.0029927708776335414
+    },
+    {
+     "params": {
+      "max_depth": "4",
+      "learning_rate": 0.09630805373015498,
+      "max_leaf_nodes": 62,
+      "l2_regularization": 0.008088101414159405,
+      "min_samples_leaf": 110,
+      "max_features": 0.8584320752442305,
+      "max_iter": 950,
+      "n_iter_no_change": 27,
+      "validation_fraction": 0.1632318710053344
+     },
+     "value": 0.002950484697209198
+    },
+    {
+     "params": {
+      "max_depth": "6",
+      "learning_rate": 0.02605247245118609,
+      "max_leaf_nodes": 56,
+      "l2_regularization": 1.9347645670765712,
+      "min_samples_leaf": 113,
+      "max_features": 0.8882409191021752,
+      "max_iter": 521,
+      "n_iter_no_change": 24,
+      "validation_fraction": 0.18394441678141393
+     },
+     "value": 0.003104596862986135
+    },
+    {
+     "params": {
+      "max_depth": "none",
+      "learning_rate": 0.061342271355435095,
+      "max_leaf_nodes": 34,
+      "l2_regularization": 4.675606247050935,
+      "min_samples_leaf": 47,
+      "max_features": 0.33478838030792846,
+      "max_iter": 570,
+      "n_iter_no_change": 15,
+      "validation_fraction": 0.17305652210015043
+     },
+     "value": 0.0031451521955590377
+    },
+    {
+     "params": {
+      "max_depth": "4",
+      "learning_rate": 0.18287950821010948,
+      "max_leaf_nodes": 47,
+      "l2_regularization": 0.23543599025682607,
+      "min_samples_leaf": 63,
+      "max_features": 0.7471183474811967,
+      "max_iter": 602,
+      "n_iter_no_change": 7,
+      "validation_fraction": 0.14457620003949723
+     },
+     "value": 0.002989322701260917
+    },
+    {
+     "params": {
+      "max_depth": "4",
+      "learning_rate": 0.046886970478028735,
+      "max_leaf_nodes": 6,
+      "l2_regularization": 0.0032294026951357386,
+      "min_samples_leaf": 35,
+      "max_features": 0.416521009618549,
+      "max_iter": 907,
+      "n_iter_no_change": 28,
+      "validation_fraction": 0.1353101467845642
+     },
+     "value": 0.002945334213666212
+    },
+    {
+     "params": {
+      "max_depth": "4",
+      "learning_rate": 0.026094316413420846,
+      "max_leaf_nodes": 61,
+      "l2_regularization": 0.001812271348813144,
+      "min_samples_leaf": 17,
+      "max_features": 0.42935821457645296,
+      "max_iter": 623,
+      "n_iter_no_change": 24,
+      "validation_fraction": 0.1799579447481711
+     },
+     "value": 0.003000979578320441
+    },
+    {
+     "params": {
+      "max_depth": "4",
+      "learning_rate": 0.16237216203666163,
+      "max_leaf_nodes": 39,
+      "l2_regularization": 0.002741454681761087,
+      "min_samples_leaf": 98,
+      "max_features": 0.8852405731282457,
+      "max_iter": 874,
+      "n_iter_no_change": 27,
+      "validation_fraction": 0.1633341702161902
+     },
+     "value": 0.0031076424787107007
+    },
+    {
+     "params": {
+      "max_depth": "4",
+      "learning_rate": 0.05350884318301765,
+      "max_leaf_nodes": 21,
+      "l2_regularization": 0.00396239914417449,
+      "min_samples_leaf": 22,
+      "max_features": 0.32831230435732295,
+      "max_iter": 932,
+      "n_iter_no_change": 26,
+      "validation_fraction": 0.1328750233889307
+     },
+     "value": 0.002872770826736147
+    },
+    {
+     "params": {
+      "max_depth": "4",
+      "learning_rate": 0.04332612443107792,
+      "max_leaf_nodes": 14,
+      "l2_regularization": 0.005813124045995788,
+      "min_samples_leaf": 57,
+      "max_features": 0.48699430643883374,
+      "max_iter": 980,
+      "n_iter_no_change": 22,
+      "validation_fraction": 0.14830240088972568
+     },
+     "value": 0.00294630052869973
+    },
+    {
+     "params": {
+      "max_depth": "4",
+      "learning_rate": 0.05312215218329067,
+      "max_leaf_nodes": 16,
+      "l2_regularization": 0.005371970776123413,
+      "min_samples_leaf": 32,
+      "max_features": 0.3032595144136514,
+      "max_iter": 996,
+      "n_iter_no_change": 27,
+      "validation_fraction": 0.10440563510815587
+     },
+     "value": 0.002882616656214473
+    },
+    {
+     "params": {
+      "max_depth": "4",
+      "learning_rate": 0.06113407468964868,
+      "max_leaf_nodes": 18,
+      "l2_regularization": 0.018019070133578584,
+      "min_samples_leaf": 43,
+      "max_features": 0.40938104561009936,
+      "max_iter": 729,
+      "n_iter_no_change": 30,
+      "validation_fraction": 0.1809659941471501
+     },
+     "value": 0.0029590635019448343
+    },
+    {
+     "params": {
+      "max_depth": "6",
+      "learning_rate": 0.03690521952678404,
+      "max_leaf_nodes": 16,
+      "l2_regularization": 0.06976833305826871,
+      "min_samples_leaf": 22,
+      "max_features": 0.30785288964506075,
+      "max_iter": 970,
+      "n_iter_no_change": 27,
+      "validation_fraction": 0.1165087544660945
+     },
+     "value": 0.0029057612363427043
+    },
+    {
+     "params": {
+      "max_depth": "4",
+      "learning_rate": 0.07511376527630335,
+      "max_leaf_nodes": 4,
+      "l2_regularization": 0.0072305427365501026,
+      "min_samples_leaf": 45,
+      "max_features": 0.39472866346726365,
+      "max_iter": 708,
+      "n_iter_no_change": 25,
+      "validation_fraction": 0.10684665916634278
+     },
+     "value": 0.002910320380451702
+    },
+    {
+     "params": {
+      "max_depth": "4",
+      "learning_rate": 0.05938357059629881,
+      "max_leaf_nodes": 25,
+      "l2_regularization": 0.00542956473296179,
+      "min_samples_leaf": 84,
+      "max_features": 0.36325821398842617,
+      "max_iter": 815,
+      "n_iter_no_change": 25,
+      "validation_fraction": 0.12244930406099966
+     },
+     "value": 0.0029014342632385707
+    },
+    {
+     "params": {
+      "max_depth": "4",
+      "learning_rate": 0.05240262422881533,
+      "max_leaf_nodes": 28,
+      "l2_regularization": 0.14232345685338524,
+      "min_samples_leaf": 36,
+      "max_features": 0.4201793936216065,
+      "max_iter": 933,
+      "n_iter_no_change": 24,
+      "validation_fraction": 0.1206935336807894
+     },
+     "value": 0.00289405957413698
+    },
+    {
+     "params": {
+      "max_depth": "4",
+      "learning_rate": 0.025398504570714266,
+      "max_leaf_nodes": 21,
+      "l2_regularization": 0.002230985617843363,
+      "min_samples_leaf": 26,
+      "max_features": 0.44683120187870345,
+      "max_iter": 890,
+      "n_iter_no_change": 30,
+      "validation_fraction": 0.15901185801382783
+     },
+     "value": 0.002961786833850609
+    },
+    {
+     "params": {
+      "max_depth": "4",
+      "learning_rate": 0.08190542049029373,
+      "max_leaf_nodes": 10,
+      "l2_regularization": 0.01106891622021463,
+      "min_samples_leaf": 24,
+      "max_features": 0.34102379543596006,
+      "max_iter": 939,
+      "n_iter_no_change": 17,
+      "validation_fraction": 0.1132568331491028
+     },
+     "value": 0.0029392929538503264
+    },
+    {
+     "params": {
+      "max_depth": "4",
+      "learning_rate": 0.06725626123272602,
+      "max_leaf_nodes": 26,
+      "l2_regularization": 0.0062915382135464775,
+      "min_samples_leaf": 56,
+      "max_features": 0.5517647187365953,
+      "max_iter": 854,
+      "n_iter_no_change": 26,
+      "validation_fraction": 0.11084532477853819
+     },
+     "value": 0.0029305419448910357
+    },
+    {
+     "params": {
+      "max_depth": "4",
+      "learning_rate": 0.05979367484364184,
+      "max_leaf_nodes": 32,
+      "l2_regularization": 0.08793265829669904,
+      "min_samples_leaf": 37,
+      "max_features": 0.4552056089168251,
+      "max_iter": 979,
+      "n_iter_no_change": 24,
+      "validation_fraction": 0.13117431645659952
+     },
+     "value": 0.0029314108369057814
+    }
+   ],
+   "test": {
+    "calibration": "platt",
+    "calibration_cv_logloss": {
+     "platt": 0.007731975535122816,
+     "isotonic": 0.008571961695551215
+    },
+    "cv_auto": {
+     "0.001": {
+      "automation": 0.8509473952595996,
+      "fcr": 0.0006052146046551736
+     },
+     "0.01": {
+      "automation": 0.8620414697755991,
+      "fcr": 0.002229493618869339
+     }
+    },
+    "alphas": {
+     "0.01": {
+      "threshold": 0.5481156888582164,
+      "certified": true,
+      "automation": 0.861592431168279,
+      "fcr": 0.001974090067859346,
+      "recall": 0.9972876340771791,
+      "value_fcr": 0.001053867465232131,
+      "cleared": 8105,
+      "false_clear": 16
+     },
+     "0.005": {
+      "threshold": 0.5481156888582164,
+      "certified": true,
+      "automation": 0.861592431168279,
+      "fcr": 0.001974090067859346,
+      "recall": 0.9972876340771791,
+      "value_fcr": 0.001053867465232131,
+      "cleared": 8105,
+      "false_clear": 16
+     },
+     "0.001": {
+      "threshold": 0.999589635760204,
+      "certified": true,
+      "automation": 0.7271181035399171,
+      "fcr": 0.0,
+      "recall": 0.8432992232770312,
+      "value_fcr": 0.0,
+      "cleared": 6840,
+      "false_clear": 0
+     }
+    }
+   },
+   "cv_auto": {
+    "0.001": {
+     "automation": 0.8509473952595996,
+     "fcr": 0.0006052146046551736
+    },
+    "0.01": {
+     "automation": 0.8620414697755991,
+     "fcr": 0.002229493618869339
+    }
+   },
+   "seconds": 1461.1
+  },
+  "tuned100": {
+   "params": {
+    "learning_rate": 0.09318962507031192,
+    "max_leaf_nodes": 10,
+    "l2_regularization": 0.020334299516094546,
+    "min_samples_leaf": 15
+   },
+   "cv_logloss": 0.0029717833101965316,
+   "trials": [
+    {
+     "params": {
+      "learning_rate": 0.06246426601909751,
+      "max_leaf_nodes": 21,
+      "l2_regularization": 0.01051709253349873,
+      "min_samples_leaf": 46
+     },
+     "value": 0.00300048080010938
+    },
+    {
+     "params": {
+      "learning_rate": 0.04768097125635902,
+      "max_leaf_nodes": 64,
+      "l2_regularization": 0.04293275927361139,
+      "min_samples_leaf": 80
+     },
+     "value": 0.0031956319927238454
+    },
+    {
+     "params": {
+      "learning_rate": 0.11523029764090192,
+      "max_leaf_nodes": 25,
+      "l2_regularization": 0.02433127225240888,
+      "min_samples_leaf": 42
+     },
+     "value": 0.0030457733469740826
+    },
+    {
+     "params": {
+      "learning_rate": 0.02795740463507626,
+      "max_leaf_nodes": 63,
+      "l2_regularization": 4.332252409823925,
+      "min_samples_leaf": 60
+     },
+     "value": 0.0031798560709020394
+    },
+    {
+     "params": {
+      "learning_rate": 0.04117378023646389,
+      "max_leaf_nodes": 58,
+      "l2_regularization": 0.4992203303016879,
+      "min_samples_leaf": 45
+     },
+     "value": 0.0031434886733584105
+    },
+    {
+     "params": {
+      "learning_rate": 0.06430046588320214,
+      "max_leaf_nodes": 37,
+      "l2_regularization": 5.15233047490172,
+      "min_samples_leaf": 61
+     },
+     "value": 0.003098099050282946
+    },
+    {
+     "params": {
+      "learning_rate": 0.09318962507031192,
+      "max_leaf_nodes": 10,
+      "l2_regularization": 0.020334299516094546,
+      "min_samples_leaf": 15
+     },
+     "value": 0.0029717833101965316
+    },
+    {
+     "params": {
+      "learning_rate": 0.030259217270241754,
+      "max_leaf_nodes": 60,
+      "l2_regularization": 5.650161893204852,
+      "min_samples_leaf": 74
+     },
+     "value": 0.003157099640550411
+    },
+    {
+     "params": {
+      "learning_rate": 0.10807309887911137,
+      "max_leaf_nodes": 34,
+      "l2_regularization": 5.312721747322769,
+      "min_samples_leaf": 46
+     },
+     "value": 0.003066987206358424
+    },
+    {
+     "params": {
+      "learning_rate": 0.0964352401192065,
+      "max_leaf_nodes": 45,
+      "l2_regularization": 0.24834802731858385,
+      "min_samples_leaf": 30
+     },
+     "value": 0.003126443456346802
+    },
+    {
+     "params": {
+      "learning_rate": 0.03435826716196441,
+      "max_leaf_nodes": 8,
+      "l2_regularization": 0.7960515517922032,
+      "min_samples_leaf": 16
+     },
+     "value": 0.0029864495627977172
+    },
+    {
+     "params": {
+      "learning_rate": 0.025930354750693073,
+      "max_leaf_nodes": 8,
+      "l2_regularization": 1.4676892880776766,
+      "min_samples_leaf": 11
+     },
+     "value": 0.0031173441151585587
+    }
+   ],
+   "test": {
+    "calibration": "platt",
+    "calibration_cv_logloss": {
+     "platt": 0.007601704600867888,
+     "isotonic": 0.008154599712192323
+    },
+    "cv_auto": {
+     "0.001": {
+      "automation": 0.8533803220224776,
+      "fcr": 0.0005725785256670921
+     },
+     "0.01": {
+      "automation": 0.8621323716793183,
+      "fcr": 0.0020754860388804823
+     }
+    },
+    "alphas": {
+     "0.01": {
+      "threshold": 0.6381937441631913,
+      "certified": true,
+      "automation": 0.8616987349845859,
+      "fcr": 0.0014803849000740192,
+      "recall": 0.9979040808778202,
+      "value_fcr": 0.0004876892841677734,
+      "cleared": 8106,
+      "false_clear": 12
+     },
+     "0.005": {
+      "threshold": 0.6381937441631913,
+      "certified": true,
+      "automation": 0.8616987349845859,
+      "fcr": 0.0014803849000740192,
+      "recall": 0.9979040808778202,
+      "value_fcr": 0.0004876892841677734,
+      "cleared": 8106,
+      "false_clear": 12
+     },
+     "0.001": {
+      "threshold": 0.9724046792198258,
+      "certified": true,
+      "automation": 0.8509620495375784,
+      "fcr": 0.00024984384759525296,
+      "recall": 0.9866847491061521,
+      "value_fcr": 5.912083995235943e-05,
+      "cleared": 8005,
+      "false_clear": 2
+     }
+    }
+   },
+   "cv_auto": {
+    "0.001": {
+     "automation": 0.8533803220224776,
+     "fcr": 0.0005725785256670921
+    },
+    "0.01": {
+     "automation": 0.8621323716793183,
+     "fcr": 0.0020754860388804823
+    }
+   },
+   "seconds": 1418.4
+  }
+ },
+ "current_hgb": {
+  "params": {
+   "learning_rate": 0.09318962507031192,
+   "max_leaf_nodes": 10,
+   "l2_regularization": 0.020334299516094546,
+   "min_samples_leaf": 15
+  },
+  "cv_logloss": 0.0030092265961551997,
+  "trials": [
+   {
+    "params": {
+     "learning_rate": 0.06246426601909751,
+     "max_leaf_nodes": 21,
+     "l2_regularization": 0.01051709253349873,
+     "min_samples_leaf": 46
+    },
+    "value": 0.003106185506554163
+   },
+   {
+    "params": {
+     "learning_rate": 0.04768097125635902,
+     "max_leaf_nodes": 64,
+     "l2_regularization": 0.04293275927361139,
+     "min_samples_leaf": 80
+    },
+    "value": 0.0033719423506563227
+   },
+   {
+    "params": {
+     "learning_rate": 0.11523029764090192,
+     "max_leaf_nodes": 25,
+     "l2_regularization": 0.02433127225240888,
+     "min_samples_leaf": 42
+    },
+    "value": 0.0032132761907085043
+   },
+   {
+    "params": {
+     "learning_rate": 0.02795740463507626,
+     "max_leaf_nodes": 63,
+     "l2_regularization": 4.332252409823925,
+     "min_samples_leaf": 60
+    },
+    "value": 0.0032297780323905403
+   },
+   {
+    "params": {
+     "learning_rate": 0.04117378023646389,
+     "max_leaf_nodes": 58,
+     "l2_regularization": 0.4992203303016879,
+     "min_samples_leaf": 45
+    },
+    "value": 0.0033826916465058694
+   },
+   {
+    "params": {
+     "learning_rate": 0.06430046588320214,
+     "max_leaf_nodes": 37,
+     "l2_regularization": 5.15233047490172,
+     "min_samples_leaf": 61
+    },
+    "value": 0.0032117307437570988
+   },
+   {
+    "params": {
+     "learning_rate": 0.09318962507031192,
+     "max_leaf_nodes": 10,
+     "l2_regularization": 0.020334299516094546,
+     "min_samples_leaf": 15
+    },
+    "value": 0.0030092265961551997
+   },
+   {
+    "params": {
+     "learning_rate": 0.030259217270241754,
+     "max_leaf_nodes": 60,
+     "l2_regularization": 5.650161893204852,
+     "min_samples_leaf": 74
+    },
+    "value": 0.0032249207009161416
+   },
+   {
+    "params": {
+     "learning_rate": 0.10807309887911137,
+     "max_leaf_nodes": 34,
+     "l2_regularization": 5.312721747322769,
+     "min_samples_leaf": 46
+    },
+    "value": 0.003201277112778554
+   },
+   {
+    "params": {
+     "learning_rate": 0.0964352401192065,
+     "max_leaf_nodes": 45,
+     "l2_regularization": 0.24834802731858385,
+     "min_samples_leaf": 30
+    },
+    "value": 0.0033144595843857642
+   },
+   {
+    "params": {
+     "learning_rate": 0.03435826716196441,
+     "max_leaf_nodes": 8,
+     "l2_regularization": 0.7960515517922032,
+     "min_samples_leaf": 16
+    },
+    "value": 0.0030202560070603968
+   },
+   {
+    "params": {
+     "learning_rate": 0.025930354750693073,
+     "max_leaf_nodes": 8,
+     "l2_regularization": 1.4676892880776766,
+     "min_samples_leaf": 11
+    },
+    "value": 0.0030790439900488793
+   }
+  ],
+  "test": {
+   "calibration": "platt",
+   "calibration_cv_logloss": {
+    "platt": 0.008014707714286022,
+    "isotonic": 0.009016203833039511
+   },
+   "cv_auto": {
+    "0.001": {
+     "automation": 0.8507599194432434,
+     "fcr": 0.000522360718262895
+    },
+    "0.01": {
+     "automation": 0.8620872248189746,
+     "fcr": 0.002283484004264626
+    }
+   },
+   "alphas": {
+    "0.01": {
+     "threshold": 0.5134504924965337,
+     "certified": true,
+     "automation": 0.862017646433507,
+     "fcr": 0.0020964360587002098,
+     "recall": 0.9976575021575638,
+     "value_fcr": 0.0011781932530838305,
+     "cleared": 8109,
+     "false_clear": 17
+    },
+    "0.005": {
+     "threshold": 0.5134504924965337,
+     "certified": true,
+     "automation": 0.862017646433507,
+     "fcr": 0.0020964360587002098,
+     "recall": 0.9976575021575638,
+     "value_fcr": 0.0011781932530838305,
+     "cleared": 8109,
+     "false_clear": 17
+    },
+    "0.001": {
+     "threshold": 0.9809243586749253,
+     "certified": true,
+     "automation": 0.8472414159668332,
+     "fcr": 0.00012547051442910915,
+     "recall": 0.9824929108617926,
+     "value_fcr": 0.0001398439679973657,
+     "cleared": 7970,
+     "false_clear": 1
+    }
+   }
+  },
+  "cv_auto": {
+   "0.001": {
+    "automation": 0.8507599194432434,
+    "fcr": 0.000522360718262895
+   },
+   "0.01": {
+    "automation": 0.8620872248189746,
+    "fcr": 0.002283484004264626
+   }
+  },
+  "seconds": 634.8
+ },
+ "seconds": 3585.3
+}

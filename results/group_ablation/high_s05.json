@@ -1,0 +1,91 @@
+{
+ "seed": 5,
+ "noise": "high",
+ "variants": {
+  "full": {
+   "0.001": {
+    "automation": 0.6185523243472724,
+    "fcr": 0.00017158544955387783,
+    "recall": 0.7166400196777765,
+    "certified": true
+   },
+   "0.01": {
+    "automation": 0.8624495860751433,
+    "fcr": 0.002584297317253261,
+    "recall": 0.9968023613331694,
+    "certified": true
+   }
+  },
+  "without_identity": {
+   "0.001": {
+    "automation": 0.623646784122267,
+    "fcr": 0.00017018379850238256,
+    "recall": 0.7225433526011561,
+    "certified": true
+   },
+   "0.01": {
+    "automation": 0.8623434514964976,
+    "fcr": 0.0024615384615384616,
+    "recall": 0.9968023613331694,
+    "certified": true
+   }
+  },
+  "without_invoice_number": {
+   "0.001": {
+    "automation": 0.6258756102738272,
+    "fcr": 0.00016957775139901646,
+    "recall": 0.7251260607551346,
+    "certified": true
+   },
+   "0.01": {
+    "automation": 0.8624495860751433,
+    "fcr": 0.0036918533103618015,
+    "recall": 0.9956954864100357,
+    "certified": true
+   }
+  },
+  "without_amount_tax_rate": {
+   "0.001": {
+    "automation": 0.4491615368286988,
+    "fcr": 0.0007088846880907373,
+    "recall": 0.520108227770262,
+    "certified": true
+   },
+   "0.01": {
+    "automation": 0.6494374867331777,
+    "fcr": 0.00784441902271613,
+    "recall": 0.7466486287049563,
+    "certified": true
+   }
+  },
+  "without_document_date": {
+   "0.001": {
+    "automation": 0.5952027170452133,
+    "fcr": 0.0003566333808844508,
+    "recall": 0.689460091009716,
+    "certified": true
+   },
+   "0.01": {
+    "automation": 0.8536404160475483,
+    "fcr": 0.005594927265945543,
+    "recall": 0.9836428483581355,
+    "certified": true
+   }
+  },
+  "without_neighbourhood": {
+   "0.001": {
+    "automation": 0.0,
+    "fcr": 0.0,
+    "recall": 0.0,
+    "certified": false
+   },
+   "0.01": {
+    "automation": 0.8634047972829548,
+    "fcr": 0.002704363859864782,
+    "recall": 0.9977862501537327,
+    "certified": true
+   }
+  }
+ },
+ "seconds": 361.7
+}

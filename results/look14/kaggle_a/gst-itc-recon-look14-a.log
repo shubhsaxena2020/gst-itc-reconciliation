@@ -1,0 +1,63 @@
+[{"stream_name":"stdout","time":1.284443217,"data":"installing: ['rapidfuzz']\n"}
+,{"stream_name":"stdout","time":14.265423083,"data":"sklearn 1.6.1\n"}
+,{"stream_name":"stdout","time":119.980973227,"data":"look 14 seed 0: cv@0.1% shipped 0.8429 c1 0.8431 | test@0.1% shipped 0.8461 c1 0.8472 (103.5s)\n"}
+,{"stream_name":"stdout","time":122.681755031,"data":"look 14 seed 1: cv@0.1% shipped 0.8208 c1 0.8209 | test@0.1% shipped 0.8460 c1 0.8456 (106.2s)\n"}
+,{"stream_name":"stdout","time":125.045660547,"data":"look 14 seed 2: cv@0.1% shipped 0.8323 c1 0.8324 | test@0.1% shipped 0.8505 c1 0.8505 (108.6s)\n"}
+,{"stream_name":"stdout","time":125.360065016,"data":"look 14 seed 3: cv@0.1% shipped 0.6922 c1 0.8429 | test@0.1% shipped 0.8491 c1 0.8476 (108.9s)\n"}
+,{"stream_name":"stdout","time":227.936300738,"data":"look 14 seed 4: cv@0.1% shipped 0.8437 c1 0.8430 | test@0.1% shipped 0.8508 c1 0.8505 (107.9s)\n"}
+,{"stream_name":"stdout","time":229.437540777,"data":"look 14 seed 6: cv@0.1% shipped 0.8268 c1 0.8265 | test@0.1% shipped 0.8515 c1 0.8520 (104.3s)\n"}
+,{"stream_name":"stdout","time":231.460322139,"data":"look 14 seed 7: cv@0.1% shipped 0.8507 c1 0.8508 | test@0.1% shipped 0.8061 c1 0.8087 (106.0s)\n"}
+,{"stream_name":"stdout","time":241.592810894,"data":"look 14 seed 5: cv@0.1% shipped 0.8467 c1 0.8469 | test@0.1% shipped 0.8445 c1 0.8452 (118.8s)\n"}
+,{"stream_name":"stdout","time":336.117567195,"data":"look 14 seed 9: cv@0.1% shipped 0.8519 c1 0.8520 | test@0.1% shipped 0.8511 c1 0.8502 (106.6s)\n"}
+,{"stream_name":"stdout","time":339.272418123,"data":"look 14 seed 8: cv@0.1% shipped 0.8504 c1 0.8507 | test@0.1% shipped 0.8530 c1 0.8534 (111.2s)\n"}
+,{"stream_name":"stdout","time":341.843177894,"data":"look 14 seed 10: cv@0.1% shipped 0.7903 c1 0.8062 | test@0.1% shipped 0.8395 c1 0.8396 (110.3s)\n"}
+,{"stream_name":"stdout","time":357.178748963,"data":"look 14 seed 11: cv@0.1% shipped 0.8517 c1 0.8518 | test@0.1% shipped 0.8536 c1 0.8550 (115.5s)\n"}
+,{"stream_name":"stdout","time":435.056027694,"data":"look 14 seed 12: cv@0.1% shipped 0.8517 c1 0.8515 | test@0.1% shipped 0.8500 c1 0.8523 (98.9s)\n"}
+,{"stream_name":"stdout","time":445.596149247,"data":"look 14 seed 14: cv@0.1% shipped 0.7663 c1 0.8522 | test@0.1% shipped 0.8498 c1 0.8491 (103.7s)\n"}
+,{"stream_name":"stdout","time":445.904493511,"data":"look 14 seed 13: cv@0.1% shipped 0.8439 c1 0.8438 | test@0.1% shipped 0.8426 c1 0.8441 (106.5s)\n"}
+,{"stream_name":"stdout","time":463.413723677,"data":"look 14 seed 15: cv@0.1% shipped 0.8475 c1 0.8477 | test@0.1% shipped 0.8479 c1 0.8496 (106.2s)\n"}
+,{"stream_name":"stdout","time":534.757328054,"data":"look 14 seed 16: cv@0.1% shipped 0.8503 c1 0.8499 | test@0.1% shipped 0.8034 c1 0.8062 (99.6s)\n"}
+,{"stream_name":"stdout","time":547.760180675,"data":"look 14 seed 18: cv@0.1% shipped 0.7625 c1 0.8472 | test@0.1% shipped 0.8455 c1 0.8460 (101.8s)\n"}
+,{"stream_name":"stdout","time":555.20555383,"data":"look 14 seed 17: cv@0.1% shipped 0.7867 c1 0.7863 | test@0.1% shipped 0.8388 c1 0.8397 (109.5s)\n"}
+,{"stream_name":"stdout","time":562.551387128,"data":"look 14 seed 19: cv@0.1% shipped 0.8518 c1 0.8515 | test@0.1% shipped 0.8320 c1 0.8303 (99.1s)\n"}
+,{"stream_name":"stdout","time":647.346345065,"data":"look 14 seed 20: cv@0.1% shipped 0.8508 c1 0.8511 | test@0.1% shipped 0.8556 c1 0.8557 (112.5s)\n"}
+,{"stream_name":"stdout","time":648.43431948,"data":"look 14 seed 21: cv@0.1% shipped 0.7667 c1 0.8521 | test@0.1% shipped 0.8511 c1 0.8513 (100.6s)\n"}
+,{"stream_name":"stdout","time":660.128977407,"data":"look 14 seed 22: cv@0.1% shipped 0.8497 c1 0.8495 | test@0.1% shipped 0.8525 c1 0.8509 (104.8s)\n"}
+,{"stream_name":"stdout","time":668.260095982,"data":"look 14 seed 23: cv@0.1% shipped 0.8528 c1 0.8524 | test@0.1% shipped 0.8494 c1 0.8488 (105.6s)\n"}
+,{"stream_name":"stdout","time":749.253932691,"data":"look 14 seed 24: cv@0.1% shipped 0.8478 c1 0.8473 | test@0.1% shipped 0.8515 c1 0.8530 (101.8s)\n"}
+,{"stream_name":"stdout","time":754.704258569,"data":"look 14 seed 25: cv@0.1% shipped 0.8514 c1 0.8517 | test@0.1% shipped 0.8500 c1 0.8498 (106.2s)\n"}
+,{"stream_name":"stdout","time":761.215327475,"data":"look 14 seed 26: cv@0.1% shipped 0.8460 c1 0.8459 | test@0.1% shipped 0.8553 c1 0.8572 (101.0s)\n"}
+,{"stream_name":"stdout","time":776.50622661,"data":"look 14 seed 27: cv@0.1% shipped 0.8514 c1 0.8513 | test@0.1% shipped 0.7807 c1 0.7805 (108.2s)\n"}
+,{"stream_name":"stdout","time":855.635137741,"data":"look 14 seed 29: cv@0.1% shipped 0.8495 c1 0.8491 | test@0.1% shipped 0.8622 c1 0.8624 (100.8s)\n"}
+,{"stream_name":"stdout","time":858.750208788,"data":"look 14 seed 28: cv@0.1% shipped 0.8531 c1 0.8528 | test@0.1% shipped 0.8036 c1 0.8029 (109.4s)\n"}
+,{"stream_name":"stdout","time":862.729918203,"data":"look 14 seed 30: cv@0.1% shipped 0.8534 c1 0.8531 | test@0.1% shipped 0.8513 c1 0.8516 (101.4s)\n"}
+,{"stream_name":"stdout","time":877.797746523,"data":"look 14 seed 31: cv@0.1% shipped 0.8261 c1 0.8262 | test@0.1% shipped 0.8487 c1 0.8491 (101.2s)\n"}
+,{"stream_name":"stdout","time":962.567941923,"data":"look 14 seed 32: cv@0.1% shipped 0.8331 c1 0.8334 | test@0.1% shipped 0.8556 c1 0.8556 (106.8s)\n"}
+,{"stream_name":"stdout","time":965.684247341,"data":"look 14 seed 33: cv@0.1% shipped 0.8476 c1 0.8476 | test@0.1% shipped 0.8273 c1 0.8273 (106.8s)\n"}
+,{"stream_name":"stdout","time":970.777954767,"data":"look 14 seed 34: cv@0.1% shipped 0.8495 c1 0.8492 | test@0.1% shipped 0.8544 c1 0.8552 (108.0s)\n"}
+,{"stream_name":"stdout","time":986.025774163,"data":"look 14 seed 35: cv@0.1% shipped 0.8477 c1 0.8479 | test@0.1% shipped 0.8484 c1 0.8531 (108.1s)\n"}
+,{"stream_name":"stdout","time":1072.611274887,"data":"look 14 seed 38: cv@0.1% shipped 0.7586 c1 0.8427 | test@0.1% shipped 0.8607 c1 0.8605 (101.8s)\n"}
+,{"stream_name":"stdout","time":1076.115523825,"data":"look 14 seed 36: cv@0.1% shipped 0.7435 c1 0.8278 | test@0.1% shipped 0.8525 c1 0.8532 (113.5s)\n"}
+,{"stream_name":"stdout","time":1081.531976896,"data":"look 14 seed 37: cv@0.1% shipped 0.7645 c1 0.8496 | test@0.1% shipped 0.8502 c1 0.8505 (115.7s)\n"}
+,{"stream_name":"stdout","time":1095.957453626,"data":"look 14 seed 39: cv@0.1% shipped 0.8532 c1 0.8528 | test@0.1% shipped 0.8294 c1 0.8295 (109.8s)\n"}
+,{"stream_name":"stdout","time":1182.606311724,"data":"look 14 seed 41: cv@0.1% shipped 0.8375 c1 0.8370 | test@0.1% shipped 0.8489 c1 0.8474 (106.4s)\n"}
+,{"stream_name":"stdout","time":1184.006602717,"data":"look 14 seed 42: cv@0.1% shipped 0.8498 c1 0.8497 | test@0.1% shipped 0.8400 c1 0.8385 (102.4s)\n"}
+,{"stream_name":"stdout","time":1193.49847949,"data":"look 14 seed 40: cv@0.1% shipped 0.8395 c1 0.8395 | test@0.1% shipped 0.8482 c1 0.8489 (120.8s)\n"}
+,{"stream_name":"stdout","time":1205.428170921,"data":"look 14 seed 43: cv@0.1% shipped 0.8404 c1 0.8406 | test@0.1% shipped 0.8446 c1 0.8450 (109.4s)\n"}
+,{"stream_name":"stdout","time":1283.821935937,"data":"look 14 seed 44: cv@0.1% shipped 0.8419 c1 0.8416 | test@0.1% shipped 0.8471 c1 0.8471 (101.1s)\n"}
+,{"stream_name":"stdout","time":1288.069618743,"data":"look 14 seed 45: cv@0.1% shipped 0.8420 c1 0.8419 | test@0.1% shipped 0.8042 c1 0.8042 (104.0s)\n"}
+,{"stream_name":"stdout","time":1299.496187515,"data":"look 14 seed 46: cv@0.1% shipped 0.8359 c1 0.8353 | test@0.1% shipped 0.8524 c1 0.8521 (105.9s)\n"}
+,{"stream_name":"stdout","time":1309.042611404,"data":"look 14 seed 47: cv@0.1% shipped 0.7660 c1 0.8506 | test@0.1% shipped 0.8489 c1 0.8477 (103.5s)\n"}
+,{"stream_name":"stdout","time":1384.492038231,"data":"look 14 seed 48: cv@0.1% shipped 0.7704 c1 0.8562 | test@0.1% shipped 0.8581 c1 0.8582 (100.6s)\n"}
+,{"stream_name":"stdout","time":1390.162140719,"data":"look 14 seed 49: cv@0.1% shipped 0.8413 c1 0.8411 | test@0.1% shipped 0.8553 c1 0.8552 (102.0s)\n"}
+,{"stream_name":"stdout","time":1403.081668548,"data":"look 14 seed 50: cv@0.1% shipped 0.8427 c1 0.8429 | test@0.1% shipped 0.8588 c1 0.8581 (103.5s)\n"}
+,{"stream_name":"stdout","time":1407.298310147,"data":"look 14 seed 51: cv@0.1% shipped 0.7634 c1 0.8483 | test@0.1% shipped 0.8529 c1 0.8532 (98.2s)\n"}
+,{"stream_name":"stdout","time":1457.39149093,"data":"look 14 seed 52: cv@0.1% shipped 0.7632 c1 0.8484 | test@0.1% shipped 0.8512 c1 0.8497 (72.8s)\n"}
+,{"stream_name":"stdout","time":1457.994931114,"data":"looks_c1c3 exit 0\n"}
+,{"stream_name":"stderr","time":1461.638089285,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1461.638128982,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1462.132055468,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1462.132091294,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1463.674818061,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1465.26529883,"data":"[NbConvertApp] Writing 407005 bytes to __results__.html\n"}
+]

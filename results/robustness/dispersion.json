@@ -1,0 +1,127 @@
+{
+ "base": {
+  "0.01": {
+   "months": 200,
+   "false": 196,
+   "cleared": 76835,
+   "dispersion": 1.0745866182459825,
+   "false_by_kind": {
+    "timing": 40,
+    "value_mismatch": 45,
+    "match": 57,
+    "missing": 42,
+    "wrong_gstin_party": 12
+   },
+   "share_clustered": 0.23979591836734693
+  },
+  "0.001": {
+   "months": 200,
+   "false": 31,
+   "cleared": 75693,
+   "dispersion": 0.998258410622912,
+   "false_by_kind": {
+    "match": 24,
+    "timing": 2,
+    "value_mismatch": 1,
+    "missing": 3,
+    "wrong_gstin_party": 1
+   },
+   "share_clustered": 0.06451612903225806
+  }
+ },
+ "late_filers": {
+  "0.01": {
+   "months": 200,
+   "false": 252,
+   "cleared": 64995,
+   "dispersion": 1.3131493948717476,
+   "false_by_kind": {
+    "timing": 127,
+    "match": 59,
+    "missing": 32,
+    "wrong_gstin_party": 6,
+    "value_mismatch": 27,
+    "duplicate": 1
+   },
+   "share_clustered": 0.30952380952380953
+  },
+  "0.001": {
+   "months": 200,
+   "false": 62,
+   "cleared": 63977,
+   "dispersion": 1.3455194777936816,
+   "false_by_kind": {
+    "match": 28,
+    "timing": 28,
+    "value_mismatch": 2,
+    "wrong_gstin_party": 2,
+    "missing": 2
+   },
+   "share_clustered": 0.1774193548387097
+  }
+ },
+ "concentrated": {
+  "0.01": {
+   "months": 200,
+   "false": 190,
+   "cleared": 70696,
+   "dispersion": 1.4664909526586745,
+   "false_by_kind": {
+    "match": 70,
+    "missing": 47,
+    "timing": 24,
+    "value_mismatch": 40,
+    "consolidated": 1,
+    "wrong_gstin_party": 8
+   },
+   "share_clustered": 0.4421052631578947
+  },
+  "0.001": {
+   "months": 200,
+   "false": 38,
+   "cleared": 69375,
+   "dispersion": 0.9337241613240987,
+   "false_by_kind": {
+    "match": 31,
+    "timing": 1,
+    "missing": 3,
+    "value_mismatch": 2,
+    "wrong_gstin_party": 1
+   },
+   "share_clustered": 0.10526315789473684
+  }
+ },
+ "combined": {
+  "0.01": {
+   "months": 200,
+   "false": 1632,
+   "cleared": 123452,
+   "dispersion": 3.787735817044286,
+   "false_by_kind": {
+    "timing": 507,
+    "match": 374,
+    "missing": 355,
+    "value_mismatch": 326,
+    "wrong_gstin_party": 61,
+    "consolidated": 3,
+    "duplicate": 6
+   },
+   "share_clustered": 0.7959558823529411
+  },
+  "0.001": {
+   "months": 200,
+   "false": 392,
+   "cleared": 118972,
+   "dispersion": 1.8520657503632592,
+   "false_by_kind": {
+    "timing": 116,
+    "match": 151,
+    "missing": 67,
+    "value_mismatch": 48,
+    "wrong_gstin_party": 8,
+    "consolidated": 2
+   },
+   "share_clustered": 0.5637755102040817
+  }
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "seed": 6,
+ "noise": "high",
+ "variants": {
+  "full": {
+   "0.001": {
+    "automation": 0.8302653867871259,
+    "fcr": 0.000544069640914037,
+    "recall": 0.9683711122825513,
+    "certified": true
+   },
+   "0.01": {
+    "automation": 0.8547713156408808,
+    "fcr": 0.0018496498876998282,
+    "recall": 0.9956510279388509,
+    "certified": true
+   }
+  },
+  "without_identity": {
+   "0.001": {
+    "automation": 0.8271033314511576,
+    "fcr": 0.00040961223375204805,
+    "recall": 0.9648128624143384,
+    "certified": true
+   },
+   "0.01": {
+    "automation": 0.8551101072840204,
+    "fcr": 0.0019809825673534074,
+    "recall": 0.9959146020031628,
+    "certified": true
+   }
+  },
+  "without_invoice_number": {
+   "0.001": {
+    "automation": 0.8056465273856578,
+    "fcr": 0.0007008690776562938,
+    "recall": 0.9395097522403796,
+    "certified": true
+   },
+   "0.01": {
+    "automation": 0.8549971767363072,
+    "fcr": 0.0022454101175538236,
+    "recall": 0.9955192409066947,
+    "certified": true
+   }
+  },
+  "without_amount_tax_rate": {
+   "0.001": {
+    "automation": 0.5122529644268775,
+    "fcr": 0.0011022927689594356,
+    "recall": 0.5971270426989984,
+    "certified": true
+   },
+   "0.01": {
+    "automation": 0.6905702992659515,
+    "fcr": 0.010956663941128373,
+    "recall": 0.7970479704797048,
+    "certified": true
+   }
+  },
+  "without_document_date": {
+   "0.001": {
+    "automation": 0.6149068322981367,
+    "fcr": 0.0009182736455463728,
+    "recall": 0.716921454928835,
+    "certified": true
+   },
+   "0.01": {
+    "automation": 0.853416149068323,
+    "fcr": 0.007410348021701734,
+    "recall": 0.9885345282024249,
+    "certified": true
+   }
+  },
+  "without_neighbourhood": {
+   "0.001": {
+    "automation": 0.4112930547713156,
+    "fcr": 0.0,
+    "recall": 0.4799683711122826,
+    "certified": true
+   },
+   "0.01": {
+    "automation": 0.8560135516657256,
+    "fcr": 0.0025065963060686017,
+    "recall": 0.996441750131787,
+    "certified": true
+   }
+  }
+ },
+ "seconds": 337.1
+}

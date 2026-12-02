@@ -1,0 +1,91 @@
+{
+ "seed": 9,
+ "noise": "high",
+ "variants": {
+  "full": {
+   "0.001": {
+    "automation": 0.8458804523424879,
+    "fcr": 0.0014005602240896359,
+    "recall": 0.980129967508123,
+    "certified": true
+   },
+   "0.01": {
+    "automation": 0.8604200323101777,
+    "fcr": 0.0032544749029916136,
+    "recall": 0.9951262184453886,
+    "certified": true
+   }
+  },
+  "without_identity": {
+   "0.001": {
+    "automation": 0.8463112547119009,
+    "fcr": 0.0013998472893866124,
+    "recall": 0.9806298425393651,
+    "certified": true
+   },
+   "0.01": {
+    "automation": 0.8604200323101777,
+    "fcr": 0.0032544749029916136,
+    "recall": 0.9951262184453886,
+    "certified": true
+   }
+  },
+  "without_invoice_number": {
+   "0.001": {
+    "automation": 0.8262789445341949,
+    "fcr": 0.0003910323253388947,
+    "recall": 0.9583854036490878,
+    "certified": true
+   },
+   "0.01": {
+    "automation": 0.8603123317178244,
+    "fcr": 0.003630445668502754,
+    "recall": 0.9946263434141465,
+    "certified": true
+   }
+  },
+  "without_amount_tax_rate": {
+   "0.001": {
+    "automation": 0.5087775982767905,
+    "fcr": 0.0006350550381033022,
+    "recall": 0.5899775056235941,
+    "certified": true
+   },
+   "0.01": {
+    "automation": 0.6836833602584814,
+    "fcr": 0.005356017643352237,
+    "recall": 0.789052736815796,
+    "certified": true
+   }
+  },
+  "without_document_date": {
+   "0.001": {
+    "automation": 0.6508346795907377,
+    "fcr": 0.0004964421644878371,
+    "recall": 0.754811297175706,
+    "certified": true
+   },
+   "0.01": {
+    "automation": 0.8596661281637049,
+    "fcr": 0.011400651465798045,
+    "recall": 0.9861284678830292,
+    "certified": true
+   }
+  },
+  "without_neighbourhood": {
+   "0.001": {
+    "automation": 0.826709746903608,
+    "fcr": 0.0014330380406461698,
+    "recall": 0.9578855286178456,
+    "certified": true
+   },
+   "0.01": {
+    "automation": 0.8617124394184168,
+    "fcr": 0.003999500062492188,
+    "recall": 0.995876030992252,
+    "certified": true
+   }
+  }
+ },
+ "seconds": 259.2
+}

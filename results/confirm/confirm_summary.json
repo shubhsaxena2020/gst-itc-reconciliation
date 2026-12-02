@@ -1,0 +1,92 @@
+{
+ "decision": {
+  "rule": "cv_certified_automation",
+  "table": {
+   "lgbm": {
+    "auto_mean": 0.8401325455619513,
+    "auto_sd": 0.04752635530654036,
+    "fcr": {
+     "0.001": 0.0005257154275135873,
+     "0.01": 0.0022039067597055184
+    }
+   },
+   "current": {
+    "auto_mean": 0.8191814402236758,
+    "auto_sd": 0.06339816691185965,
+    "fcr": {
+     "0.001": 0.0005224429661299164,
+     "0.01": 0.0022050100741627873
+    }
+   }
+  },
+  "eligible": [
+   "lgbm"
+  ],
+  "winner": "lgbm",
+  "p_value": 9.668590574912012e-05,
+  "level": 0.0125,
+  "mean_improvement": 0.02095110533827548,
+  "improvement_sd": 0.04081001813472582,
+  "promote": true,
+  "chosen": "lgbm"
+ },
+ "seeds": 60,
+ "alpha": 0.0125,
+ "test": {
+  "0.01": {
+   "current": {
+    "automation": 0.8612120198458123,
+    "fcr": 0.0021575824773958532,
+    "certified": 60,
+    "over_target": 0,
+    "false_clear": 992
+   },
+   "lgbm": {
+    "automation": 0.8613587703368687,
+    "fcr": 0.0021883278293876383,
+    "certified": 60,
+    "over_target": 0,
+    "false_clear": 1004
+   },
+   "diff": 0.0001467504910564558,
+   "p_two_sided": 0.013406977015272981
+  },
+  "0.005": {
+   "current": {
+    "automation": 0.8611709689426924,
+    "fcr": 0.0021381224962029243,
+    "certified": 60,
+    "over_target": 0,
+    "false_clear": 983
+   },
+   "lgbm": {
+    "automation": 0.8613083896830399,
+    "fcr": 0.0021667017304890447,
+    "certified": 60,
+    "over_target": 0,
+    "false_clear": 994
+   },
+   "diff": 0.0001374207403473937,
+   "p_two_sided": 0.0233148993960205
+  },
+  "0.001": {
+   "current": {
+    "automation": 0.8346485416776326,
+    "fcr": 0.00048376607791075744,
+    "certified": 60,
+    "over_target": 3,
+    "false_clear": 220
+   },
+   "lgbm": {
+    "automation": 0.8239416772969361,
+    "fcr": 0.0005056300748298002,
+    "certified": 59,
+    "over_target": 4,
+    "false_clear": 229
+   },
+   "diff": -0.010706864380696367,
+   "p_two_sided": 0.45874636404085045
+  }
+ },
+ "smoke": false
+}

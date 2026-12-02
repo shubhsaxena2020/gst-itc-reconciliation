@@ -1,0 +1,91 @@
+{
+ "seed": 8,
+ "noise": "high",
+ "variants": {
+  "full": {
+   "0.001": {
+    "automation": 0.8474557398953346,
+    "fcr": 0.0005255551175929575,
+    "recall": 0.9819284884471409,
+    "certified": true
+   },
+   "0.01": {
+    "automation": 0.8615967041532123,
+    "fcr": 0.0025846471956577927,
+    "recall": 0.9962566154640506,
+    "certified": true
+   }
+  },
+  "without_identity": {
+   "0.001": {
+    "automation": 0.8493486248747355,
+    "fcr": 0.0005243838489774515,
+    "recall": 0.9841228862785595,
+    "certified": true
+   },
+   "0.01": {
+    "automation": 0.8615967041532123,
+    "fcr": 0.0027138795554406824,
+    "recall": 0.996127533238673,
+    "certified": true
+   }
+  },
+  "without_invoice_number": {
+   "0.001": {
+    "automation": 0.8338715065137513,
+    "fcr": 0.0004005875283749499,
+    "recall": 0.9663095391764555,
+    "certified": true
+   },
+   "0.01": {
+    "automation": 0.8621534350295067,
+    "fcr": 0.003487020534676482,
+    "recall": 0.9959984510132954,
+    "certified": true
+   }
+  },
+  "without_amount_tax_rate": {
+   "0.001": {
+    "automation": 0.0,
+    "fcr": 0.0,
+    "recall": 0.0,
+    "certified": false
+   },
+   "0.01": {
+    "automation": 0.7225253312548714,
+    "fcr": 0.008629989212513484,
+    "recall": 0.8303859558538789,
+    "certified": true
+   }
+  },
+  "without_document_date": {
+   "0.001": {
+    "automation": 0.6219797349961029,
+    "fcr": 0.00017901897601145723,
+    "recall": 0.7209242287337033,
+    "certified": true
+   },
+   "0.01": {
+    "automation": 0.8578109341944105,
+    "fcr": 0.007268951194184839,
+    "recall": 0.987220859687621,
+    "certified": true
+   }
+  },
+  "without_neighbourhood": {
+   "0.001": {
+    "automation": 0.0,
+    "fcr": 0.0,
+    "recall": 0.0,
+    "certified": false
+   },
+   "0.01": {
+    "automation": 0.8622647812047656,
+    "fcr": 0.0030991735537190084,
+    "recall": 0.9965147799148057,
+    "certified": true
+   }
+  }
+ },
+ "seconds": 236.2
+}

@@ -1,0 +1,21 @@
+[{"stream_name":"stdout","time":1.049274703,"data":"installing: ['rapidfuzz']\n"}
+,{"stream_name":"stdout","time":638.759864975,"data":"seed 0 rescored\n"}
+,{"stream_name":"stdout","time":643.688116395,"data":"seed 1 rescored\n"}
+,{"stream_name":"stdout","time":671.348221182,"data":"seed 3 rescored\n"}
+,{"stream_name":"stdout","time":681.802680578,"data":"seed 2 rescored\n"}
+,{"stream_name":"stdout","time":1283.313785287,"data":"seed 5 rescored\n"}
+,{"stream_name":"stdout","time":1303.124999919,"data":"seed 7 rescored\n"}
+,{"stream_name":"stdout","time":1303.896093627,"data":"seed 6 rescored\n"}
+,{"stream_name":"stdout","time":1312.424070208,"data":"seed 4 rescored\n"}
+,{"stream_name":"stdout","time":1606.900168912,"data":"seed 9 rescored\n"}
+,{"stream_name":"stdout","time":1657.605361317,"data":"seed 8 rescored\n"}
+,{"stream_name":"stdout","time":1657.721088527,"data":"decision: {\"rule\": \"cv_certified_automation\", \"table\": {\"hgb\": {\"auto_mean\": 0.5295046798453262, \"auto_sd\": 0.23535269032293202, \"fcr\": {\"0.001\": 0.0003181371274623525, \"0.01\": 0.002985301637838591}}, \"lgbm\": {\"auto_mean\": 0.5690372698024388, \"auto_sd\": 0.20429719480918265, \"fcr\": {\"0.001\": 0.00031869393996623255, \"0.01\": 0.0027406525468250545}}, \"xgb\": {\"auto_mean\": 0.3849506517317945, \"auto_sd\": 0.22406301243294513, \"fcr\": {\"0.001\": 0.00029767054066710396, \"0.01\": 0.003055753956877476}}, \"cat\": {\"auto_mean\": 0.474073274795057, \"auto_sd\": 0.19180013263010506, \"fcr\": {\"0.001\": 0.00027825479494401277, \"0.01\": 0.004636110172450967}}, \"lr\": {\"auto_mean\": 0.10119709516056152, \"auto_sd\": 0.15825298817807162, \"fcr\": {\"0.001\": 0.00011149057171176806, \"0.01\": 0.007736779167578317}}, \"mlp\": {\"auto_mean\": 0.2949063636624196, \"auto_sd\": 0.23542361129767506, \"fcr\": {\"0.001\": 0.00025393227143358146, \"0.01\": 0.00652087266036683}}, \"current\": {\"auto_mean\": 0.4467298312910442, \"auto_sd\": 0.2371092496770663, \"fcr\": {\"0.001\": 0.00025872602428595365, \"0.01\": 0.002500594706029183}}}, \"eligible\": [\"hgb\", \"lgbm\", \"xgb\", \"cat\", \"lr\", \"mlp\"], \"winner\": \"lgbm\", \"p_value\": 0.09500969404033068, \"level\": 0.008333333333333333, \"mean_improvement\": 0.12230743851139467, \"improvement_sd\": 0.2728573640832327, \"promote\": false, \"chosen\": \"hgb_current\", \"logloss_diagnostic\": {\"table\": {\"hgb\": {\"cv_mean\": 0.00419489562142336, \"cv_sd\": 0.0002821708335685712}, \"lgbm\": {\"cv_mean\": 0.004050625516319877, \"cv_sd\": 0.0003567969754983434}, \"xgb\": {\"cv_mean\": 0.004087466166719706, \"cv_sd\": 0.0003742218147490955}, \"cat\": {\"cv_mean\": 0.003969253895163129, \"cv_sd\": 0.0003455382451403929}, \"lr\": {\"cv_mean\": 0.009545539609543125, \"cv_sd\": 0.0017113138612615873}, \"mlp\": {\"cv_mean\": 0.006484551959984078, \"cv_sd\": 0.0020310293190006594}}, \"score\": \"cv_fresh\", \"current_cv_mean\": 0.004470239256581654, \"current_cv_sd\": 0.0003075037999141419, \"winner\": \"cat\", \"mean_improvement\": 0.0005009853614185251, \"improvement_sd\": 0.00010935784987405934, \"p_value\": 7.628546689377872e-08, \"level\": 0.008333333333333333, \"promote\": true, \"chosen\": \"cat\"}}\n"}
+,{"stream_name":"stdout","time":1721.294212966,"data":"RESCORE DONE {\"winner\": \"lgbm\", \"promote\": false, \"p\": 0.09500969404033068}\n"}
+,{"stream_name":"stdout","time":1721.690545397,"data":"e2e exit 0\n"}
+,{"stream_name":"stderr","time":1724.548590286,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1724.548634279,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1724.852160838,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1724.852193854,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1725.80814557,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1726.474275104,"data":"[NbConvertApp] Writing 397588 bytes to __results__.html\n"}
+]

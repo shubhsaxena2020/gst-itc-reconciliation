@@ -1,0 +1,64 @@
+== verify: C:\Users\shubh\Projects\gst-itc-recon\.venv-model\Scripts\python.exe scripts/verify_model.py --cross-platform
+{
+ "ok": true,
+ "exact": false,
+ "cross_platform_tolerance": true,
+ "checks": {
+  "raw_sum": false,
+  "cleared": false,
+  "automation": false,
+  "fcr": true,
+  "decisions": false
+ },
+ "got": {
+  "raw_sum": 1020.4654439999999,
+  "cleared": 915,
+  "automation": 0.7555739058629232,
+  "fcr": 0.0,
+  "decisions_sha256": "de8fc629fbd7e349a322e0743e4afaa184e495effcca38dcd755a052ef009bc0"
+ },
+ "expected": {
+  "raw_sum": 1020.430532,
+  "cleared": 914,
+  "automation": 0.7547481420313791,
+  "fcr": 0.0,
+  "decisions_sha256": "a033a28ea0028a9712e496e4359299ef4becfc13303310c62b546a3f99fc71cb"
+ },
+ "family": "hgb",
+ "entries": 1211
+}
+== residual: C:\Users\shubh\Projects\gst-itc-recon\.venv-model\Scripts\python.exe scripts/residual_errors.py --cases 20 --out results/residual_errors
+{
+ "0.005": {
+  "n": 11,
+  "by_kind": {
+   "value_mismatch": 4,
+   "match": 3,
+   "missing": 2,
+   "wrong_gstin_party": 1,
+   "timing": 1
+  },
+  "same_amount_share": 0.9090909090909091,
+  "same_gstin_share": 1.0,
+  "adjacent_number_share": 0.45454545454545453,
+  "median_date_gap": 1.0
+ },
+ "0.01": {
+  "n": 11,
+  "by_kind": {
+   "value_mismatch": 4,
+   "match": 3,
+   "missing": 2,
+   "wrong_gstin_party": 1,
+   "timing": 1
+  },
+  "same_amount_share": 0.9090909090909091,
+  "same_gstin_share": 1.0,
+  "adjacent_number_share": 0.45454545454545453,
+  "median_date_gap": 1.0
+ }
+}
+== build: bash scripts/build_all.sh
+wsl: Failed to start the systemd user session for 'shubh'. See journalctl for more details.
+scripts/build_all.sh: line 4: set: pipefail: invalid option name
+step 'build' failed (exit 2); fix it and resume with --from build

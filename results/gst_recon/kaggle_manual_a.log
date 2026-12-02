@@ -1,0 +1,72 @@
+[{"stream_name":"stderr","time":30.642414279,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":30.642467412,"data":"bigframes 2.51.0 requires google-cloud-bigquery-storage\u003c3.0.0,\u003e=2.30.0, which is not installed.\n"}
+,{"stream_name":"stderr","time":30.642473379,"data":"ydata-profiling 4.18.4 requires pandas!=1.4.0,\u003c3.0,\u003e1.5, but you have pandas 3.1.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":30.642476612,"data":"ydata-profiling 4.18.4 requires scipy\u003c1.17,\u003e=1.8, but you have scipy 1.18.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":30.642479658,"data":"google-colab 1.0.0 requires jupyter-server==2.20.0, but you have jupyter-server 2.12.5 which is incompatible.\n"}
+,{"stream_name":"stderr","time":30.64248253,"data":"google-colab 1.0.0 requires pandas==2.2.3, but you have pandas 3.1.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":30.642485278,"data":"google-colab 1.0.0 requires requests==2.32.4, but you have requests 2.34.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":30.642488096,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":30.642490987,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":31.272813631,"data":"pip exit 0\n"}
+,{"stream_name":"stderr","time":34.62807284,"data":"/usr/local/lib/python3.13/dist-packages/pandas/core/arrays/masked.py:63: UserWarning: Pandas requires version '1.5.0' or newer of 'bottleneck' (version '1.4.2' currently installed).\n"}
+,{"stream_name":"stderr","time":34.628107231,"data":"  from pandas.core import (\n"}
+,{"stream_name":"stderr","time":35.081970442,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":35.082267188,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":35.082285115,"data":"    import sklearn, pandas, scipy, numpy, recordlinkage; print(sys.version, sklearn.__version__, pandas.__version__, scipy.__version__, numpy.__version__, recordlinkage.__version__)\n"}
+,{"stream_name":"stderr","time":35.082290769,"data":"                                                               ^^^\n"}
+,{"stream_name":"stderr","time":35.08229498,"data":"NameError: name 'sys' is not defined. Did you forget to import 'sys'?\n"}
+,{"stream_name":"stderr","time":35.802350773,"data":"/usr/local/lib/python3.13/dist-packages/pandas/core/arrays/masked.py:63: UserWarning: Pandas requires version '1.5.0' or newer of 'bottleneck' (version '1.4.2' currently installed).\n"}
+,{"stream_name":"stderr","time":35.802388987,"data":"  from pandas.core import (\n"}
+,{"stream_name":"stdout","time":249.560345985,"data":"stage 3: {\"serial_only\": {\"easy\": 0.9009, \"hard\": 0.849}, \"f1\": {\"M0\": 0.5168, \"M1\": 0.8676, \"M2\": 0.9143, \"M4\": 0.9426, \"M3_plain\": 0.9782, \"M3_plain_no_groups\": 0.973, \"M3_weighted\": 0.9767, \"M3_weighted_no_groups\": 0.9702}, \"check\": {\"M3_plain\": true, \"M3_plain_no_groups\": true, \"M3_weighted\": true, \"M3_weighted_no_groups\": true}}\n"}
+,{"stream_name":"stdout","time":322.025903102,"data":"stage 4: M3_plain {'ece_raw': 0.00233, 'brier_raw': 0.00749, 'ece_isotonic': 0.00086, 'brier_isotonic': 0.00745, 'ece_platt': 0.00144, 'brier_platt': 0.00747} {'0.005': 0.5, '0.01': 0.5, '0.02': 0.5, '0.05': 0.5}\n"}
+,{"stream_name":"stdout","time":322.025967294,"data":"stage 4: M3_weighted {'ece_raw': 0.00126, 'brier_raw': 0.00793, 'ece_isotonic': 0.00156, 'brier_isotonic': 0.00796, 'ece_platt': 0.00123, 'brier_platt': 0.00793} {'0.005': 0.5, '0.01': 0.5, '0.02': 0.5, '0.05': 0.5}\n"}
+,{"stream_name":"stdout","time":441.284847098,"data":"stage 10 key test: {\"M3_plain+risk@0.005\": {\"alpha\": 0.005, \"mean_risk\": 0.0022938485124848708, \"max_risk\": 0.0033941450997030122, \"sd_risk\": 0.0008401390730665946, \"share_seeds_within\": 1.0, \"seeds_over\": 0, \"mean_coverage\": 0.9770654006723154, \"total_false_clear\": 111}, \"M3_plain+risk@0.01\": {\"alpha\": 0.01, \"mean_risk\": 0.0022938485124848708, \"max_risk\": 0.0033941450997030122, \"sd_risk\": 0.0008401390730665946, \"share_seeds_within\": 1.0, \"seeds_over\": 0, \"mean_coverage\": 0.9770654006723154, \"total_false_clear\": 111}, \"M3_plain+risk@0.02\": {\"alpha\": 0.02, \"mean_risk\": 0.0022938485124848708, \"max_risk\": 0.0033941450997030122, \"sd_risk\": 0.0008401390730665946, \"share_seeds_within\": 1.0, \"seeds_over\": 0, \"mean_coverage\": 0.9770654006723154, \"total_false_clear\": 111}, \"M3_plain+risk@0.05\": {\"alpha\": 0.05, \"mean_risk\": 0.0022938485124848708, \"max_risk\": 0.0033941450997030122, \"sd_risk\": 0.0008401390730665946, \"share_seeds_within\": 1.0, \"seeds_over\": 0, \"mean_coverage\": 0.9770654006723154, \"total_false_clear\": 111}, \"M3_plain+risk_uncal@0.005\": {\"alpha\": 0.005, \"mean_risk\": 0.002148497963555512, \"max_risk\": 0.0029635901778154107, \"sd_risk\": 0.0006821747151049316, \"share_seeds_within\": 1.0, \"seeds_over\": 0, \"mean_coverage\": 0.977066433504634, \"total_false_clear\": 104}, \"M3_plain+risk_uncal@0.01\": {\"alpha\": 0.01, \"mean_risk\": 0.002148497963555512, \"max_risk\": 0.0029635901778154107, \"sd_risk\": 0.0006821747151049316, \"share_seeds_within\": 1.0, \"seeds_over\": 0, \"mean_coverage\": 0.977066433504634, \"total_false_clear\": 104}, \"M3_plain+risk_uncal@0.02\": {\"alpha\": 0.02, \"mean_risk\": 0.002148497963555512, \"max_risk\": 0.0029635901778154107, \"sd_risk\": 0.0006821747151049316, \"share_seeds_within\": 1.0, \"seeds_over\": 0, \"mean_coverage\": 0.977066433504634, \"total_false_clear\": 104}, \"M3_plain+risk_uncal@0.05\": {\"alpha\": 0.05, \"mean_risk\": 0.002148497963555512, \"max_risk\": 0.0029635901778154107, \"sd_risk\": 0.0006821747151049316, \"share_seeds_within\": 1.0, \"seeds_over\": 0, \"mean_coverage\": 0.977066433504634\n"}
+,{"stream_name":"stderr","time":1829.840149085,"data":"multiprocessing.pool.RemoteTraceback: \n"}
+,{"stream_name":"stderr","time":1829.840437589,"data":"\"\"\"\n"}
+,{"stream_name":"stderr","time":1829.840447929,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":1829.84045204,"data":"  File \"/usr/lib/python3.13/multiprocessing/pool.py\", line 125, in worker\n"}
+,{"stream_name":"stderr","time":1829.840455997,"data":"    result = (True, func(*args, **kwds))\n"}
+,{"stream_name":"stderr","time":1829.840459426,"data":"                    ~~~~^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1829.840462954,"data":"  File \"/usr/lib/python3.13/multiprocessing/pool.py\", line 48, in mapstar\n"}
+,{"stream_name":"stderr","time":1829.840466714,"data":"    return list(map(*args))\n"}
+,{"stream_name":"stderr","time":1829.840470201,"data":"  File \"/kaggle/working/src/gst_recon/run_experiments.py\", line 218, in eval_seed\n"}
+,{"stream_name":"stderr","time":1829.840473737,"data":"    D = data(seed, cfg)\n"}
+,{"stream_name":"stderr","time":1829.840477074,"data":"  File \"/kaggle/working/src/gst_recon/run_experiments.py\", line 42, in data\n"}
+,{"stream_name":"stderr","time":1829.840480517,"data":"    gen.self_test(d, cfg)\n"}
+,{"stream_name":"stderr","time":1829.84048382,"data":"    ~~~~~~~~~~~~~^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1829.840487116,"data":"  File \"/kaggle/working/src/gst_recon/gen.py\", line 305, in self_test\n"}
+,{"stream_name":"stderr","time":1829.840490611,"data":"    assert _within(k, len(ok), p), f\"(a) noise {tag}: {k}/{len(ok)} vs {p}\"\n"}
+,{"stream_name":"stderr","time":1829.84050469,"data":"           ~~~~~~~^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1829.840507699,"data":"AssertionError: (a) noise round: 1850/4887 vs 0.35\n"}
+,{"stream_name":"stderr","time":1829.840510436,"data":"\"\"\"\n"}
+,{"stream_name":"stderr","time":1829.840516648,"data":"\n"}
+,{"stream_name":"stderr","time":1829.840519408,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stderr","time":1829.840522296,"data":"\n"}
+,{"stream_name":"stderr","time":1829.84053791,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":1829.841933795,"data":"  File \"\u003cfrozen runpy\u003e\", line 203, in _run_module_as_main\n"}
+,{"stream_name":"stderr","time":1829.841954041,"data":"  File \"\u003cfrozen runpy\u003e\", line 88, in _run_code\n"}
+,{"stream_name":"stderr","time":1829.841958765,"data":"  File \"/kaggle/working/src/gst_recon/run_experiments.py\", line 410, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":1829.841963392,"data":"    main()\n"}
+,{"stream_name":"stderr","time":1829.841967233,"data":"    ~~~~^^\n"}
+,{"stream_name":"stderr","time":1829.841971449,"data":"  File \"/kaggle/working/src/gst_recon/run_experiments.py\", line 406, in main\n"}
+,{"stream_name":"stderr","time":1829.841975602,"data":"    write(\"stage10_sweeps.json\", stage_sweeps(a.workers))\n"}
+,{"stream_name":"stderr","time":1829.841980699,"data":"                                 ~~~~~~~~~~~~^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1829.841985098,"data":"  File \"/kaggle/working/src/gst_recon/run_experiments.py\", line 346, in stage_sweeps\n"}
+,{"stream_name":"stderr","time":1829.841989975,"data":"    runs = _pool(eval_seed, [(s, cfg, models, cals, st4, (\"baselines\",)) for s in SEEDS[\"test\"]], workers)\n"}
+,{"stream_name":"stderr","time":1829.841995168,"data":"  File \"/kaggle/working/src/gst_recon/run_experiments.py\", line 79, in _pool\n"}
+,{"stream_name":"stderr","time":1829.842000218,"data":"    return p.map(fn, jobs)\n"}
+,{"stream_name":"stderr","time":1829.842004207,"data":"           ~~~~~^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1829.842008058,"data":"  File \"/usr/lib/python3.13/multiprocessing/pool.py\", line 367, in map\n"}
+,{"stream_name":"stderr","time":1829.842016165,"data":"    return self._map_async(func, iterable, mapstar, chunksize).get()\n"}
+,{"stream_name":"stderr","time":1829.842020246,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n"}
+,{"stream_name":"stderr","time":1829.842024615,"data":"  File \"/usr/lib/python3.13/multiprocessing/pool.py\", line 774, in get\n"}
+,{"stream_name":"stderr","time":1829.842028861,"data":"    raise self._value\n"}
+,{"stream_name":"stderr","time":1829.842032522,"data":"AssertionError: (a) noise round: 1850/4887 vs 0.35\n"}
+,{"stream_name":"stdout","time":1830.414182156,"data":"run_experiments exit 1\n"}
+,{"stream_name":"stderr","time":1833.136432249,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1833.136467182,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1833.443081871,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1833.443107905,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1834.380026403,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1835.584612515,"data":"[NbConvertApp] Writing 414529 bytes to __results__.html\n"}
+]

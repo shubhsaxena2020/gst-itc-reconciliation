@@ -1,0 +1,102 @@
+{
+ "results": [
+  {
+   "target": 1000,
+   "pr_rows": 1075,
+   "b2b_rows": 1049,
+   "candidate_pairs": 15233,
+   "pairs_per_row": 14.17,
+   "cleared": 790,
+   "seconds": {
+    "generate_and_write_inputs": 0.103,
+    "ingest": 0.072,
+    "candidates": 0.125,
+    "features": 1.162,
+    "scoring": 0.135,
+    "assignment": 0.027,
+    "decision": 0.001,
+    "report_csv": 0.166,
+    "report_xlsx": 2.228
+   },
+   "total_seconds": 3.92,
+   "peak_mb": 227.9
+  },
+  {
+   "target": 10000,
+   "pr_rows": 11091,
+   "b2b_rows": 10758,
+   "candidate_pairs": 181047,
+   "pairs_per_row": 16.32,
+   "cleared": 8391,
+   "seconds": {
+    "generate_and_write_inputs": 0.643,
+    "ingest": 0.371,
+    "candidates": 1.394,
+    "features": 10.398,
+    "scoring": 1.528,
+    "assignment": 0.4,
+    "decision": 0.002,
+    "report_csv": 1.812,
+    "report_xlsx": 26.422
+   },
+   "total_seconds": 42.33,
+   "peak_mb": 477.4
+  },
+  {
+   "target": 50000,
+   "pr_rows": 53727,
+   "b2b_rows": 52412,
+   "candidate_pairs": 1343846,
+   "pairs_per_row": 25.01,
+   "cleared": 40429,
+   "seconds": {
+    "generate_and_write_inputs": 2.982,
+    "ingest": 1.902,
+    "candidates": 8.947,
+    "features": 62.475,
+    "scoring": 10.828,
+    "assignment": 1.922,
+    "decision": 0.005,
+    "report_csv": 8.736,
+    "report_xlsx": 356.257
+   },
+   "total_seconds": 451.07,
+   "peak_mb": 1969.0
+  },
+  {
+   "target": 200000,
+   "pr_rows": 216964,
+   "b2b_rows": 211646,
+   "candidate_pairs": 2953863,
+   "pairs_per_row": 13.61,
+   "cleared": 163605,
+   "seconds": {
+    "generate_and_write_inputs": 12.107,
+    "ingest": 8.341,
+    "candidates": 32.671,
+    "features": 205.279,
+    "scoring": 25.886,
+    "assignment": 7.57,
+    "decision": 0.017,
+    "report_csv": 33.408,
+    "report_xlsx": 6531.373
+   },
+   "total_seconds": 6844.54,
+   "peak_mb": 4513.5
+  }
+ ],
+ "growth_exponent": {
+  "ingest": 0.9,
+  "candidates": 1.06,
+  "features": 0.99,
+  "scoring": 1.02,
+  "assignment": 1.06,
+  "decision": 0.52,
+  "report_csv": 1.0,
+  "report_xlsx": 1.49,
+  "candidate_pairs": 1.03,
+  "peak_mb": 0.58
+ },
+ "python": "3.13.18",
+ "cpu_count": 4
+}

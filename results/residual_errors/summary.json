@@ -1,0 +1,30 @@
+{
+ "0.005": {
+  "n": 11,
+  "by_kind": {
+   "value_mismatch": 4,
+   "match": 3,
+   "missing": 2,
+   "wrong_gstin_party": 1,
+   "timing": 1
+  },
+  "same_amount_share": 0.9090909090909091,
+  "same_gstin_share": 1.0,
+  "adjacent_number_share": 0.45454545454545453,
+  "median_date_gap": 1.0
+ },
+ "0.01": {
+  "n": 11,
+  "by_kind": {
+   "value_mismatch": 4,
+   "match": 3,
+   "missing": 2,
+   "wrong_gstin_party": 1,
+   "timing": 1
+  },
+  "same_amount_share": 0.9090909090909091,
+  "same_gstin_share": 1.0,
+  "adjacent_number_share": 0.45454545454545453,
+  "median_date_gap": 1.0
+ }
+}

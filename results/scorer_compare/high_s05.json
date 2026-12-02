@@ -1,0 +1,57 @@
+{
+ "seed": 5,
+ "noise": "high",
+ "scorers": {
+  "hgb": {
+   "argmax_0.5": {
+    "automation": 0.850173049011946,
+    "fcr": 0.0003939592908732764,
+    "recall": 0.9878017129509473
+   },
+   "0.001": {
+    "automation": 0.8028357709054371,
+    "fcr": 0.0,
+    "recall": 0.9331689592525305,
+    "certified": true
+   },
+   "0.0025": {
+    "automation": 0.8562018532990957,
+    "fcr": 0.0011735558742991263,
+    "recall": 0.9940306254866338,
+    "certified": true
+   },
+   "0.01": {
+    "automation": 0.8595511890141788,
+    "fcr": 0.0015586439797376282,
+    "recall": 0.9975343887879574,
+    "certified": true
+   }
+  },
+  "lr": {
+   "argmax_0.5": {
+    "automation": 0.8382270849614827,
+    "fcr": 0.0031965903036760787,
+    "recall": 0.97119127952245
+   },
+   "0.001": {
+    "automation": 0.0,
+    "fcr": 0.0,
+    "recall": 0.0,
+    "certified": false
+   },
+   "0.0025": {
+    "automation": 0.0,
+    "fcr": 0.0,
+    "recall": 0.0,
+    "certified": false
+   },
+   "0.01": {
+    "automation": 0.8582114547281456,
+    "fcr": 0.006504488096786783,
+    "recall": 0.9910459382299507,
+    "certified": true
+   }
+  }
+ },
+ "seconds": 103.9
+}

@@ -1,0 +1,12 @@
+{
+ "cases": {
+  "base": 950600,
+  "n": 3,
+  "noise": "high"
+ },
+ "raw_sum": 1019.0698419999999,
+ "cleared": 944,
+ "automation": 0.7795210569777044,
+ "fcr": 0.0,
+ "decisions_sha256": "51a3ae31fa272732bb00d43dd3d9bd1ff319eb9d371cb5e74952a3b0a72bc86f"
+}

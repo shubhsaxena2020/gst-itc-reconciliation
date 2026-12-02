@@ -1,0 +1,76 @@
+{
+ "scenario": "inv_noise",
+ "seed": 4,
+ "months": 50,
+ "rows": 21440,
+ "kinds": {
+  "match": 18608,
+  "value_mismatch": 904,
+  "missing": 710,
+  "timing": 521,
+  "split": 318,
+  "duplicate": 242,
+  "wrong_gstin_party": 132,
+  "consolidated": 5
+ },
+ "clearable": 0.8791977611940298,
+ "rows_per_month": 428.8,
+ "frozen": {
+  "0.01": {
+   "automation": 0.8657649253731343,
+   "fcr": 0.0034479043206551018,
+   "cleared": 18562,
+   "false": 64
+  },
+  "0.005": {
+   "automation": 0.8657649253731343,
+   "fcr": 0.0034479043206551018,
+   "cleared": 18562,
+   "false": 64
+  },
+  "0.001": {
+   "automation": 0.8444962686567165,
+   "fcr": 0.0013255274494642659,
+   "cleared": 18106,
+   "false": 24
+  }
+ },
+ "recert": {
+  "0.01": {
+   "automation": 0.8656953733330048,
+   "fcr": 0.0034410452231904997,
+   "over": 0.0,
+   "certified": 1.0
+  },
+  "0.005": {
+   "automation": 0.8653631780760149,
+   "fcr": 0.0033991916938463174,
+   "over": 0.0,
+   "certified": 1.0
+  },
+  "0.001": {
+   "automation": 0.6920814400865017,
+   "fcr": 0.0005294645049990106,
+   "over": 0.2,
+   "certified": 1.0
+  }
+ },
+ "retrain": {
+  "0.001": {
+   "automation": 0.8065710743789092,
+   "fcr": 0.0005129917606568562,
+   "certified": 1.0,
+   "over": 0.2
+  },
+  "0.01": {
+   "automation": 0.8669109329154399,
+   "fcr": 0.003500626757605411,
+   "certified": 1.0,
+   "over": 0.0
+  }
+ },
+ "seconds": {
+  "generate": 22.5,
+  "total": 91.9
+ }
+}

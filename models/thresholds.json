@@ -1,0 +1,16 @@
+{
+ "family": "hgb",
+ "params": {
+  "learning_rate": 0.13453623138897747,
+  "max_leaf_nodes": 22,
+  "l2_regularization": 0.001967588408486994,
+  "min_samples_leaf": 88
+ },
+ "calibration": "platt",
+ "delta": 0.1,
+ "thresholds": {
+  "0.01": 0.49809361013960923,
+  "0.005": 0.49809361013960923,
+  "0.001": 0.9813067207298595
+ }
+}

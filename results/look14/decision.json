@@ -1,0 +1,110 @@
+{
+ "look": 14,
+ "candidate": "C1",
+ "seeds": 106,
+ "bar": 0.0035714285714285718,
+ "cv_0001": {
+  "shipped": 0.8190886638731047,
+  "c1": 0.8439744917972943
+ },
+ "gain": 0.02488582792418973,
+ "gain_sd": 0.059268667786244046,
+ "d": 0.41988168207090365,
+ "ahead": 66,
+ "tied": 0,
+ "p_one_sided": 1.75592702062509e-05,
+ "eligibility": {
+  "cv_fcr_0.001_within_target": true,
+  "cv_fcr_0.01_within_target": true,
+  "over_target_0.001_within_2.5_points": true
+ },
+ "passes_rule": true,
+ "cv20_gain": 0.014405060653006002,
+ "cv20_d": 0.2421850917465151,
+ "cv_fcr": {
+  "shipped": {
+   "0.001": 0.000532486918217817,
+   "0.01": 0.0023495763307212316
+  },
+  "c1": {
+   "0.001": 0.0005496295037639011,
+   "0.01": 0.0023495763307212316
+  }
+ },
+ "cv_over_0001": {
+  "shipped": 0.1009433962264151,
+  "c1": 0.10943396226415095
+ },
+ "test": {
+  "0.01": {
+   "shipped": {
+    "automation": 0.8620623141400134,
+    "fcr": 0.002300419654813459,
+    "false_clear": 1900,
+    "cleared": 823172,
+    "certified": 106,
+    "runs_over_target": 0
+   },
+   "c1": {
+    "automation": 0.8620623141400134,
+    "fcr": 0.002300419654813459,
+    "false_clear": 1900,
+    "cleared": 823172,
+    "certified": 106,
+    "runs_over_target": 0
+   }
+  },
+  "0.005": {
+   "shipped": {
+    "automation": 0.8620623141400134,
+    "fcr": 0.002300419654813459,
+    "false_clear": 1900,
+    "cleared": 823172,
+    "certified": 106,
+    "runs_over_target": 0
+   },
+   "c1": {
+    "automation": 0.8620623141400134,
+    "fcr": 0.002300419654813459,
+    "false_clear": 1900,
+    "cleared": 823172,
+    "certified": 106,
+    "runs_over_target": 0
+   }
+  },
+  "0.001": {
+   "shipped": {
+    "automation": 0.8403405214880755,
+    "fcr": 0.0005402692615378876,
+    "false_clear": 441,
+    "cleared": 802358,
+    "certified": 106,
+    "runs_over_target": 14
+   },
+   "c1": {
+    "automation": 0.8352910848923937,
+    "fcr": 0.0005319970622318786,
+    "false_clear": 434,
+    "cleared": 797432,
+    "certified": 105,
+    "runs_over_target": 13
+   }
+  }
+ },
+ "no_harm_veto": {
+  "0.01": {
+   "automation_not_lower": true,
+   "fcr_not_higher": true
+  },
+  "0.005": {
+   "automation_not_lower": true,
+   "fcr_not_higher": true
+  },
+  "0.001": {
+   "automation_not_lower": false,
+   "fcr_not_higher": true
+  }
+ },
+ "no_harm": false,
+ "adopt": false
+}

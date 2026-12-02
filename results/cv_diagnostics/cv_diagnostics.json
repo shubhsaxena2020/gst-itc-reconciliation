@@ -1,0 +1,197 @@
+{
+ "months": 50,
+ "seeds": [
+  950000,
+  950049
+ ],
+ "folds": 5,
+ "params": {
+  "learning_rate": 0.13453623138897747,
+  "max_leaf_nodes": 22,
+  "l2_regularization": 0.001967588408486994,
+  "min_samples_leaf": 88
+ },
+ "threshold_0_001": 0.9813067207298595,
+ "entries": 21885,
+ "cleared": 18547,
+ "wrong": 7,
+ "fcr": 0.0003774195287647598,
+ "automation": 0.847475439798949,
+ "reliability": [
+  {
+   "bin": "[0, 0.5)",
+   "n": 5,
+   "mean_prob": 0.4636610158164075,
+   "share_correct": 1.0
+  },
+  {
+   "bin": "[0.5, 0.9)",
+   "n": 122,
+   "mean_prob": 0.786537336073989,
+   "share_correct": 0.7540983606557377
+  },
+  {
+   "bin": "[0.9, 0.99)",
+   "n": 262,
+   "mean_prob": 0.9627801834886114,
+   "share_correct": 0.9732824427480916
+  },
+  {
+   "bin": "[0.99, 0.999)",
+   "n": 1161,
+   "mean_prob": 0.9971019132288529,
+   "share_correct": 0.9948320413436692
+  },
+  {
+   "bin": "[0.999, 0.9999)",
+   "n": 5791,
+   "mean_prob": 0.9997239882168499,
+   "share_correct": 1.0
+  },
+  {
+   "bin": "[0.9999, 1]",
+   "n": 11497,
+   "mean_prob": 0.9999458966568071,
+   "share_correct": 0.9999130207880317
+  }
+ ],
+ "by_kind": [
+  {
+   "kind": "consolidated",
+   "entries": 5,
+   "cleared": 0,
+   "wrong": 0,
+   "cleared_%": 0.0
+  },
+  {
+   "kind": "duplicate",
+   "entries": 299,
+   "cleared": 151,
+   "wrong": 0,
+   "cleared_%": 50.5
+  },
+  {
+   "kind": "match",
+   "entries": 18839,
+   "cleared": 18392,
+   "wrong": 3,
+   "cleared_%": 97.6
+  },
+  {
+   "kind": "missing",
+   "entries": 761,
+   "cleared": 1,
+   "wrong": 1,
+   "cleared_%": 0.1
+  },
+  {
+   "kind": "split",
+   "entries": 350,
+   "cleared": 0,
+   "wrong": 0,
+   "cleared_%": 0.0
+  },
+  {
+   "kind": "timing",
+   "entries": 528,
+   "cleared": 0,
+   "wrong": 0,
+   "cleared_%": 0.0
+  },
+  {
+   "kind": "value_mismatch",
+   "entries": 957,
+   "cleared": 3,
+   "wrong": 3,
+   "cleared_%": 0.3
+  },
+  {
+   "kind": "wrong_gstin_party",
+   "entries": 146,
+   "cleared": 0,
+   "wrong": 0,
+   "cleared_%": 0.0
+  }
+ ],
+ "by_supplier_size": [
+  {
+   "supplier_size": "1",
+   "entries": 1827,
+   "cleared": 1734,
+   "wrong": 2,
+   "cleared_%": 94.9
+  },
+  {
+   "supplier_size": "2-5",
+   "entries": 4357,
+   "cleared": 3698,
+   "wrong": 2,
+   "cleared_%": 84.9
+  },
+  {
+   "supplier_size": "6-20",
+   "entries": 12051,
+   "cleared": 10060,
+   "wrong": 3,
+   "cleared_%": 83.5
+  },
+  {
+   "supplier_size": ">20",
+   "entries": 3650,
+   "cleared": 3055,
+   "wrong": 0,
+   "cleared_%": 83.7
+  }
+ ],
+ "wrong_examples": [
+  {
+   "case": "tr009",
+   "supplier_gstin": "07PGBHP7705F1ZJ",
+   "inv_no": "A1700",
+   "kind": "missing",
+   "noise": ""
+  },
+  {
+   "case": "tr015",
+   "supplier_gstin": "29QSFHL2625R1Z5",
+   "inv_no": "BL-2025-26-2682",
+   "kind": "value_mismatch",
+   "noise": ""
+  },
+  {
+   "case": "tr020",
+   "supplier_gstin": "32GKLCQ1332K1ZR",
+   "inv_no": "INV/2025-26/1624",
+   "kind": "value_mismatch",
+   "noise": ""
+  },
+  {
+   "case": "tr027",
+   "supplier_gstin": "08ALPFK9493W1Z0",
+   "inv_no": "A1884",
+   "kind": "match",
+   "noise": "typo"
+  },
+  {
+   "case": "tr027",
+   "supplier_gstin": "19OGZPS6487X1ZT",
+   "inv_no": "INV-01705",
+   "kind": "value_mismatch",
+   "noise": ""
+  },
+  {
+   "case": "tr040",
+   "supplier_gstin": "29BHGFQ1651W1ZL",
+   "inv_no": "A3958",
+   "kind": "match",
+   "noise": "typo,date,gstin_typo"
+  },
+  {
+   "case": "tr043",
+   "supplier_gstin": "32CDCCK5408X1ZQ",
+   "inv_no": "GST/2025-26/710",
+   "kind": "match",
+   "noise": "typo"
+  }
+ ]
+}

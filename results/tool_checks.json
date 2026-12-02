@@ -1,0 +1,49 @@
+{
+ "model_sha256_16": "1914272f4eb128d4",
+ "model_family": "hgb",
+ "workflow": {
+  "0.01": {
+   "certified": true,
+   "threshold": 0.49809361013960923,
+   "n": 1492,
+   "cleared": 1216,
+   "false": 0,
+   "clearable": 1260,
+   "automation": 0.8150134048257373,
+   "fcr": 0.0
+  },
+  "0.005": {
+   "certified": true,
+   "threshold": 0.6181677434767294,
+   "n": 1492,
+   "cleared": 1216,
+   "false": 0,
+   "clearable": 1260,
+   "automation": 0.8150134048257373,
+   "fcr": 0.0
+  },
+  "0.001": {
+   "certified": false
+  },
+  "split": {
+   "vendors": 150,
+   "cal_vendors": 75,
+   "cal_rows": 1508,
+   "test_rows": 1492,
+   "seed": 0
+  }
+ },
+ "anonymiser": {
+  "rows": 3000,
+  "identical_decisions": 3000,
+  "cleared": 2432,
+  "full": {
+   "n": 3000,
+   "cleared": 2432,
+   "false": 0,
+   "clearable": 2532,
+   "automation": 0.8106666666666666,
+   "fcr": 0.0
+  }
+ }
+}

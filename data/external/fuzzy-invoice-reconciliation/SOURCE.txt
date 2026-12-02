@@ -1,0 +1,3 @@
+Source: "Fuzzy Invoice Reconciliation" by abishek9324, Kaggle, MIT licence (copy of LICENSE alongside).
+https://www.kaggle.com/datasets/abishek9324/fuzzy-invoice-reconciliation (last updated 2026-08-27, downloaded 2026-11-27).
+Used unchanged for external validation (scripts/external.py).

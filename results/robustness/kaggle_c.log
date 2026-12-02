@@ -1,0 +1,73 @@
+[{"stream_name":"stdout","time":1.042947192,"data":"installing: ['rapidfuzz']\n"}
+,{"stream_name":"stdout","time":11.27516654,"data":"sklearn 1.6.1\n"}
+,{"stream_name":"stdout","time":95.939259927,"data":"base seed 1: frozen fcr@1% 0.0029 @0.1% 0.0006 auto@1% 0.864 | recert auto@0.1% 0.847 over 0.20 | retrain auto@0.1% 0.836 (82.7s)\n"}
+,{"stream_name":"stdout","time":98.581631704,"data":"base seed 2: frozen fcr@1% 0.0026 @0.1% 0.0004 auto@1% 0.862 | recert auto@0.1% 0.842 over 0.00 | retrain auto@0.1% 0.830 (85.3s)\n"}
+,{"stream_name":"stdout","time":103.306155779,"data":"base seed 0: frozen fcr@1% 0.0026 @0.1% 0.0005 auto@1% 0.863 | recert auto@0.1% 0.853 over 0.00 | retrain auto@0.1% 0.765 (90.0s)\n"}
+,{"stream_name":"stdout","time":108.181516888,"data":"base seed 3: frozen fcr@1% 0.0021 @0.1% 0.0002 auto@1% 0.863 | recert auto@0.1% 0.855 over 0.20 | retrain auto@0.1% 0.853 (94.9s)\n"}
+,{"stream_name":"stdout","time":180.403032081,"data":"base seed 4: frozen fcr@1% 0.0016 @0.1% 0.0003 auto@1% 0.866 | recert auto@0.1% 0.858 over 0.00 | retrain auto@0.1% 0.859 (84.4s)\n"}
+,{"stream_name":"stdout","time":187.496585803,"data":"base seed 5: frozen fcr@1% 0.0021 @0.1% 0.0006 auto@1% 0.862 | recert auto@0.1% 0.829 over 0.10 | retrain auto@0.1% 0.819 (88.9s)\n"}
+,{"stream_name":"stdout","time":193.20952507,"data":"base seed 6: frozen fcr@1% 0.0026 @0.1% 0.0008 auto@1% 0.861 | recert auto@0.1% 0.833 over 0.10 | retrain auto@0.1% 0.421 (89.9s)\n"}
+,{"stream_name":"stdout","time":200.692550041,"data":"base seed 7: frozen fcr@1% 0.0020 @0.1% 0.0005 auto@1% 0.865 | recert auto@0.1% 0.839 over 0.00 | retrain auto@0.1% 0.857 (92.5s)\n"}
+,{"stream_name":"stdout","time":262.887645384,"data":"base seed 8: frozen fcr@1% 0.0022 @0.1% 0.0005 auto@1% 0.864 | recert auto@0.1% 0.851 over 0.10 | retrain auto@0.1% 0.847 (82.5s)\n"}
+,{"stream_name":"stdout","time":275.726072682,"data":"base seed 9: frozen fcr@1% 0.0019 @0.1% 0.0001 auto@1% 0.858 | recert auto@0.1% 0.851 over 0.10 | retrain auto@0.1% 0.849 (88.2s)\n"}
+,{"stream_name":"stdout","time":284.823225853,"data":"base seed 10: frozen fcr@1% 0.0026 @0.1% 0.0008 auto@1% 0.863 | recert auto@0.1% 0.834 over 0.20 | retrain auto@0.1% 0.842 (91.6s)\n"}
+,{"stream_name":"stdout","time":297.482195041,"data":"base seed 11: frozen fcr@1% 0.0022 @0.1% 0.0002 auto@1% 0.860 | recert auto@0.1% 0.852 over 0.10 | retrain auto@0.1% 0.766 (96.8s)\n"}
+,{"stream_name":"stdout","time":349.954975309,"data":"base seed 12: frozen fcr@1% 0.0026 @0.1% 0.0004 auto@1% 0.863 | recert auto@0.1% 0.850 over 0.00 | retrain auto@0.1% 0.848 (87.0s)\n"}
+,{"stream_name":"stdout","time":367.785203437,"data":"base seed 13: frozen fcr@1% 0.0020 @0.1% 0.0004 auto@1% 0.862 | recert auto@0.1% 0.855 over 0.00 | retrain auto@0.1% 0.755 (92.0s)\n"}
+,{"stream_name":"stdout","time":379.530966049,"data":"base seed 14: frozen fcr@1% 0.0022 @0.1% 0.0005 auto@1% 0.865 | recert auto@0.1% 0.853 over 0.10 | retrain auto@0.1% 0.767 (94.7s)\n"}
+,{"stream_name":"stdout","time":393.911738877,"data":"base seed 15: frozen fcr@1% 0.0022 @0.1% 0.0004 auto@1% 0.861 | recert auto@0.1% 0.848 over 0.20 | retrain auto@0.1% 0.849 (96.4s)\n"}
+,{"stream_name":"stdout","time":443.678624172,"data":"base seed 16: frozen fcr@1% 0.0030 @0.1% 0.0010 auto@1% 0.863 | recert auto@0.1% 0.803 over 0.10 | retrain auto@0.1% 0.840 (93.7s)\n"}
+,{"stream_name":"stdout","time":446.789886205,"data":"base seed 17: frozen fcr@1% 0.0019 @0.1% 0.0004 auto@1% 0.862 | recert auto@0.1% 0.846 over 0.10 | retrain auto@0.1% 0.424 (79.0s)\n"}
+,{"stream_name":"stdout","time":472.464571698,"data":"base seed 18: frozen fcr@1% 0.0023 @0.1% 0.0005 auto@1% 0.858 | recert auto@0.1% 0.846 over 0.00 | retrain auto@0.1% 0.760 (92.9s)\n"}
+,{"stream_name":"stdout","time":479.466448194,"data":"base seed 19: frozen fcr@1% 0.0029 @0.1% 0.0007 auto@1% 0.867 | recert auto@0.1% 0.849 over 0.00 | retrain auto@0.1% 0.761 (85.5s)\n"}
+,{"stream_name":"stdout","time":524.833035106,"data":"mismatch2x seed 0: frozen fcr@1% 0.0049 @0.1% 0.0007 auto@1% 0.736 | recert auto@0.1% 0.716 over 0.20 | retrain auto@0.1% 0.654 (81.1s)\n"}
+,{"stream_name":"stdout","time":530.802047399,"data":"mismatch2x seed 1: frozen fcr@1% 0.0051 @0.1% 0.0004 auto@1% 0.736 | recert auto@0.1% 0.722 over 0.10 | retrain auto@0.1% 0.716 (84.0s)\n"}
+,{"stream_name":"stdout","time":552.308430234,"data":"mismatch2x seed 2: frozen fcr@1% 0.0043 @0.1% 0.0008 auto@1% 0.731 | recert auto@0.1% 0.696 over 0.10 | retrain auto@0.1% 0.704 (79.8s)\n"}
+,{"stream_name":"stdout","time":560.614384734,"data":"mismatch2x seed 3: frozen fcr@1% 0.0043 @0.1% 0.0007 auto@1% 0.731 | recert auto@0.1% 0.710 over 0.00 | retrain auto@0.1% 0.710 (81.1s)\n"}
+,{"stream_name":"stdout","time":602.991693243,"data":"mismatch2x seed 4: frozen fcr@1% 0.0048 @0.1% 0.0006 auto@1% 0.736 | recert auto@0.1% 0.720 over 0.10 | retrain auto@0.1% 0.715 (78.1s)\n"}
+,{"stream_name":"stdout","time":617.500895477,"data":"mismatch2x seed 5: frozen fcr@1% 0.0040 @0.1% 0.0006 auto@1% 0.731 | recert auto@0.1% 0.707 over 0.20 | retrain auto@0.1% 0.642 (86.7s)\n"}
+,{"stream_name":"stdout","time":631.086045468,"data":"mismatch2x seed 6: frozen fcr@1% 0.0049 @0.1% 0.0003 auto@1% 0.737 | recert auto@0.1% 0.725 over 0.00 | retrain auto@0.1% 0.727 (78.7s)\n"}
+,{"stream_name":"stdout","time":659.965538516,"data":"mismatch2x seed 7: frozen fcr@1% 0.0034 @0.1% 0.0004 auto@1% 0.735 | recert auto@0.1% 0.724 over 0.00 | retrain auto@0.1% 0.723 (99.3s)\n"}
+,{"stream_name":"stdout","time":683.331708085,"data":"mismatch2x seed 8: frozen fcr@1% 0.0052 @0.1% 0.0010 auto@1% 0.733 | recert auto@0.1% 0.694 over 0.30 | retrain auto@0.1% 0.700 (80.3s)\n"}
+,{"stream_name":"stdout","time":699.84881195,"data":"mismatch2x seed 9: frozen fcr@1% 0.0036 @0.1% 0.0002 auto@1% 0.732 | recert auto@0.1% 0.722 over 0.00 | retrain auto@0.1% 0.720 (82.3s)\n"}
+,{"stream_name":"stdout","time":719.083134192,"data":"mismatch2x seed 10: frozen fcr@1% 0.0052 @0.1% 0.0008 auto@1% 0.732 | recert auto@0.1% 0.701 over 0.10 | retrain auto@0.1% 0.682 (88.0s)\n"}
+,{"stream_name":"stdout","time":740.992296355,"data":"mismatch2x seed 11: frozen fcr@1% 0.0042 @0.1% 0.0003 auto@1% 0.732 | recert auto@0.1% 0.722 over 0.00 | retrain auto@0.1% 0.360 (81.0s)\n"}
+,{"stream_name":"stdout","time":766.72160157,"data":"mismatch2x seed 12: frozen fcr@1% 0.0036 @0.1% 0.0004 auto@1% 0.734 | recert auto@0.1% 0.722 over 0.10 | retrain auto@0.1% 0.722 (83.4s)\n"}
+,{"stream_name":"stdout","time":789.954796009,"data":"mismatch2x seed 13: frozen fcr@1% 0.0053 @0.1% 0.0006 auto@1% 0.731 | recert auto@0.1% 0.712 over 0.20 | retrain auto@0.1% 0.709 (90.1s)\n"}
+,{"stream_name":"stdout","time":801.152900924,"data":"mismatch2x seed 14: frozen fcr@1% 0.0044 @0.1% 0.0003 auto@1% 0.731 | recert auto@0.1% 0.720 over 0.20 | retrain auto@0.1% 0.721 (82.0s)\n"}
+,{"stream_name":"stdout","time":824.95883474,"data":"mismatch2x seed 15: frozen fcr@1% 0.0041 @0.1% 0.0006 auto@1% 0.733 | recert auto@0.1% 0.716 over 0.20 | retrain auto@0.1% 0.716 (83.9s)\n"}
+,{"stream_name":"stdout","time":855.944158232,"data":"mismatch2x seed 16: frozen fcr@1% 0.0047 @0.1% 0.0005 auto@1% 0.735 | recert auto@0.1% 0.718 over 0.10 | retrain auto@0.1% 0.721 (89.2s)\n"}
+,{"stream_name":"stdout","time":875.472196977,"data":"mismatch2x seed 17: frozen fcr@1% 0.0046 @0.1% 0.0006 auto@1% 0.734 | recert auto@0.1% 0.717 over 0.00 | retrain auto@0.1% 0.707 (85.5s)\n"}
+,{"stream_name":"stdout","time":888.788125652,"data":"mismatch2x seed 18: frozen fcr@1% 0.0043 @0.1% 0.0005 auto@1% 0.729 | recert auto@0.1% 0.706 over 0.00 | retrain auto@0.1% 0.703 (87.6s)\n"}
+,{"stream_name":"stdout","time":915.054752992,"data":"mismatch2x seed 19: frozen fcr@1% 0.0041 @0.1% 0.0004 auto@1% 0.729 | recert auto@0.1% 0.717 over 0.10 | retrain auto@0.1% 0.716 (90.1s)\n"}
+,{"stream_name":"stdout","time":982.152480991,"data":"concentrated seed 0: frozen fcr@1% 0.0027 @0.1% 0.0005 auto@1% 0.861 | recert auto@0.1% 0.812 over 0.00 | retrain auto@0.1% 0.842 (126.2s)\n"}
+,{"stream_name":"stdout","time":1013.437513532,"data":"concentrated seed 1: frozen fcr@1% 0.0029 @0.1% 0.0005 auto@1% 0.858 | recert auto@0.1% 0.839 over 0.00 | retrain auto@0.1% 0.844 (137.9s)\n"}
+,{"stream_name":"stdout","time":1014.707168875,"data":"concentrated seed 2: frozen fcr@1% 0.0024 @0.1% 0.0005 auto@1% 0.868 | recert auto@0.1% 0.836 over 0.10 | retrain auto@0.1% 0.842 (125.9s)\n"}
+,{"stream_name":"stdout","time":1050.774180787,"data":"concentrated seed 3: frozen fcr@1% 0.0029 @0.1% 0.0007 auto@1% 0.863 | recert auto@0.1% 0.726 over 0.00 | retrain auto@0.1% 0.410 (135.7s)\n"}
+,{"stream_name":"stdout","time":1134.229782479,"data":"concentrated seed 4: frozen fcr@1% 0.0021 @0.1% 0.0007 auto@1% 0.861 | recert auto@0.1% 0.662 over 0.20 | retrain auto@0.1% 0.800 (152.0s)\n"}
+,{"stream_name":"stdout","time":1146.431439042,"data":"concentrated seed 5: frozen fcr@1% 0.0023 @0.1% 0.0002 auto@1% 0.856 | recert auto@0.1% 0.846 over 0.00 | retrain auto@0.1% 0.841 (133.0s)\n"}
+,{"stream_name":"stdout","time":1150.435804875,"data":"concentrated seed 6: frozen fcr@1% 0.0021 @0.1% 0.0004 auto@1% 0.862 | recert auto@0.1% 0.843 over 0.20 | retrain auto@0.1% 0.824 (135.7s)\n"}
+,{"stream_name":"stdout","time":1186.630421831,"data":"concentrated seed 7: frozen fcr@1% 0.0026 @0.1% 0.0008 auto@1% 0.862 | recert auto@0.1% 0.831 over 0.20 | retrain auto@0.1% 0.842 (135.8s)\n"}
+,{"stream_name":"stdout","time":1265.59891919,"data":"concentrated seed 8: frozen fcr@1% 0.0031 @0.1% 0.0008 auto@1% 0.862 | recert auto@0.1% 0.822 over 0.20 | retrain auto@0.1% 0.838 (131.3s)\n"}
+,{"stream_name":"stdout","time":1281.461145329,"data":"concentrated seed 10: frozen fcr@1% 0.0022 @0.1% 0.0005 auto@1% 0.863 | recert auto@0.1% 0.848 over 0.20 | retrain auto@0.1% 0.420 (131.0s)\n"}
+,{"stream_name":"stdout","time":1284.191574896,"data":"concentrated seed 9: frozen fcr@1% 0.0022 @0.1% 0.0004 auto@1% 0.860 | recert auto@0.1% 0.594 over 0.10 | retrain auto@0.1% 0.844 (137.7s)\n"}
+,{"stream_name":"stdout","time":1338.753541644,"data":"concentrated seed 11: frozen fcr@1% 0.0019 @0.1% 0.0001 auto@1% 0.863 | recert auto@0.1% 0.854 over 0.10 | retrain auto@0.1% 0.852 (152.1s)\n"}
+,{"stream_name":"stdout","time":1416.491574157,"data":"concentrated seed 13: frozen fcr@1% 0.0033 @0.1% 0.0007 auto@1% 0.863 | recert auto@0.1% 0.782 over 0.10 | retrain auto@0.1% 0.820 (135.0s)\n"}
+,{"stream_name":"stdout","time":1426.743694819,"data":"concentrated seed 12: frozen fcr@1% 0.0030 @0.1% 0.0003 auto@1% 0.857 | recert auto@0.1% 0.842 over 0.10 | retrain auto@0.1% 0.836 (161.1s)\n"}
+,{"stream_name":"stdout","time":1436.940025806,"data":"concentrated seed 14: frozen fcr@1% 0.0026 @0.1% 0.0006 auto@1% 0.861 | recert auto@0.1% 0.844 over 0.00 | retrain auto@0.1% 0.846 (152.7s)\n"}
+,{"stream_name":"stdout","time":1488.636171822,"data":"concentrated seed 15: frozen fcr@1% 0.0020 @0.1% 0.0005 auto@1% 0.865 | recert auto@0.1% 0.822 over 0.10 | retrain auto@0.1% 0.849 (149.8s)\n"}
+,{"stream_name":"stdout","time":1551.240455053,"data":"concentrated seed 17: frozen fcr@1% 0.0026 @0.1% 0.0006 auto@1% 0.862 | recert auto@0.1% 0.840 over 0.00 | retrain auto@0.1% 0.841 (124.5s)\n"}
+,{"stream_name":"stdout","time":1553.712011093,"data":"concentrated seed 16: frozen fcr@1% 0.0018 @0.1% 0.0006 auto@1% 0.863 | recert auto@0.1% 0.705 over 0.20 | retrain auto@0.1% 0.814 (137.2s)\n"}
+,{"stream_name":"stdout","time":1573.983248647,"data":"concentrated seed 18: frozen fcr@1% 0.0023 @0.1% 0.0003 auto@1% 0.861 | recert auto@0.1% 0.847 over 0.20 | retrain auto@0.1% 0.836 (137.0s)\n"}
+,{"stream_name":"stdout","time":1608.842934946,"data":"concentrated seed 19: frozen fcr@1% 0.0021 @0.1% 0.0005 auto@1% 0.860 | recert auto@0.1% 0.845 over 0.10 | retrain auto@0.1% 0.847 (120.2s)\n"}
+,{"stream_name":"stdout","time":1608.949801263,"data":"base          n=20 rows/mo    449 | frozen @1% auto 0.863 fcr 0.232% [0.217, 0.248] @0.1% auto 0.850 fcr 0.049% [0.042, 0.056] | recert @0.1% auto 0.845 over 0.08 | retrain @0.1% auto 0.777 over 0.10\n"}
+,{"stream_name":"stdout","time":1608.949834479,"data":"mismatch2x    n=20 rows/mo    453 | frozen @1% auto 0.733 fcr 0.445% [0.422, 0.468] @0.1% auto 0.721 fcr 0.054% [0.046, 0.062] | recert @0.1% auto 0.714 over 0.10 | retrain @0.1% auto 0.688 over 0.10\n"}
+,{"stream_name":"stdout","time":1608.949839412,"data":"concentrated  n=20 rows/mo    417 | frozen @1% auto 0.861 fcr 0.246% [0.230, 0.263] @0.1% auto 0.846 fcr 0.050% [0.043, 0.058] | recert @0.1% auto 0.802 over 0.11 | retrain @0.1% auto 0.794 over 0.12\n"}
+,{"stream_name":"stdout","time":1609.339310468,"data":"robustness_cv exit 0\n"}
+,{"stream_name":"stderr","time":1612.44234053,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1612.442426193,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1612.810260435,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1612.810292946,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1614.090163614,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1615.396222465,"data":"[NbConvertApp] Writing 535733 bytes to __results__.html\n"}
+]

@@ -1,0 +1,14 @@
+[{"stream_name":"stdout","time":8.535053571,"data":"data dir /kaggle/input/datasets/benchmarkteam/benchrec-real-world-cash-reconciliation-dataset\n"}
+,{"stream_name":"stdout","time":93.041961698,"data":"cases: train 38, calibration 65, test 44 | pairs: 26383, 89517, 59950 | 80s\n"}
+,{"stream_name":"stdout","time":112.963994281,"data":"seed 0: a=0.01: auto 0.976 fcr 0.0030, a=0.005: auto 0.971 fcr 0.0014, a=0.001: auto 0.951 fcr 0.0002, a=0.0005: auto 0.000 fcr 0.0000, at rule FCR: 0.677 | hybrid: a=0.01: auto 0.978 fcr 0.0038, a=0.005: auto 0.972 fcr 0.0017, a=0.001: auto 0.953 fcr 0.0002, a=0.0005: auto 0.000 fcr 0.0000, hybrid at rule FCR: 0.917\n"}
+,{"stream_name":"stdout","time":121.973662692,"data":"seed 1: a=0.01: auto 0.976 fcr 0.0042, a=0.005: auto 0.971 fcr 0.0027, a=0.001: auto 0.936 fcr 0.0004, a=0.0005: auto 0.000 fcr 0.0000, at rule FCR: 0.319 | hybrid: a=0.01: auto 0.977 fcr 0.0045, a=0.005: auto 0.972 fcr 0.0030, a=0.001: auto 0.946 fcr 0.0004, a=0.0005: auto 0.000 fcr 0.0000, hybrid at rule FCR: 0.917\n"}
+,{"stream_name":"stdout","time":131.010275713,"data":"seed 2: a=0.01: auto 0.976 fcr 0.0034, a=0.005: auto 0.971 fcr 0.0020, a=0.001: auto 0.379 fcr 0.0005, a=0.0005: auto 0.000 fcr 0.0000, at rule FCR: 0.235 | hybrid: a=0.01: auto 0.977 fcr 0.0043, a=0.005: auto 0.971 fcr 0.0020, a=0.001: auto 0.945 fcr 0.0004, a=0.0005: auto 0.000 fcr 0.0000, hybrid at rule FCR: 0.917\n"}
+,{"stream_name":"stdout","time":131.012534155,"data":"BENCHREC DONE {\"cases\": {\"train\": 38, \"calibration\": 65, \"test\": 44}, \"entries\": {\"train\": 6376, \"calibration\": 24327, \"test\": 16709}, \"test_candidate_recall\": 0.9780956370818122, \"rule_unique_exact_amount\": {\"automation\": 0.9165120593692022, \"fcr\": 0.0001305994514823038, \"recall\": 0.9359413202933985}, \"seconds\": 118.0}\n"}
+,{"stream_name":"stdout","time":131.436429375,"data":"benchrec exit 0\n"}
+,{"stream_name":"stderr","time":134.212024298,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":134.212088245,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":134.554506105,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":134.554534857,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":135.704069476,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":136.963122569,"data":"[NbConvertApp] Writing 324439 bytes to __results__.html\n"}
+]

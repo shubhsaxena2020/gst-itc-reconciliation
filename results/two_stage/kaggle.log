@@ -1,0 +1,32 @@
+[{"stream_name":"stdout","time":0.825395366,"data":"installing: ['rapidfuzz']\n"}
+,{"stream_name":"stdout","time":240.205566861,"data":"seed 3 current: cv auto@0.1% 0.084 | test@0.1% old 0.795 fresh2 0.795\n"}
+,{"stream_name":"stdout","time":240.205637931,"data":"seed 3 two_stage: cv auto@0.1% 0.826 | test@0.1% old 0.849 fresh2 0.846\n"}
+,{"stream_name":"stdout","time":249.098918609,"data":"seed 2 current: cv auto@0.1% 0.586 | test@0.1% old 0.852 fresh2 0.847\n"}
+,{"stream_name":"stdout","time":249.098959139,"data":"seed 2 two_stage: cv auto@0.1% 0.749 | test@0.1% old 0.855 fresh2 0.852\n"}
+,{"stream_name":"stdout","time":251.202311853,"data":"seed 0 current: cv auto@0.1% 0.204 | test@0.1% old 0.833 fresh2 0.832\n"}
+,{"stream_name":"stdout","time":251.202353633,"data":"seed 0 two_stage: cv auto@0.1% 0.852 | test@0.1% old 0.818 fresh2 0.817\n"}
+,{"stream_name":"stdout","time":256.90045626,"data":"seed 1 current: cv auto@0.1% 0.470 | test@0.1% old 0.852 fresh2 0.845\n"}
+,{"stream_name":"stdout","time":256.90060402,"data":"seed 1 two_stage: cv auto@0.1% 0.551 | test@0.1% old 0.857 fresh2 0.850\n"}
+,{"stream_name":"stdout","time":473.43808624,"data":"seed 6 current: cv auto@0.1% 0.831 | test@0.1% old 0.854 fresh2 0.852\n"}
+,{"stream_name":"stdout","time":473.43816449,"data":"seed 6 two_stage: cv auto@0.1% 0.510 | test@0.1% old 0.855 fresh2 0.853\n"}
+,{"stream_name":"stdout","time":484.125119684,"data":"seed 4 current: cv auto@0.1% 0.723 | test@0.1% old 0.853 fresh2 0.854\n"}
+,{"stream_name":"stdout","time":484.125179564,"data":"seed 4 two_stage: cv auto@0.1% 0.473 | test@0.1% old 0.851 fresh2 0.851\n"}
+,{"stream_name":"stdout","time":489.581250215,"data":"seed 5 current: cv auto@0.1% 0.400 | test@0.1% old 0.849 fresh2 0.852\n"}
+,{"stream_name":"stdout","time":489.581293525,"data":"seed 5 two_stage: cv auto@0.1% 0.735 | test@0.1% old 0.841 fresh2 0.845\n"}
+,{"stream_name":"stdout","time":500.479255035,"data":"seed 7 current: cv auto@0.1% 0.377 | test@0.1% old 0.852 fresh2 0.850\n"}
+,{"stream_name":"stdout","time":500.479295275,"data":"seed 7 two_stage: cv auto@0.1% 0.828 | test@0.1% old 0.837 fresh2 0.834\n"}
+,{"stream_name":"stdout","time":645.099440898,"data":"seed 8 current: cv auto@0.1% 0.223 | test@0.1% old 0.849 fresh2 0.853\n"}
+,{"stream_name":"stdout","time":645.099484498,"data":"seed 8 two_stage: cv auto@0.1% 0.171 | test@0.1% old 0.837 fresh2 0.840\n"}
+,{"stream_name":"stdout","time":697.165953429,"data":"seed 9 current: cv auto@0.1% 0.567 | test@0.1% old 0.845 fresh2 0.845\n"}
+,{"stream_name":"stdout","time":697.166169519,"data":"seed 9 two_stage: cv auto@0.1% 0.416 | test@0.1% old 0.833 fresh2 0.833\n"}
+,{"stream_name":"stdout","time":697.280006385,"data":"decision: two-stage not adopted (CV auto@0.1% current 0.4467 vs two-stage 0.6110, p = 0.0975, level 0.05, eligible ['two_stage'])\n"}
+,{"stream_name":"stdout","time":697.280034575,"data":"old_test @0.1%: automation {'current': 0.8433270393088395, 'two_stage': 0.8433725126218624, 'diff': 4.5473313022814656e-05, 'p_two_sided': 0.99456078707727}; false clears current 49 {'sibling': 30, 'other_wrong': 0, 'no_partner_wrong_gstin_party': 2, 'no_partner_timing': 7, 'no_partner_value_mismatch': 8, 'no_partner_missing': 2} two-stage 44 {'sibling': 25, 'other_wrong': 0, 'no_partner_wrong_gstin_party': 2, 'no_partner_timing': 7, 'no_partner_value_mismatch': 7, 'no_partner_missing': 3}\n"}
+,{"stream_name":"stdout","time":697.280050705,"data":"fresh2_test @0.1%: automation {'current': 0.8425158872928126, 'two_stage': 0.8421190356121464, 'diff': -0.0003968516806662437, 'p_two_sided': 0.9504589862010713}; false clears current 48 {'sibling': 31, 'other_wrong': 0, 'no_partner_missing': 6, 'no_partner_timing': 5, 'no_partner_value_mismatch': 5, 'no_partner_wrong_gstin_party': 1} two-stage 46 {'sibling': 26, 'other_wrong': 0, 'no_partner_value_mismatch': 9, 'no_partner_wrong_gstin_party': 2, 'no_partner_missing': 4, 'no_partner_timing': 5}\n"}
+,{"stream_name":"stdout","time":697.561604285,"data":"two_stage exit 0\n"}
+,{"stream_name":"stderr","time":699.561399483,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":699.561437653,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":699.826709123,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":699.826740473,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":700.693580782,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":701.567991351,"data":"[NbConvertApp] Writing 341683 bytes to __results__.html\n"}
+]

@@ -1,0 +1,1336 @@
+{
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "datasets": {
+  "abt_buy": {
+   "licence": "CC BY 4.0",
+   "source": "Leipzig DB group (Koepcke, Thor, Rahm, VLDB 2010)",
+   "url": "https://dbs.uni-leipzig.de/files/datasets/Abt-Buy.zip",
+   "ceiling": {
+    "blocking_recall": 0.9881918819188191,
+    "top1_on_matchable": 0.9199261992619927,
+    "unmatched_share": 0.0
+   },
+   "test_rows_per_run": 271,
+   "exact_key": {
+    "automation": 0.008118081180811807,
+    "false_clear": 0,
+    "fcr": 0.0
+   },
+   "per_dataset": {
+    "0.05": {
+     "certified": 7,
+     "runs": 10,
+     "automation": 0.6424354243542435,
+     "fcr": 0.02193012275412714,
+     "recall": 0.622140221402214,
+     "false_clear": 55,
+     "cleared": 1741,
+     "runs_over_target": 1
+    },
+    "0.02": {
+     "certified": 6,
+     "runs": 10,
+     "automation": 0.41734317343173427,
+     "fcr": 0.005156559990290429,
+     "recall": 0.41365313653136526,
+     "false_clear": 10,
+     "cleared": 1131,
+     "runs_over_target": 0
+    },
+    "0.01": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.005": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   },
+   "pooled": {
+    "0.05": {
+     "certified": 8,
+     "runs": 10,
+     "automation": 0.7317343173431734,
+     "fcr": 0.03327143511565366,
+     "recall": 0.7007380073800739,
+     "false_clear": 84,
+     "cleared": 1983,
+     "runs_over_target": 1
+    },
+    "0.02": {
+     "certified": 4,
+     "runs": 10,
+     "automation": 0.25313653136531367,
+     "fcr": 0.004530411631866254,
+     "recall": 0.25018450184501845,
+     "false_clear": 8,
+     "cleared": 686,
+     "runs_over_target": 0
+    },
+    "0.01": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.005": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   }
+  },
+  "amazon_google": {
+   "licence": "CC BY 4.0",
+   "source": "Leipzig DB group (Koepcke, Thor, Rahm, VLDB 2010)",
+   "url": "https://dbs.uni-leipzig.de/files/datasets/Amazon-GoogleProducts.zip",
+   "ceiling": {
+    "blocking_recall": 0.9834024583660336,
+    "top1_on_matchable": 0.8262844842472784,
+    "unmatched_share": 0.18914956011730205
+   },
+   "test_rows_per_run": 341,
+   "exact_key": {
+    "automation": 0.06832844574780059,
+    "false_clear": 136,
+    "fcr": 0.5880640344061396
+   },
+   "per_dataset": {
+    "0.05": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.02": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.01": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.005": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   },
+   "pooled": {
+    "0.05": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.02": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.01": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.005": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   }
+  },
+  "dblp_acm": {
+   "licence": "CC BY 4.0",
+   "source": "Leipzig DB group (Koepcke, Thor, Rahm, VLDB 2010)",
+   "url": "https://dbs.uni-leipzig.de/files/datasets/DBLP-ACM.zip",
+   "ceiling": {
+    "blocking_recall": 0.9996456972139061,
+    "top1_on_matchable": 0.9912872754092763,
+    "unmatched_share": 0.14021406727828747
+   },
+   "test_rows_per_run": 654,
+   "exact_key": {
+    "automation": 0.7319571865443426,
+    "false_clear": 7,
+    "fcr": 0.0014533052713652243
+   },
+   "per_dataset": {
+    "0.05": {
+     "certified": 8,
+     "runs": 10,
+     "automation": 0.6873088685015291,
+     "fcr": 0.008343674798957593,
+     "recall": 0.7912880373838248,
+     "false_clear": 47,
+     "cleared": 4495,
+     "runs_over_target": 0
+    },
+    "0.02": {
+     "certified": 9,
+     "runs": 10,
+     "automation": 0.7707951070336392,
+     "fcr": 0.007663015981707792,
+     "recall": 0.8881162389831655,
+     "false_clear": 43,
+     "cleared": 5041,
+     "runs_over_target": 0
+    },
+    "0.01": {
+     "certified": 9,
+     "runs": 10,
+     "automation": 0.7607033639143731,
+     "fcr": 0.0034268693913292085,
+     "recall": 0.8799241248598566,
+     "false_clear": 19,
+     "cleared": 4975,
+     "runs_over_target": 1
+    },
+    "0.005": {
+     "certified": 9,
+     "runs": 10,
+     "automation": 0.7532110091743118,
+     "fcr": 0.0019987328707008613,
+     "recall": 0.8737022223516584,
+     "false_clear": 11,
+     "cleared": 4926,
+     "runs_over_target": 2
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   },
+   "pooled": {
+    "0.05": {
+     "certified": 5,
+     "runs": 10,
+     "automation": 0.4336391437308868,
+     "fcr": 0.008642013590126594,
+     "recall": 0.4969691668374433,
+     "false_clear": 49,
+     "cleared": 2836,
+     "runs_over_target": 0
+    },
+    "0.02": {
+     "certified": 5,
+     "runs": 10,
+     "automation": 0.431039755351682,
+     "fcr": 0.00602423503928773,
+     "recall": 0.49502207256873143,
+     "false_clear": 34,
+     "cleared": 2819,
+     "runs_over_target": 0
+    },
+    "0.01": {
+     "certified": 8,
+     "runs": 10,
+     "automation": 0.6741590214067278,
+     "fcr": 0.003084895482658461,
+     "recall": 0.780104097729694,
+     "false_clear": 17,
+     "cleared": 4409,
+     "runs_over_target": 0
+    },
+    "0.005": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.8227828746177369,
+     "fcr": 0.0012865697014308763,
+     "recall": 0.9556986400542572,
+     "false_clear": 7,
+     "cleared": 5381,
+     "runs_over_target": 0
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   }
+  },
+  "dblp_scholar": {
+   "licence": "CC BY 4.0",
+   "source": "Leipzig DB group (Koepcke, Thor, Rahm, VLDB 2010)",
+   "url": "https://dbs.uni-leipzig.de/files/datasets/DBLP-Scholar.zip",
+   "ceiling": {
+    "blocking_recall": 0.9950327153365051,
+    "top1_on_matchable": 0.9884169004133042,
+    "unmatched_share": 0.07584097859327218
+   },
+   "test_rows_per_run": 654,
+   "exact_key": {
+    "automation": 0.6119266055045871,
+    "false_clear": 7,
+    "fcr": 0.0017631349128592318
+   },
+   "per_dataset": {
+    "0.05": {
+     "certified": 5,
+     "runs": 10,
+     "automation": 0.47278287461773705,
+     "fcr": 0.016327445005607382,
+     "recall": 0.49455044148815147,
+     "false_clear": 101,
+     "cleared": 3092,
+     "runs_over_target": 0
+    },
+    "0.02": {
+     "certified": 6,
+     "runs": 10,
+     "automation": 0.5519877675840978,
+     "fcr": 0.006137295467185026,
+     "recall": 0.5894397745747569,
+     "false_clear": 37,
+     "cleared": 3610,
+     "runs_over_target": 0
+    },
+    "0.01": {
+     "certified": 6,
+     "runs": 10,
+     "automation": 0.5385321100917431,
+     "fcr": 0.0015199097449559427,
+     "recall": 0.5792163970532181,
+     "false_clear": 9,
+     "cleared": 3522,
+     "runs_over_target": 0
+    },
+    "0.005": {
+     "certified": 7,
+     "runs": 10,
+     "automation": 0.5925076452599389,
+     "fcr": 0.0008854754007651743,
+     "recall": 0.6411503985928461,
+     "false_clear": 5,
+     "cleared": 3875,
+     "runs_over_target": 0
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   },
+   "pooled": {
+    "0.05": {
+     "certified": 6,
+     "runs": 10,
+     "automation": 0.5677370030581039,
+     "fcr": 0.02259920507135698,
+     "recall": 0.5923653277309693,
+     "false_clear": 140,
+     "cleared": 3713,
+     "runs_over_target": 1
+    },
+    "0.02": {
+     "certified": 5,
+     "runs": 10,
+     "automation": 0.458868501529052,
+     "fcr": 0.005649300006616627,
+     "recall": 0.49042864243737105,
+     "false_clear": 34,
+     "cleared": 3001,
+     "runs_over_target": 1
+    },
+    "0.01": {
+     "certified": 6,
+     "runs": 10,
+     "automation": 0.536697247706422,
+     "fcr": 0.0032399968760070917,
+     "recall": 0.5783313686145471,
+     "false_clear": 19,
+     "cleared": 3510,
+     "runs_over_target": 1
+    },
+    "0.005": {
+     "certified": 7,
+     "runs": 10,
+     "automation": 0.5966360856269113,
+     "fcr": 0.0012332854578536504,
+     "recall": 0.6453304466236147,
+     "false_clear": 7,
+     "cleared": 3902,
+     "runs_over_target": 1
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   }
+  },
+  "musicbrainz": {
+   "licence": "CC BY 4.0",
+   "source": "Leipzig DB group, MusicBrainz 20K (Saeedi et al., ADBIS 2017)",
+   "url": "https://dbs.uni-leipzig.de/files/datasets/saeedi/musicbrainz-20-A01.csv.dapo",
+   "ceiling": {
+    "blocking_recall": 0.9557597901669711,
+    "top1_on_matchable": 0.9551429010386953,
+    "unmatched_share": 0.48043933054393306
+   },
+   "test_rows_per_run": 956,
+   "exact_key": {
+    "automation": 0.00020920502092050208,
+    "false_clear": 0,
+    "fcr": 0.0
+   },
+   "per_dataset": {
+    "0.05": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.503347280334728,
+     "fcr": 0.014230716361544942,
+     "recall": 0.9549392350509152,
+     "false_clear": 69,
+     "cleared": 4812,
+     "runs_over_target": 0
+    },
+    "0.02": {
+     "certified": 9,
+     "runs": 10,
+     "automation": 0.4503138075313807,
+     "fcr": 0.009194413040908223,
+     "recall": 0.8571928767646909,
+     "false_clear": 44,
+     "cleared": 4305,
+     "runs_over_target": 0
+    },
+    "0.01": {
+     "certified": 9,
+     "runs": 10,
+     "automation": 0.4423640167364017,
+     "fcr": 0.003807079408945941,
+     "recall": 0.8496042789219281,
+     "false_clear": 18,
+     "cleared": 4229,
+     "runs_over_target": 1
+    },
+    "0.005": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   },
+   "pooled": {
+    "0.05": {
+     "certified": 7,
+     "runs": 10,
+     "automation": 0.3535564853556485,
+     "fcr": 0.01347008592547061,
+     "recall": 0.6661226067794672,
+     "false_clear": 65,
+     "cleared": 3380,
+     "runs_over_target": 0
+    },
+    "0.02": {
+     "certified": 8,
+     "runs": 10,
+     "automation": 0.40052301255230127,
+     "fcr": 0.007750194673698518,
+     "recall": 0.7639806085421237,
+     "false_clear": 37,
+     "cleared": 3829,
+     "runs_over_target": 0
+    },
+    "0.01": {
+     "certified": 7,
+     "runs": 10,
+     "automation": 0.34612970711297075,
+     "fcr": 0.0027255735393202918,
+     "recall": 0.66362275102652,
+     "false_clear": 13,
+     "cleared": 3309,
+     "runs_over_target": 1
+    },
+    "0.005": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   }
+  },
+  "alaska_camera": {
+   "licence": "MIT",
+   "source": "Alaska benchmark (Crescenzi et al., 2021), github.com/merialdo/research.alaska",
+   "url": "https://github.com/merialdo/research.alaska/raw/main/camera.tar.gz",
+   "ceiling": {
+    "blocking_recall": 0.8897139760418291,
+    "top1_on_matchable": 0.8668028583477143,
+    "unmatched_share": 0.01494057724957556
+   },
+   "test_rows_per_run": 589,
+   "exact_key": {
+    "automation": 0.0,
+    "false_clear": 0,
+    "fcr": 0.0
+   },
+   "per_dataset": {
+    "0.05": {
+     "certified": 9,
+     "runs": 10,
+     "automation": 0.7857385398981325,
+     "fcr": 0.0336888110963797,
+     "recall": 0.7673673652349309,
+     "false_clear": 174,
+     "cleared": 4628,
+     "runs_over_target": 1
+    },
+    "0.02": {
+     "certified": 7,
+     "runs": 10,
+     "automation": 0.3872665534804754,
+     "fcr": 0.00815692443913091,
+     "recall": 0.38699317552625023,
+     "false_clear": 34,
+     "cleared": 2281,
+     "runs_over_target": 2
+    },
+    "0.01": {
+     "certified": 4,
+     "runs": 10,
+     "automation": 0.23310696095076403,
+     "fcr": 0.002237637412686246,
+     "recall": 0.23502579896516193,
+     "false_clear": 8,
+     "cleared": 1373,
+     "runs_over_target": 0
+    },
+    "0.005": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   },
+   "pooled": {
+    "0.05": {
+     "certified": 8,
+     "runs": 10,
+     "automation": 0.6898132427843803,
+     "fcr": 0.031037265842588545,
+     "recall": 0.6729959312756539,
+     "false_clear": 159,
+     "cleared": 4063,
+     "runs_over_target": 2
+    },
+    "0.02": {
+     "certified": 7,
+     "runs": 10,
+     "automation": 0.4229202037351443,
+     "fcr": 0.006384420802247731,
+     "recall": 0.4245107700274363,
+     "false_clear": 29,
+     "cleared": 2491,
+     "runs_over_target": 0
+    },
+    "0.01": {
+     "certified": 3,
+     "runs": 10,
+     "automation": 0.15602716468590833,
+     "fcr": 0.001362740397806203,
+     "recall": 0.15788702411190714,
+     "false_clear": 4,
+     "cleared": 919,
+     "runs_over_target": 0
+    },
+    "0.005": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   }
+  },
+  "alaska_monitor": {
+   "licence": "MIT",
+   "source": "Alaska benchmark (Crescenzi et al., 2021), github.com/merialdo/research.alaska",
+   "url": "https://github.com/merialdo/research.alaska/raw/main/monitor.tar.gz",
+   "ceiling": {
+    "blocking_recall": 0.9915771581102572,
+    "top1_on_matchable": 0.9866616458037223,
+    "unmatched_share": 0.24894736842105264
+   },
+   "test_rows_per_run": 190,
+   "exact_key": {
+    "automation": 0.0,
+    "false_clear": 0,
+    "fcr": 0.0
+   },
+   "per_dataset": {
+    "0.05": {
+     "certified": 5,
+     "runs": 10,
+     "automation": 0.38052631578947366,
+     "fcr": 0.013740567582660249,
+     "recall": 0.4916280001011799,
+     "false_clear": 20,
+     "cleared": 723,
+     "runs_over_target": 1
+    },
+    "0.02": {
+     "certified": 2,
+     "runs": 10,
+     "automation": 0.14526315789473684,
+     "fcr": 0.0021687759281625793,
+     "recall": 0.19300559552358112,
+     "false_clear": 3,
+     "cleared": 276,
+     "runs_over_target": 0
+    },
+    "0.01": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.005": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   },
+   "pooled": {
+    "0.05": {
+     "certified": 3,
+     "runs": 10,
+     "automation": 0.1931578947368421,
+     "fcr": 0.006149519966489975,
+     "recall": 0.25418960409334307,
+     "false_clear": 8,
+     "cleared": 367,
+     "runs_over_target": 0
+    },
+    "0.02": {
+     "certified": 2,
+     "runs": 10,
+     "automation": 0.13894736842105262,
+     "fcr": 0.002235023041474654,
+     "recall": 0.18762437810945273,
+     "false_clear": 3,
+     "cleared": 264,
+     "runs_over_target": 0
+    },
+    "0.01": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.005": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   }
+  },
+  "alaska_notebook": {
+   "licence": "MIT",
+   "source": "Alaska benchmark (Crescenzi et al., 2021), github.com/merialdo/research.alaska",
+   "url": "https://github.com/merialdo/research.alaska/raw/main/notebook.tar.gz",
+   "ceiling": {
+    "blocking_recall": 0.8396742464606388,
+    "top1_on_matchable": 0.7263909401068099,
+    "unmatched_share": 0.4591836734693878
+   },
+   "test_rows_per_run": 98,
+   "exact_key": {
+    "automation": 0.0,
+    "false_clear": 0,
+    "fcr": 0.0
+   },
+   "per_dataset": {
+    "0.05": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.02": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.01": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.005": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   },
+   "pooled": {
+    "0.05": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.02": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.01": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.005": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   }
+  },
+  "febrl4": {
+   "licence": "BSD-3-Clause",
+   "source": "FEBRL 4 via the recordlinkage package (de Bruin)",
+   "url": "https://github.com/J535D165/recordlinkage",
+   "ceiling": {
+    "blocking_recall": 0.88552,
+    "top1_on_matchable": 0.88552,
+    "unmatched_share": 0.0
+   },
+   "test_rows_per_run": 1250,
+   "exact_key": {
+    "automation": 0.45455999999999996,
+    "false_clear": 27,
+    "fcr": 0.004761840439027949
+   },
+   "per_dataset": {
+    "0.05": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.88392,
+     "fcr": 0.0,
+     "recall": 0.88392,
+     "false_clear": 0,
+     "cleared": 11049,
+     "runs_over_target": 0
+    },
+    "0.02": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.8832800000000001,
+     "fcr": 0.0,
+     "recall": 0.8832800000000001,
+     "false_clear": 0,
+     "cleared": 11041,
+     "runs_over_target": 0
+    },
+    "0.01": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.8829600000000001,
+     "fcr": 0.0,
+     "recall": 0.8829600000000001,
+     "false_clear": 0,
+     "cleared": 11037,
+     "runs_over_target": 0
+    },
+    "0.005": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.88336,
+     "fcr": 0.0,
+     "recall": 0.88336,
+     "false_clear": 0,
+     "cleared": 11042,
+     "runs_over_target": 0
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   },
+   "pooled": {
+    "0.05": {
+     "certified": 9,
+     "runs": 10,
+     "automation": 0.7979999999999999,
+     "fcr": 0.001082317156835375,
+     "recall": 0.79704,
+     "false_clear": 12,
+     "cleared": 9975,
+     "runs_over_target": 0
+    },
+    "0.02": {
+     "certified": 8,
+     "runs": 10,
+     "automation": 0.70912,
+     "fcr": 0.0007227334590778354,
+     "recall": 0.70848,
+     "false_clear": 8,
+     "cleared": 8864,
+     "runs_over_target": 0
+    },
+    "0.01": {
+     "certified": 8,
+     "runs": 10,
+     "automation": 0.7092799999999999,
+     "fcr": 0.0007206529127077733,
+     "recall": 0.7086399999999999,
+     "false_clear": 8,
+     "cleared": 8866,
+     "runs_over_target": 0
+    },
+    "0.005": {
+     "certified": 9,
+     "runs": 10,
+     "automation": 0.7974399999999999,
+     "fcr": 0.0006341594998218566,
+     "recall": 0.79688,
+     "false_clear": 7,
+     "cleared": 9968,
+     "runs_over_target": 0
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   }
+  },
+  "bpi2019": {
+   "licence": "CC BY 4.0",
+   "source": "van Dongen, BPI Challenge 2019, 4TU.ResearchData, doi:10.4121/uuid:d06aff4b-79f0-45e6-8ec8-e19730c248f1",
+   "url": "https://data.4tu.nl/articles/_/12715853/1",
+   "ceiling": {
+    "blocking_recall": 0.9023133314319214,
+    "top1_on_matchable": 0.7015942942918136,
+    "unmatched_share": 0.027237973877030884
+   },
+   "test_rows_per_run": 3139,
+   "exact_key": {
+    "automation": 0.2443134756291813,
+    "false_clear": 1,
+    "fcr": 0.00012804097311139564
+   },
+   "per_dataset": {
+    "0.05": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.5964001274291175,
+     "fcr": 0.041653942816257165,
+     "recall": 0.5875336790808798,
+     "false_clear": 781,
+     "cleared": 18721,
+     "runs_over_target": 0
+    },
+    "0.02": {
+     "certified": 9,
+     "runs": 10,
+     "automation": 0.4721885950939789,
+     "fcr": 0.01242575942256722,
+     "recall": 0.47862041835845287,
+     "false_clear": 206,
+     "cleared": 14822,
+     "runs_over_target": 1
+    },
+    "0.01": {
+     "certified": 9,
+     "runs": 10,
+     "automation": 0.4244345332908569,
+     "fcr": 0.004334061275601291,
+     "recall": 0.43415480374184645,
+     "false_clear": 65,
+     "cleared": 13323,
+     "runs_over_target": 0
+    },
+    "0.005": {
+     "certified": 9,
+     "runs": 10,
+     "automation": 0.3333227142402039,
+     "fcr": 0.0013545116090975542,
+     "recall": 0.3420694879759817,
+     "false_clear": 19,
+     "cleared": 10463,
+     "runs_over_target": 0
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   },
+   "pooled": {
+    "0.05": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.5895508123606243,
+     "fcr": 0.04122060235909959,
+     "recall": 0.5810168512646745,
+     "false_clear": 765,
+     "cleared": 18506,
+     "runs_over_target": 1
+    },
+    "0.02": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.5166932143994902,
+     "fcr": 0.014151133003209582,
+     "recall": 0.5236498956194321,
+     "false_clear": 230,
+     "cleared": 16219,
+     "runs_over_target": 0
+    },
+    "0.01": {
+     "certified": 8,
+     "runs": 10,
+     "automation": 0.37754061803122013,
+     "fcr": 0.004644426499687453,
+     "recall": 0.3858829709389567,
+     "false_clear": 69,
+     "cleared": 11851,
+     "runs_over_target": 1
+    },
+    "0.005": {
+     "certified": 9,
+     "runs": 10,
+     "automation": 0.36444727620261225,
+     "fcr": 0.0016196798427375238,
+     "recall": 0.3739562390907137,
+     "false_clear": 22,
+     "cleared": 11440,
+     "runs_over_target": 0
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   }
+  },
+  "opensanctions": {
+   "licence": "CC BY-NC 4.0 (non-commercial)",
+   "source": "OpenSanctions matcher training pairs (pairs-20251209)",
+   "url": "https://www.opensanctions.org/docs/opensource/pairs/",
+   "ceiling": {
+    "blocking_recall": 1.0,
+    "top1_on_matchable": 1.0,
+    "unmatched_share": 0.1923721210959271
+   },
+   "test_rows_per_run": 24235,
+   "exact_key": {
+    "automation": 0.3442199248309333,
+    "false_clear": 1597,
+    "fcr": 0.019143767574610733
+   },
+   "per_dataset": {
+    "0.05": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.8469222060736875,
+     "fcr": 0.048375967476313536,
+     "recall": 0.9979126823755197,
+     "false_clear": 9920,
+     "cleared": 205118,
+     "runs_over_target": 3
+    },
+    "0.02": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.8176785027265506,
+     "fcr": 0.01904990059432899,
+     "recall": 0.9931433114856777,
+     "false_clear": 3777,
+     "cleared": 198042,
+     "runs_over_target": 3
+    },
+    "0.01": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.8023736918668112,
+     "fcr": 0.009117606251943824,
+     "recall": 0.9844342160545635,
+     "false_clear": 1775,
+     "cleared": 194337,
+     "runs_over_target": 2
+    },
+    "0.005": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.7829946377339925,
+     "fcr": 0.004256153054695321,
+     "recall": 0.9653590065233443,
+     "false_clear": 808,
+     "cleared": 189632,
+     "runs_over_target": 3
+    },
+    "0.001": {
+     "certified": 4,
+     "runs": 10,
+     "automation": 0.1631093758721544,
+     "fcr": 0.00022469370668482883,
+     "recall": 0.2015070258117544,
+     "false_clear": 30,
+     "cleared": 38667,
+     "runs_over_target": 1
+    }
+   },
+   "pooled": {
+    "0.05": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.8463732428923318,
+     "fcr": 0.04768482292326197,
+     "recall": 0.9979843164561967,
+     "false_clear": 9777,
+     "cleared": 204990,
+     "runs_over_target": 2
+    },
+    "0.02": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.8162316651169693,
+     "fcr": 0.017929674731226516,
+     "recall": 0.9925210665722227,
+     "false_clear": 3547,
+     "cleared": 197690,
+     "runs_over_target": 2
+    },
+    "0.01": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.8017313371612884,
+     "fcr": 0.009070245708659731,
+     "recall": 0.9836851347932599,
+     "false_clear": 1764,
+     "cleared": 194178,
+     "runs_over_target": 3
+    },
+    "0.005": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.7830295190425425,
+     "fcr": 0.004277288721229204,
+     "recall": 0.9653838659530392,
+     "false_clear": 812,
+     "cleared": 189637,
+     "runs_over_target": 2
+    },
+    "0.001": {
+     "certified": 3,
+     "runs": 10,
+     "automation": 0.19014737454619407,
+     "fcr": 0.0003931752040485269,
+     "recall": 0.23415461033377696,
+     "false_clear": 59,
+     "cleared": 44802,
+     "runs_over_target": 3
+    }
+   }
+  }
+ }
+}

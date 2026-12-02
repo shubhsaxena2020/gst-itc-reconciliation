@@ -1,0 +1,28 @@
+[{"stream_name":"stdout","time":141.991985,"data":"15:40:45 seed 2 exit 0 {\"seed\": 2, \"noise\": \"high\", \"dispersion_test\": {\"ratio\": 3.081932241435036, \"cases\": 20, \"false\": 19}, \"dispersion_cal\": {\"ratio\": 1.3112513963810712, \"cases\": 20, \"false\": 23}, \"seconds\": 124.8}\n"}
+,{"stream_name":"stdout","time":141.992054484,"data":" \n"}
+,{"stream_name":"stdout","time":142.524593819,"data":"15:40:46 seed 0 exit 0 {\"seed\": 0, \"noise\": \"high\", \"dispersion_test\": {\"ratio\": 0.8407604143653539, \"cases\": 20, \"false\": 24}, \"dispersion_cal\": {\"ratio\": 1.0249019531336419, \"cases\": 20, \"false\": 17}, \"seconds\": 125.4}\n"}
+,{"stream_name":"stdout","time":142.52496348,"data":" \n"}
+,{"stream_name":"stdout","time":149.470853798,"data":"15:40:53 seed 3 exit 0 {\"seed\": 3, \"noise\": \"high\", \"dispersion_test\": {\"ratio\": 1.0706368631615086, \"cases\": 20, \"false\": 14}, \"dispersion_cal\": {\"ratio\": 1.100044068882476, \"cases\": 20, \"false\": 18}, \"seconds\": 132.3}\n"}
+,{"stream_name":"stdout","time":149.470899301,"data":" \n"}
+,{"stream_name":"stdout","time":154.226666564,"data":"15:40:57 seed 1 exit 0 {\"seed\": 1, \"noise\": \"high\", \"dispersion_test\": {\"ratio\": 1.4385985112917095, \"cases\": 20, \"false\": 19}, \"dispersion_cal\": {\"ratio\": 1.1465460919956574, \"cases\": 20, \"false\": 16}, \"seconds\": 137.0}\n"}
+,{"stream_name":"stdout","time":154.226946799,"data":" \n"}
+,{"stream_name":"stdout","time":275.158907131,"data":"15:42:58 seed 5 exit 0 {\"seed\": 5, \"noise\": \"high\", \"dispersion_test\": {\"ratio\": 1.1937704711865536, \"cases\": 20, \"false\": 16}, \"dispersion_cal\": {\"ratio\": 0.7541862799465879, \"cases\": 20, \"false\": 20}, \"seconds\": 130.0}\n"}
+,{"stream_name":"stdout","time":275.159177134,"data":" \n"}
+,{"stream_name":"stdout","time":276.092200261,"data":"15:42:59 seed 4 exit 0 {\"seed\": 4, \"noise\": \"high\", \"dispersion_test\": {\"ratio\": 1.1639800682851467, \"cases\": 20, \"false\": 18}, \"dispersion_cal\": {\"ratio\": 1.199890841659264, \"cases\": 20, \"false\": 13}, \"seconds\": 131.4}\n"}
+,{"stream_name":"stdout","time":276.092498572,"data":" \n"}
+,{"stream_name":"stdout","time":290.468719235,"data":"15:43:14 seed 6 exit 0 {\"seed\": 6, \"noise\": \"high\", \"dispersion_test\": {\"ratio\": 1.2858348436229137, \"cases\": 20, \"false\": 18}, \"dispersion_cal\": {\"ratio\": 1.243909448491205, \"cases\": 20, \"false\": 19}, \"seconds\": 137.8}\n"}
+,{"stream_name":"stdout","time":290.468789172,"data":" \n"}
+,{"stream_name":"stdout","time":294.119863655,"data":"15:43:17 seed 7 exit 0 {\"seed\": 7, \"noise\": \"high\", \"dispersion_test\": {\"ratio\": 2.07055725178248, \"cases\": 20, \"false\": 19}, \"dispersion_cal\": {\"ratio\": 0.696302376877493, \"cases\": 20, \"false\": 14}, \"seconds\": 136.9}\n"}
+,{"stream_name":"stdout","time":294.119906111,"data":" \n"}
+,{"stream_name":"stdout","time":364.117920681,"data":"15:44:27 seed 8 exit 0 {\"seed\": 8, \"noise\": \"high\", \"dispersion_test\": {\"ratio\": 0.9020218155910402, \"cases\": 20, \"false\": 18}, \"dispersion_cal\": {\"ratio\": 1.2407260238092317, \"cases\": 20, \"false\": 17}, \"seconds\": 86.5}\n"}
+,{"stream_name":"stdout","time":364.118092684,"data":" \n"}
+,{"stream_name":"stdout","time":364.979556537,"data":"15:44:28 seed 9 exit 0 {\"seed\": 9, \"noise\": \"high\", \"dispersion_test\": {\"ratio\": 0.921757708976631, \"cases\": 20, \"false\": 15}, \"dispersion_cal\": {\"ratio\": 1.0470138972383667, \"cases\": 20, \"false\": 19}, \"seconds\": 86.3}\n"}
+,{"stream_name":"stdout","time":364.979674998,"data":" \n"}
+,{"stream_name":"stdout","time":364.980209718,"data":"KERNEL DONE\n"}
+,{"stream_name":"stderr","time":368.163381508,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":368.163449068,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":368.64534821,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":368.645384496,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":369.942616145,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":371.62205527,"data":"[NbConvertApp] Writing 312803 bytes to __results__.html\n"}
+]

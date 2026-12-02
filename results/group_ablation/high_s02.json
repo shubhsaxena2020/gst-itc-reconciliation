@@ -1,0 +1,91 @@
+{
+ "seed": 2,
+ "noise": "high",
+ "variants": {
+  "full": {
+   "0.001": {
+    "automation": 0.8398822330426905,
+    "fcr": 0.0005393016044222731,
+    "recall": 0.9733455882352942,
+    "certified": true
+   },
+   "0.01": {
+    "automation": 0.8610576378666063,
+    "fcr": 0.0011835875854813256,
+    "recall": 0.9972426470588235,
+    "certified": true
+   }
+  },
+  "without_identity": {
+   "0.001": {
+    "automation": 0.8378439587815649,
+    "fcr": 0.0005406135964319503,
+    "recall": 0.9709821428571429,
+    "certified": true
+   },
+   "0.01": {
+    "automation": 0.8610576378666063,
+    "fcr": 0.0014466070489216202,
+    "recall": 0.9969800420168067,
+    "certified": true
+   }
+  },
+  "without_invoice_number": {
+   "0.001": {
+    "automation": 0.8345600724719737,
+    "fcr": 0.0006784260515603799,
+    "recall": 0.9670430672268907,
+    "certified": true
+   },
+   "0.01": {
+    "automation": 0.8616238251613634,
+    "fcr": 0.0023656196609278487,
+    "recall": 0.9967174369747899,
+    "certified": true
+   }
+  },
+  "without_amount_tax_rate": {
+   "0.001": {
+    "automation": 0.4736722907937946,
+    "fcr": 0.0004781257470714798,
+    "recall": 0.5489758403361344,
+    "certified": true
+   },
+   "0.01": {
+    "automation": 0.7105650549201676,
+    "fcr": 0.007649402390438247,
+    "recall": 0.8176207983193278,
+    "certified": true
+   }
+  },
+  "without_document_date": {
+   "0.001": {
+    "automation": 0.5989129203940664,
+    "fcr": 0.0,
+    "recall": 0.6944590336134454,
+    "certified": true
+   },
+   "0.01": {
+    "automation": 0.8596987883591892,
+    "fcr": 0.008429926238145416,
+    "recall": 0.9884453781512605,
+    "certified": true
+   }
+  },
+  "without_neighbourhood": {
+   "0.001": {
+    "automation": 0.0,
+    "fcr": 0.0,
+    "recall": 0.0,
+    "certified": false
+   },
+   "0.01": {
+    "automation": 0.8626429622919262,
+    "fcr": 0.004988185875557889,
+    "recall": 0.9952731092436975,
+    "certified": true
+   }
+  }
+ },
+ "seconds": 356.1
+}

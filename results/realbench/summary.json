@@ -1,0 +1,736 @@
+{
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "datasets": {
+  "abt_buy": {
+   "licence": "CC BY 4.0",
+   "source": "Leipzig DB group (Koepcke, Thor, Rahm, VLDB 2010)",
+   "url": "https://dbs.uni-leipzig.de/files/datasets/Abt-Buy.zip",
+   "ceiling": {
+    "blocking_recall": 0.9881918819188191,
+    "top1_on_matchable": 0.9199261992619927,
+    "unmatched_share": 0.0
+   },
+   "test_rows_per_run": 271,
+   "exact_key": {
+    "automation": 0.008118081180811807,
+    "false_clear": 0,
+    "fcr": 0.0
+   },
+   "per_dataset": {
+    "0.05": {
+     "certified": 7,
+     "runs": 10,
+     "automation": 0.6424354243542435,
+     "fcr": 0.02193012275412714,
+     "recall": 0.622140221402214,
+     "false_clear": 55,
+     "cleared": 1741,
+     "runs_over_target": 1
+    },
+    "0.02": {
+     "certified": 6,
+     "runs": 10,
+     "automation": 0.41734317343173427,
+     "fcr": 0.005156559990290429,
+     "recall": 0.41365313653136526,
+     "false_clear": 10,
+     "cleared": 1131,
+     "runs_over_target": 0
+    },
+    "0.01": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.005": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   },
+   "pooled": {
+    "0.05": {
+     "certified": 8,
+     "runs": 10,
+     "automation": 0.666789667896679,
+     "fcr": 0.026053175496664877,
+     "recall": 0.6424354243542435,
+     "false_clear": 66,
+     "cleared": 1807,
+     "runs_over_target": 1
+    },
+    "0.02": {
+     "certified": 6,
+     "runs": 10,
+     "automation": 0.40332103321033214,
+     "fcr": 0.006481265793333378,
+     "recall": 0.39852398523985244,
+     "false_clear": 13,
+     "cleared": 1093,
+     "runs_over_target": 1
+    },
+    "0.01": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.005": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   }
+  },
+  "amazon_google": {
+   "licence": "CC BY 4.0",
+   "source": "Leipzig DB group (Koepcke, Thor, Rahm, VLDB 2010)",
+   "url": "https://dbs.uni-leipzig.de/files/datasets/Amazon-GoogleProducts.zip",
+   "ceiling": {
+    "blocking_recall": 0.9834024583660336,
+    "top1_on_matchable": 0.8262844842472784,
+    "unmatched_share": 0.18914956011730205
+   },
+   "test_rows_per_run": 341,
+   "exact_key": {
+    "automation": 0.06832844574780059,
+    "false_clear": 136,
+    "fcr": 0.5880640344061396
+   },
+   "per_dataset": {
+    "0.05": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.02": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.01": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.005": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   },
+   "pooled": {
+    "0.05": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.02": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.01": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.005": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   }
+  },
+  "dblp_acm": {
+   "licence": "CC BY 4.0",
+   "source": "Leipzig DB group (Koepcke, Thor, Rahm, VLDB 2010)",
+   "url": "https://dbs.uni-leipzig.de/files/datasets/DBLP-ACM.zip",
+   "ceiling": {
+    "blocking_recall": 0.9996456972139061,
+    "top1_on_matchable": 0.9912872754092763,
+    "unmatched_share": 0.14021406727828747
+   },
+   "test_rows_per_run": 654,
+   "exact_key": {
+    "automation": 0.7319571865443426,
+    "false_clear": 7,
+    "fcr": 0.0014533052713652243
+   },
+   "per_dataset": {
+    "0.05": {
+     "certified": 8,
+     "runs": 10,
+     "automation": 0.6873088685015291,
+     "fcr": 0.008343674798957593,
+     "recall": 0.7912880373838248,
+     "false_clear": 47,
+     "cleared": 4495,
+     "runs_over_target": 0
+    },
+    "0.02": {
+     "certified": 9,
+     "runs": 10,
+     "automation": 0.7707951070336392,
+     "fcr": 0.007663015981707792,
+     "recall": 0.8881162389831655,
+     "false_clear": 43,
+     "cleared": 5041,
+     "runs_over_target": 0
+    },
+    "0.01": {
+     "certified": 9,
+     "runs": 10,
+     "automation": 0.7607033639143731,
+     "fcr": 0.0034268693913292085,
+     "recall": 0.8799241248598566,
+     "false_clear": 19,
+     "cleared": 4975,
+     "runs_over_target": 1
+    },
+    "0.005": {
+     "certified": 9,
+     "runs": 10,
+     "automation": 0.7532110091743118,
+     "fcr": 0.0019987328707008613,
+     "recall": 0.8737022223516584,
+     "false_clear": 11,
+     "cleared": 4926,
+     "runs_over_target": 2
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   },
+   "pooled": {
+    "0.05": {
+     "certified": 4,
+     "runs": 10,
+     "automation": 0.3483180428134557,
+     "fcr": 0.007892773748269378,
+     "recall": 0.3971520024017966,
+     "false_clear": 45,
+     "cleared": 2278,
+     "runs_over_target": 0
+    },
+    "0.02": {
+     "certified": 6,
+     "runs": 10,
+     "automation": 0.513302752293578,
+     "fcr": 0.006199810371628483,
+     "recall": 0.5904033656189268,
+     "false_clear": 35,
+     "cleared": 3357,
+     "runs_over_target": 1
+    },
+    "0.01": {
+     "certified": 7,
+     "runs": 10,
+     "automation": 0.5874617737003058,
+     "fcr": 0.0019981800715853405,
+     "recall": 0.6814857443220033,
+     "false_clear": 11,
+     "cleared": 3842,
+     "runs_over_target": 0
+    },
+    "0.005": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.8250764525993883,
+     "fcr": 0.001291653841235129,
+     "recall": 0.9583528960541943,
+     "false_clear": 7,
+     "cleared": 5396,
+     "runs_over_target": 1
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   }
+  },
+  "dblp_scholar": {
+   "licence": "CC BY 4.0",
+   "source": "Leipzig DB group (Koepcke, Thor, Rahm, VLDB 2010)",
+   "url": "https://dbs.uni-leipzig.de/files/datasets/DBLP-Scholar.zip",
+   "ceiling": {
+    "blocking_recall": 0.9950327153365051,
+    "top1_on_matchable": 0.9884169004133042,
+    "unmatched_share": 0.07584097859327218
+   },
+   "test_rows_per_run": 654,
+   "exact_key": {
+    "automation": 0.6119266055045871,
+    "false_clear": 7,
+    "fcr": 0.0017631349128592318
+   },
+   "per_dataset": {
+    "0.05": {
+     "certified": 5,
+     "runs": 10,
+     "automation": 0.47278287461773705,
+     "fcr": 0.016327445005607382,
+     "recall": 0.49455044148815147,
+     "false_clear": 101,
+     "cleared": 3092,
+     "runs_over_target": 0
+    },
+    "0.02": {
+     "certified": 6,
+     "runs": 10,
+     "automation": 0.5519877675840978,
+     "fcr": 0.006137295467185026,
+     "recall": 0.5894397745747569,
+     "false_clear": 37,
+     "cleared": 3610,
+     "runs_over_target": 0
+    },
+    "0.01": {
+     "certified": 6,
+     "runs": 10,
+     "automation": 0.5385321100917431,
+     "fcr": 0.0015199097449559427,
+     "recall": 0.5792163970532181,
+     "false_clear": 9,
+     "cleared": 3522,
+     "runs_over_target": 0
+    },
+    "0.005": {
+     "certified": 7,
+     "runs": 10,
+     "automation": 0.5925076452599389,
+     "fcr": 0.0008854754007651743,
+     "recall": 0.6411503985928461,
+     "false_clear": 5,
+     "cleared": 3875,
+     "runs_over_target": 0
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   },
+   "pooled": {
+    "0.05": {
+     "certified": 8,
+     "runs": 10,
+     "automation": 0.7565749235474006,
+     "fcr": 0.0275974381022778,
+     "recall": 0.7902400182153799,
+     "false_clear": 171,
+     "cleared": 4948,
+     "runs_over_target": 1
+    },
+    "0.02": {
+     "certified": 8,
+     "runs": 10,
+     "automation": 0.7314984709480121,
+     "fcr": 0.007331834762149933,
+     "recall": 0.7855833106507573,
+     "false_clear": 44,
+     "cleared": 4784,
+     "runs_over_target": 0
+    },
+    "0.01": {
+     "certified": 8,
+     "runs": 10,
+     "automation": 0.6464831804281345,
+     "fcr": 0.002036412100776257,
+     "recall": 0.6970067615158497,
+     "false_clear": 12,
+     "cleared": 4228,
+     "runs_over_target": 0
+    },
+    "0.005": {
+     "certified": 7,
+     "runs": 10,
+     "automation": 0.5949541284403669,
+     "fcr": 0.0008803088161312702,
+     "recall": 0.6438014851643763,
+     "false_clear": 5,
+     "cleared": 3891,
+     "runs_over_target": 0
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   }
+  },
+  "bpi2019": {
+   "licence": "CC BY 4.0",
+   "source": "van Dongen, BPI Challenge 2019, 4TU.ResearchData, doi:10.4121/uuid:d06aff4b-79f0-45e6-8ec8-e19730c248f1",
+   "url": "https://data.4tu.nl/articles/_/12715853/1",
+   "ceiling": {
+    "blocking_recall": 0.9023133314319214,
+    "top1_on_matchable": 0.7015942942918136,
+    "unmatched_share": 0.027237973877030884
+   },
+   "test_rows_per_run": 3139,
+   "exact_key": {
+    "automation": 0.2443134756291813,
+    "false_clear": 1,
+    "fcr": 0.00012804097311139564
+   },
+   "per_dataset": {
+    "0.05": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.5964001274291175,
+     "fcr": 0.041653942816257165,
+     "recall": 0.5875336790808798,
+     "false_clear": 781,
+     "cleared": 18721,
+     "runs_over_target": 0
+    },
+    "0.02": {
+     "certified": 9,
+     "runs": 10,
+     "automation": 0.4721885950939789,
+     "fcr": 0.01242575942256722,
+     "recall": 0.47862041835845287,
+     "false_clear": 206,
+     "cleared": 14822,
+     "runs_over_target": 1
+    },
+    "0.01": {
+     "certified": 9,
+     "runs": 10,
+     "automation": 0.4244345332908569,
+     "fcr": 0.004334061275601291,
+     "recall": 0.43415480374184645,
+     "false_clear": 65,
+     "cleared": 13323,
+     "runs_over_target": 0
+    },
+    "0.005": {
+     "certified": 9,
+     "runs": 10,
+     "automation": 0.3333227142402039,
+     "fcr": 0.0013545116090975542,
+     "recall": 0.3420694879759817,
+     "false_clear": 19,
+     "cleared": 10463,
+     "runs_over_target": 0
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   },
+   "pooled": {
+    "0.05": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.5874482319209939,
+     "fcr": 0.041152004544402127,
+     "recall": 0.5789406119406267,
+     "false_clear": 762,
+     "cleared": 18440,
+     "runs_over_target": 2
+    },
+    "0.02": {
+     "certified": 9,
+     "runs": 10,
+     "automation": 0.4623765530423702,
+     "fcr": 0.0140668581963659,
+     "recall": 0.46803132776931955,
+     "false_clear": 227,
+     "cleared": 14514,
+     "runs_over_target": 2
+    },
+    "0.01": {
+     "certified": 7,
+     "runs": 10,
+     "automation": 0.32510353615801213,
+     "fcr": 0.004424597268355783,
+     "recall": 0.3319950158311145,
+     "false_clear": 65,
+     "cleared": 10205,
+     "runs_over_target": 1
+    },
+    "0.005": {
+     "certified": 9,
+     "runs": 10,
+     "automation": 0.383051927365403,
+     "fcr": 0.0024513714059832435,
+     "recall": 0.39264543215045994,
+     "false_clear": 34,
+     "cleared": 12024,
+     "runs_over_target": 1
+    },
+    "0.001": {
+     "certified": 0,
+     "runs": 10,
+     "automation": 0.0,
+     "fcr": 0.0,
+     "recall": 0.0,
+     "false_clear": 0,
+     "cleared": 0,
+     "runs_over_target": 0
+    }
+   }
+  },
+  "opensanctions": {
+   "licence": "CC BY-NC 4.0 (non-commercial)",
+   "source": "OpenSanctions matcher training pairs (pairs-20251209)",
+   "url": "https://www.opensanctions.org/docs/opensource/pairs/",
+   "ceiling": {
+    "blocking_recall": 1.0,
+    "top1_on_matchable": 1.0,
+    "unmatched_share": 0.1923721210959271
+   },
+   "test_rows_per_run": 24235,
+   "exact_key": {
+    "automation": 0.3442199248309333,
+    "false_clear": 1597,
+    "fcr": 0.019143767574610733
+   },
+   "per_dataset": {
+    "0.05": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.8469222060736875,
+     "fcr": 0.048375967476313536,
+     "recall": 0.9979126823755197,
+     "false_clear": 9920,
+     "cleared": 205118,
+     "runs_over_target": 3
+    },
+    "0.02": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.8176785027265506,
+     "fcr": 0.01904990059432899,
+     "recall": 0.9931433114856777,
+     "false_clear": 3777,
+     "cleared": 198042,
+     "runs_over_target": 3
+    },
+    "0.01": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.8023736918668112,
+     "fcr": 0.009117606251943824,
+     "recall": 0.9844342160545635,
+     "false_clear": 1775,
+     "cleared": 194337,
+     "runs_over_target": 2
+    },
+    "0.005": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.7829946377339925,
+     "fcr": 0.004256153054695321,
+     "recall": 0.9653590065233443,
+     "false_clear": 808,
+     "cleared": 189632,
+     "runs_over_target": 3
+    },
+    "0.001": {
+     "certified": 4,
+     "runs": 10,
+     "automation": 0.1631093758721544,
+     "fcr": 0.00022469370668482883,
+     "recall": 0.2015070258117544,
+     "false_clear": 30,
+     "cleared": 38667,
+     "runs_over_target": 1
+    }
+   },
+   "pooled": {
+    "0.05": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.8458633660211948,
+     "fcr": 0.04714455334716145,
+     "recall": 0.9979606882080899,
+     "false_clear": 9666,
+     "cleared": 204875,
+     "runs_over_target": 2
+    },
+    "0.02": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.8159815952840377,
+     "fcr": 0.01767825934131112,
+     "recall": 0.9924728896111313,
+     "false_clear": 3499,
+     "cleared": 197633,
+     "runs_over_target": 1
+    },
+    "0.01": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.802731739705799,
+     "fcr": 0.0094185086355247,
+     "recall": 0.9845720515034078,
+     "false_clear": 1834,
+     "cleared": 194423,
+     "runs_over_target": 5
+    },
+    "0.005": {
+     "certified": 10,
+     "runs": 10,
+     "automation": 0.7832950120108182,
+     "fcr": 0.0043834417882435885,
+     "recall": 0.9656084714851738,
+     "false_clear": 833,
+     "cleared": 189705,
+     "runs_over_target": 2
+    },
+    "0.001": {
+     "certified": 6,
+     "runs": 10,
+     "automation": 0.19237781145591934,
+     "fcr": 0.00031600949756546557,
+     "recall": 0.23804184099208642,
+     "false_clear": 40,
+     "cleared": 45981,
+     "runs_over_target": 2
+    }
+   }
+  }
+ }
+}

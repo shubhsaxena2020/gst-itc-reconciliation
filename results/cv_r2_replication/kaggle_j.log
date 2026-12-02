@@ -1,0 +1,58 @@
+[{"stream_name":"stdout","time":1.178869575,"data":"installing: ['rapidfuzz']\n"}
+,{"stream_name":"stdout","time":17.519604673,"data":"sklearn 1.6.1 lightgbm 4.6.0\n"}
+,{"stream_name":"stdout","time":428.629989012,"data":"seed 60: cv auto@0.1% (cap) base 0.847 sup 0.845 inv 0.847 amt 0.849 tim 0.850 all 0.850 all_ext 0.848 (409.2s)\n"}
+,{"stream_name":"stdout","time":455.453428473,"data":"seed 61: cv auto@0.1% (cap) base 0.823 sup 0.831 inv 0.837 amt 0.837 tim 0.821 all 0.830 all_ext 0.839 (436.0s)\n"}
+,{"stream_name":"stdout","time":493.009949477,"data":"seed 63: cv auto@0.1% (cap) base 0.834 sup 0.806 inv 0.827 amt 0.829 tim 0.822 all 0.847 all_ext 0.841 (473.5s)\n"}
+,{"stream_name":"stdout","time":506.692387557,"data":"seed 62: cv auto@0.1% (cap) base 0.851 sup 0.841 inv 0.851 amt 0.851 tim 0.852 all 0.845 all_ext 0.853 (487.2s)\n"}
+,{"stream_name":"stdout","time":900.395003067,"data":"seed 64: cv auto@0.1% (cap) base 0.853 sup 0.855 inv 0.855 amt 0.853 tim 0.855 all 0.856 all_ext 0.857 (471.7s)\n"}
+,{"stream_name":"stdout","time":910.311974582,"data":"seed 65: cv auto@0.1% (cap) base 0.851 sup 0.849 inv 0.852 amt 0.851 tim 0.850 all 0.851 all_ext 0.850 (454.8s)\n"}
+,{"stream_name":"stdout","time":947.010299415,"data":"seed 66: cv auto@0.1% (cap) base 0.852 sup 0.852 inv 0.860 amt 0.858 tim 0.860 all 0.859 all_ext 0.857 (454.0s)\n"}
+,{"stream_name":"stdout","time":963.804299046,"data":"seed 67: cv auto@0.1% (cap) base 0.857 sup 0.857 inv 0.857 amt 0.854 tim 0.859 all 0.858 all_ext 0.859 (457.1s)\n"}
+,{"stream_name":"stdout","time":1349.177673215,"data":"seed 69: cv auto@0.1% (cap) base 0.848 sup 0.848 inv 0.852 amt 0.848 tim 0.847 all 0.851 all_ext 0.850 (438.8s)\n"}
+,{"stream_name":"stdout","time":1401.489996276,"data":"seed 68: cv auto@0.1% (cap) base 0.847 sup 0.842 inv 0.853 amt 0.851 tim 0.852 all 0.852 all_ext 0.851 (501.1s)\n"}
+,{"stream_name":"stdout","time":1432.642367226,"data":"seed 70: cv auto@0.1% (cap) base 0.818 sup 0.814 inv 0.839 amt 0.839 tim 0.828 all 0.848 all_ext 0.839 (485.6s)\n"}
+,{"stream_name":"stdout","time":1474.487728825,"data":"seed 71: cv auto@0.1% (cap) base 0.856 sup 0.851 inv 0.851 amt 0.856 tim 0.860 all 0.850 all_ext 0.853 (510.6s)\n"}
+,{"stream_name":"stdout","time":1837.524014613,"data":"seed 72: cv auto@0.1% (cap) base 0.843 sup 0.835 inv 0.843 amt 0.847 tim 0.849 all 0.849 all_ext 0.847 (488.3s)\n"}
+,{"stream_name":"stdout","time":1858.805485201,"data":"seed 73: cv auto@0.1% (cap) base 0.859 sup 0.859 inv 0.860 amt 0.860 tim 0.860 all 0.858 all_ext 0.860 (457.3s)\n"}
+,{"stream_name":"stdout","time":1908.647590993,"data":"seed 74: cv auto@0.1% (cap) base 0.846 sup 0.841 inv 0.835 amt 0.841 tim 0.844 all 0.840 all_ext 0.834 (476.0s)\n"}
+,{"stream_name":"stdout","time":1955.873579814,"data":"seed 75: cv auto@0.1% (cap) base 0.836 sup 0.853 inv 0.837 amt 0.849 tim 0.847 all 0.848 all_ext 0.848 (481.3s)\n"}
+,{"stream_name":"stdout","time":2279.70020137,"data":"seed 76: cv auto@0.1% (cap) base 0.844 sup 0.844 inv 0.850 amt 0.847 tim 0.851 all 0.850 all_ext 0.848 (442.1s)\n"}
+,{"stream_name":"stdout","time":2327.198631526,"data":"seed 77: cv auto@0.1% (cap) base 0.853 sup 0.846 inv 0.852 amt 0.851 tim 0.854 all 0.849 all_ext 0.849 (468.4s)\n"}
+,{"stream_name":"stdout","time":2359.544153271,"data":"seed 78: cv auto@0.1% (cap) base 0.853 sup 0.853 inv 0.854 amt 0.853 tim 0.853 all 0.855 all_ext 0.853 (450.9s)\n"}
+,{"stream_name":"stdout","time":2360.288567205,"data":"seed 79: cv auto@0.1% (cap) base 0.827 sup 0.844 inv 0.834 amt 0.827 tim 0.842 all 0.844 all_ext 0.838 (404.4s)\n"}
+,{"stream_name":"stdout","time":2360.43846914,"data":"base_s15       @0.001:  81.45% (fcr 0.055%, over 15.0%, diff +0.00, d +0.00, 0/0)  @0.01:  86.27% (fcr 0.224%, over  0.0%, diff +0.00, d +0.00, 0/0)\n"}
+,{"stream_name":"stdout","time":2360.438513488,"data":"base_cap       @0.001:  84.50% (fcr 0.058%, over 15.0%, diff +0.00, d +0.00, 0/0)  @0.01:  86.27% (fcr 0.224%, over  0.0%, diff +0.00, d +0.00, 0/0)\n"}
+,{"stream_name":"stdout","time":2360.438540729,"data":"base_s15_c20   @0.001:  80.06% (fcr 0.052%, over 13.5%, diff +0.00, d +0.00, 0/0)  @0.01:  86.27% (fcr 0.224%, over  0.0%, diff +0.00, d +0.00, 0/0)\n"}
+,{"stream_name":"stdout","time":2360.438544699,"data":"base_cap_c20   @0.001:  83.84% (fcr 0.052%, over 12.0%, diff +0.00, d +0.00, 0/0)  @0.01:  86.27% (fcr 0.224%, over  0.0%, diff +0.00, d +0.00, 0/0)\n"}
+,{"stream_name":"stdout","time":2360.438548635,"data":"sup_s15        @0.001:  82.63% (fcr 0.054%, over  9.0%, diff +1.18, d +0.20, 9/11)  @0.01:  86.27% (fcr 0.229%, over  0.0%, diff -0.00, d -0.05, 10/10)\n"}
+,{"stream_name":"stdout","time":2360.438552473,"data":"sup_cap        @0.001:  84.34% (fcr 0.056%, over 11.0%, diff -0.16, d -0.17, 7/13)  @0.01:  86.27% (fcr 0.229%, over  0.0%, diff -0.00, d -0.05, 10/10)\n"}
+,{"stream_name":"stdout","time":2360.438555662,"data":"sup_s15_c20    @0.001:  82.70% (fcr 0.052%, over 11.5%, diff +2.64, d +0.32, 12/8)  @0.01:  86.27% (fcr 0.229%, over  0.0%, diff -0.00, d -0.05, 10/10)\n"}
+,{"stream_name":"stdout","time":2360.438559148,"data":"sup_cap_c20    @0.001:  83.75% (fcr 0.053%, over 11.0%, diff -0.10, d -0.07, 10/10)  @0.01:  86.27% (fcr 0.229%, over  0.0%, diff -0.00, d -0.05, 10/10)\n"}
+,{"stream_name":"stdout","time":2360.438562566,"data":"inv_s15        @0.001:  83.02% (fcr 0.054%, over  8.5%, diff +1.57, d +0.21, 12/8)  @0.01:  86.26% (fcr 0.208%, over  0.0%, diff -0.01, d -0.42, 8/12)\n"}
+,{"stream_name":"stdout","time":2360.438565748,"data":"inv_cap        @0.001:  84.72% (fcr 0.055%, over  9.5%, diff +0.22, d +0.32, 13/7)  @0.01:  86.26% (fcr 0.208%, over  0.0%, diff -0.01, d -0.42, 8/12)\n"}
+,{"stream_name":"stdout","time":2360.438568903,"data":"inv_s15_c20    @0.001:  83.24% (fcr 0.051%, over  9.5%, diff +3.19, d +0.39, 14/6)  @0.01:  86.26% (fcr 0.208%, over  0.0%, diff -0.01, d -0.42, 8/12)\n"}
+,{"stream_name":"stdout","time":2360.438572083,"data":"inv_cap_c20    @0.001:  84.31% (fcr 0.052%, over  9.0%, diff +0.47, d +0.39, 12/8)  @0.01:  86.26% (fcr 0.208%, over  0.0%, diff -0.01, d -0.42, 8/12)\n"}
+,{"stream_name":"stdout","time":2360.43857533,"data":"amt_s15        @0.001:  78.40% (fcr 0.050%, over 12.5%, diff -3.05, d -0.28, 10/10)  @0.01:  86.26% (fcr 0.210%, over  0.0%, diff -0.01, d -0.36, 8/12)\n"}
+,{"stream_name":"stdout","time":2360.438579815,"data":"amt_cap        @0.001:  84.76% (fcr 0.055%, over 13.0%, diff +0.26, d +0.41, 12/8)  @0.01:  86.26% (fcr 0.210%, over  0.0%, diff -0.01, d -0.36, 8/12)\n"}
+,{"stream_name":"stdout","time":2360.438583038,"data":"amt_s15_c20    @0.001:  77.42% (fcr 0.047%, over 11.5%, diff -2.64, d -0.22, 9/11)  @0.01:  86.26% (fcr 0.210%, over  0.0%, diff -0.01, d -0.36, 8/12)\n"}
+,{"stream_name":"stdout","time":2360.43858623,"data":"amt_cap_c20    @0.001:  84.21% (fcr 0.050%, over 11.5%, diff +0.37, d +0.30, 12/8)  @0.01:  86.26% (fcr 0.210%, over  0.0%, diff -0.01, d -0.36, 8/12)\n"}
+,{"stream_name":"stdout","time":2360.438589478,"data":"tim_s15        @0.001:  80.53% (fcr 0.052%, over 10.0%, diff -0.92, d -0.21, 13/7)  @0.01:  86.27% (fcr 0.196%, over  0.0%, diff -0.00, d -0.02, 9/11)\n"}
+,{"stream_name":"stdout","time":2360.438592646,"data":"tim_cap        @0.001:  84.78% (fcr 0.054%, over  9.5%, diff +0.28, d +0.49, 15/5)  @0.01:  86.27% (fcr 0.196%, over  0.0%, diff -0.00, d -0.02, 9/11)\n"}
+,{"stream_name":"stdout","time":2360.438595823,"data":"tim_s15_c20    @0.001:  81.31% (fcr 0.047%, over  8.0%, diff +1.25, d +0.17, 13/7)  @0.01:  86.27% (fcr 0.196%, over  0.0%, diff -0.00, d -0.02, 9/11)\n"}
+,{"stream_name":"stdout","time":2360.43859898,"data":"tim_cap_c20    @0.001:  84.17% (fcr 0.049%, over  8.0%, diff +0.33, d +0.43, 14/6)  @0.01:  86.27% (fcr 0.196%, over  0.0%, diff -0.00, d -0.02, 9/11)\n"}
+,{"stream_name":"stdout","time":2360.438605533,"data":"all_s15        @0.001:  79.42% (fcr 0.050%, over  9.5%, diff -2.03, d -0.22, 10/10)  @0.01:  86.27% (fcr 0.195%, over  0.0%, diff -0.00, d -0.10, 10/10)\n"}
+,{"stream_name":"stdout","time":2360.438608841,"data":"all_cap        @0.001:  84.95% (fcr 0.054%, over 10.0%, diff +0.45, d +0.53, 15/5)  @0.01:  86.27% (fcr 0.195%, over  0.0%, diff -0.00, d -0.10, 10/10)\n"}
+,{"stream_name":"stdout","time":2360.438612103,"data":"all_s15_c20    @0.001:  80.12% (fcr 0.047%, over  9.0%, diff +0.07, d +0.01, 12/8)  @0.01:  86.27% (fcr 0.195%, over  0.0%, diff -0.00, d -0.10, 10/10)\n"}
+,{"stream_name":"stdout","time":2360.43861522,"data":"all_cap_c20    @0.001:  84.37% (fcr 0.049%, over  8.5%, diff +0.53, d +0.33, 15/5)  @0.01:  86.27% (fcr 0.195%, over  0.0%, diff -0.00, d -0.10, 10/10)\n"}
+,{"stream_name":"stdout","time":2360.438618321,"data":"all_ext_s15    @0.001:  79.76% (fcr 0.053%, over  9.0%, diff -1.69, d -0.18, 12/8)  @0.01:  86.30% (fcr 0.222%, over  0.0%, diff +0.03, d +0.88, 17/3)\n"}
+,{"stream_name":"stdout","time":2360.438621502,"data":"all_ext_cap    @0.001:  84.88% (fcr 0.055%, over 10.5%, diff +0.38, d +0.52, 15/5)  @0.01:  86.30% (fcr 0.222%, over  0.0%, diff +0.03, d +0.88, 17/3)\n"}
+,{"stream_name":"stdout","time":2360.438624725,"data":"all_ext_s15_c20 @0.001:  79.99% (fcr 0.050%, over 11.0%, diff -0.07, d -0.01, 10/10)  @0.01:  86.30% (fcr 0.222%, over  0.0%, diff +0.03, d +0.88, 17/3)\n"}
+,{"stream_name":"stdout","time":2360.438628436,"data":"all_ext_cap_c20 @0.001:  84.56% (fcr 0.052%, over 11.0%, diff +0.72, d +0.53, 14/6)  @0.01:  86.30% (fcr 0.222%, over  0.0%, diff +0.03, d +0.88, 17/3)\n"}
+,{"stream_name":"stdout","time":2360.836890783,"data":"cv_explore_r2 exit 0\n"}
+,{"stream_name":"stderr","time":2364.738128339,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2364.73817127,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2365.136359321,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2365.136394261,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2366.180671062,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2367.76039194,"data":"[NbConvertApp] Writing 382547 bytes to __results__.html\n"}
+]

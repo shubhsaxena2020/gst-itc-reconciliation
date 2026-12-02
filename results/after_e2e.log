@@ -1,0 +1,41 @@
+== rescore: C:\Users\shubh\Projects\gst-itc-recon\.venv\Scripts\python.exe scripts/kaggle_e2e.py run --variant rescore
+Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/shubhsaxena2008/gst-itc-recon-e2e-rescore
+02:33:36 shubhsaxena2008/gst-itc-recon-e2e-rescore has status "KernelWorkerStatus.RUNNING"
+02:35:39 shubhsaxena2008/gst-itc-recon-e2e-rescore has status "KernelWorkerStatus.RUNNING"
+02:37:42 shubhsaxena2008/gst-itc-recon-e2e-rescore has status "KernelWorkerStatus.RUNNING"
+02:39:45 shubhsaxena2008/gst-itc-recon-e2e-rescore has status "KernelWorkerStatus.RUNNING"
+02:41:49 shubhsaxena2008/gst-itc-recon-e2e-rescore has status "KernelWorkerStatus.RUNNING"
+02:43:53 shubhsaxena2008/gst-itc-recon-e2e-rescore has status "KernelWorkerStatus.RUNNING"
+02:45:57 shubhsaxena2008/gst-itc-recon-e2e-rescore has status "KernelWorkerStatus.RUNNING"
+02:48:00 shubhsaxena2008/gst-itc-recon-e2e-rescore has status "KernelWorkerStatus.RUNNING"
+02:50:05 shubhsaxena2008/gst-itc-recon-e2e-rescore has status "KernelWorkerStatus.RUNNING"
+02:52:09 shubhsaxena2008/gst-itc-recon-e2e-rescore has status "KernelWorkerStatus.RUNNING"
+02:54:13 shubhsaxena2008/gst-itc-recon-e2e-rescore has status "KernelWorkerStatus.RUNNING"
+02:56:17 shubhsaxena2008/gst-itc-recon-e2e-rescore has status "KernelWorkerStatus.RUNNING"
+02:58:21 shubhsaxena2008/gst-itc-recon-e2e-rescore has status "KernelWorkerStatus.RUNNING"
+03:00:28 shubhsaxena2008/gst-itc-recon-e2e-rescore has status "KernelWorkerStatus.RUNNING"
+03:02:32 shubhsaxena2008/gst-itc-recon-e2e-rescore has status "KernelWorkerStatus.COMPLETE"
+pulled into C:\Users\shubh\Projects\gst-itc-recon\results\e2e_rescore and models/
+== pins: uv pip install --python C:\Users\shubh\Projects\gst-itc-recon\.venv-model\Scripts\python.exe -r models/requirements-model.txt
+Using Python 3.13.14 environment at: .venv-model
+Checked 6 packages in 17ms
+== verify: C:\Users\shubh\Projects\gst-itc-recon\.venv-model\Scripts\python.exe scripts/verify_model.py
+Traceback (most recent call last):
+  File "C:\Users\shubh\Projects\gst-itc-recon\scripts\verify_model.py", line 50, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\shubh\Projects\gst-itc-recon\scripts\verify_model.py", line 45, in main
+    print(json.dumps(r, indent=1))
+          ~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\json\__init__.py", line 242, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Program Files\Python313\Lib\json\encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Program Files\Python313\Lib\json\encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Program Files\Python313\Lib\json\encoder.py", line 182, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type bool is not JSON serializable
+step 'verify' failed (exit 1); fix it and resume with --from verify

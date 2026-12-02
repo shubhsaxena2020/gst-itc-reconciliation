@@ -1,0 +1,275 @@
+{
+ "seed": 57,
+ "cfg": {
+  "trials": 12,
+  "folds": 3,
+  "n_tr": 50,
+  "n_ca": 20,
+  "n_te": 20,
+  "n_gr": 10,
+  "noise": "high",
+  "base": 7000000,
+  "disc_scale": 1.0
+ },
+ "families": {
+  "lgbm": {
+   "params": {
+    "n_estimators": 324,
+    "learning_rate": 0.05873457087233876,
+    "num_leaves": 13,
+    "min_child_samples": 94,
+    "reg_lambda": 0.004405014855521613
+   },
+   "cv_logloss": 0.0031823851002099526,
+   "trials": [
+    {
+     "params": {
+      "n_estimators": 143,
+      "learning_rate": 0.034002206081400296,
+      "num_leaves": 31,
+      "min_child_samples": 38,
+      "reg_lambda": 0.18357923807986784
+     },
+     "value": 0.004173813153598357
+    },
+    {
+     "params": {
+      "n_estimators": 373,
+      "learning_rate": 0.128271282945929,
+      "num_leaves": 60,
+      "min_child_samples": 57,
+      "reg_lambda": 0.049974567650257186
+     },
+     "value": 0.006279966387425733
+    },
+    {
+     "params": {
+      "n_estimators": 135,
+      "learning_rate": 0.15832840833050613,
+      "num_leaves": 31,
+      "min_child_samples": 62,
+      "reg_lambda": 0.007188100548990541
+     },
+     "value": 0.0039670165609468865
+    },
+    {
+     "params": {
+      "n_estimators": 324,
+      "learning_rate": 0.05873457087233876,
+      "num_leaves": 13,
+      "min_child_samples": 94,
+      "reg_lambda": 0.004405014855521613
+     },
+     "value": 0.0031823851002099526
+    },
+    {
+     "params": {
+      "n_estimators": 538,
+      "learning_rate": 0.022552259103981214,
+      "num_leaves": 64,
+      "min_child_samples": 19,
+      "reg_lambda": 0.04054706388676992
+     },
+     "value": 0.00403964116238861
+    },
+    {
+     "params": {
+      "n_estimators": 135,
+      "learning_rate": 0.020903693714382922,
+      "num_leaves": 49,
+      "min_child_samples": 13,
+      "reg_lambda": 0.0011874139453844246
+     },
+     "value": 0.010211675682951308
+    },
+    {
+     "params": {
+      "n_estimators": 141,
+      "learning_rate": 0.03818867141537312,
+      "num_leaves": 32,
+      "min_child_samples": 11,
+      "reg_lambda": 0.0702540858776055
+     },
+     "value": 0.0037706440802344966
+    },
+    {
+     "params": {
+      "n_estimators": 435,
+      "learning_rate": 0.0942049800347459,
+      "num_leaves": 53,
+      "min_child_samples": 17,
+      "reg_lambda": 3.7974823757556773
+     },
+     "value": 0.004140973862939835
+    },
+    {
+     "params": {
+      "n_estimators": 494,
+      "learning_rate": 0.09226863724242607,
+      "num_leaves": 56,
+      "min_child_samples": 59,
+      "reg_lambda": 0.0061643264661818764
+     },
+     "value": 0.006732351658771281
+    },
+    {
+     "params": {
+      "n_estimators": 369,
+      "learning_rate": 0.06431614213264157,
+      "num_leaves": 23,
+      "min_child_samples": 70,
+      "reg_lambda": 0.8422273382726114
+     },
+     "value": 0.0034305987985831735
+    },
+    {
+     "params": {
+      "n_estimators": 258,
+      "learning_rate": 0.020951469645225634,
+      "num_leaves": 16,
+      "min_child_samples": 69,
+      "reg_lambda": 0.0016532207138065624
+     },
+     "value": 0.0038440712821914314
+    },
+    {
+     "params": {
+      "n_estimators": 342,
+      "learning_rate": 0.04846823938876734,
+      "num_leaves": 21,
+      "min_child_samples": 81,
+      "reg_lambda": 0.023092952017558416
+     },
+     "value": 0.0033263045719921403
+    }
+   ],
+   "test": {
+    "calibration": "platt",
+    "calibration_cv_logloss": {
+     "platt": 0.0069416008966453994,
+     "isotonic": 0.007597144123730933
+    },
+    "cv_auto": {
+     "0.001": {
+      "automation": 0.8521480239722464,
+      "fcr": 0.0005252171161750374
+     },
+     "0.01": {
+      "automation": 0.8600117533148726,
+      "fcr": 0.0020130726575631683
+     }
+    },
+    "alphas": {
+     "0.01": {
+      "threshold": 0.6379454755375896,
+      "certified": true,
+      "automation": 0.8671799807507219,
+      "fcr": 0.001997780244173141,
+      "recall": 0.998445480790584,
+      "value_fcr": 0.001540588677815749,
+      "cleared": 9010,
+      "false_clear": 18
+     },
+     "0.005": {
+      "threshold": 0.6379454755375896,
+      "certified": true,
+      "automation": 0.8671799807507219,
+      "fcr": 0.001997780244173141,
+      "recall": 0.998445480790584,
+      "value_fcr": 0.001540588677815749,
+      "cleared": 9010,
+      "false_clear": 18
+     },
+     "0.001": {
+      "threshold": 0.9892685654136075,
+      "certified": true,
+      "automation": 0.8504331087584216,
+      "fcr": 0.00022634676324128565,
+      "recall": 0.9809016211414613,
+      "value_fcr": 0.0003044719837575712,
+      "cleared": 8836,
+      "false_clear": 2
+     }
+    }
+   },
+   "cv_auto": {
+    "0.001": {
+     "automation": 0.8521480239722464,
+     "fcr": 0.0005252171161750374
+    },
+    "0.01": {
+     "automation": 0.8600117533148726,
+     "fcr": 0.0020130726575631683
+    }
+   }
+  }
+ },
+ "current_hgb": {
+  "params": {
+   "learning_rate": 0.06,
+   "max_leaf_nodes": 31,
+   "l2_regularization": 1.0,
+   "min_samples_leaf": 20
+  },
+  "test": {
+   "calibration": "platt",
+   "calibration_cv_logloss": {
+    "platt": 0.008348827007960597,
+    "isotonic": 0.01037849013997229
+   },
+   "cv_auto": {
+    "0.001": {
+     "automation": 0.843031911396603,
+     "fcr": 0.000557964870719525
+    },
+    "0.01": {
+     "automation": 0.8601841480593949,
+     "fcr": 0.002364672254272379
+    }
+   },
+   "alphas": {
+    "0.01": {
+     "threshold": 0.6202438797937817,
+     "certified": true,
+     "automation": 0.8671799807507219,
+     "fcr": 0.002108768035516093,
+     "recall": 0.9983344437041972,
+     "value_fcr": 0.0010651992260526833,
+     "cleared": 9010,
+     "false_clear": 19
+    },
+    "0.005": {
+     "threshold": 0.6202438797937817,
+     "certified": true,
+     "automation": 0.8671799807507219,
+     "fcr": 0.002108768035516093,
+     "recall": 0.9983344437041972,
+     "value_fcr": 0.0010651992260526833,
+     "cleared": 9010,
+     "false_clear": 19
+    },
+    "0.001": {
+     "threshold": 0.9925713369314915,
+     "certified": true,
+     "automation": 0.8459095283926853,
+     "fcr": 0.0003413357606098532,
+     "recall": 0.9755718409948922,
+     "value_fcr": 0.00031585936145366457,
+     "cleared": 8789,
+     "false_clear": 3
+    }
+   }
+  },
+  "cv_auto": {
+   "0.001": {
+    "automation": 0.843031911396603,
+    "fcr": 0.000557964870719525
+   },
+   "0.01": {
+    "automation": 0.8601841480593949,
+    "fcr": 0.002364672254272379
+   }
+  }
+ },
+ "seconds": 751.3
+}

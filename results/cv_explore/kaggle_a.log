@@ -1,0 +1,38 @@
+[{"stream_name":"stdout","time":1.168930577,"data":"installing: ['rapidfuzz']\n"}
+,{"stream_name":"stdout","time":16.467052008,"data":"sklearn 1.6.1 lightgbm 4.6.0\n"}
+,{"stream_name":"stdout","time":293.004182976,"data":"seed 1: cv auto@0.1% base 0.836 strat 0.743 margin 0.842 lgbm 0.494 ens 0.836 mono 0.787 inter 0.556 ext 0.849 (274.7s)\n"}
+,{"stream_name":"stdout","time":293.883079613,"data":"seed 3: cv auto@0.1% base 0.853 strat 0.777 margin 0.840 lgbm 0.857 ens 0.854 mono 0.847 inter 0.851 ext 0.854 (275.6s)\n"}
+,{"stream_name":"stdout","time":308.397348677,"data":"seed 0: cv auto@0.1% base 0.823 strat 0.722 margin 0.837 lgbm 0.827 ens 0.852 mono 0.826 inter 0.839 ext 0.848 (290.1s)\n"}
+,{"stream_name":"stdout","time":312.655241103,"data":"seed 2: cv auto@0.1% base 0.766 strat 0.782 margin 0.753 lgbm 0.852 ens 0.852 mono 0.848 inter 0.851 ext 0.852 (294.3s)\n"}
+,{"stream_name":"stdout","time":569.583974487,"data":"seed 4: cv auto@0.1% base 0.846 strat 0.776 margin 0.832 lgbm 0.847 ens 0.847 mono 0.837 inter 0.846 ext 0.842 (276.5s)\n"}
+,{"stream_name":"stdout","time":570.606783714,"data":"seed 5: cv auto@0.1% base 0.827 strat 0.742 margin 0.832 lgbm 0.835 ens 0.833 mono 0.823 inter 0.833 ext 0.837 (276.7s)\n"}
+,{"stream_name":"stdout","time":597.63356005,"data":"seed 7: cv auto@0.1% base 0.823 strat 0.744 margin 0.845 lgbm 0.857 ens 0.855 mono 0.848 inter 0.855 ext 0.851 (284.9s)\n"}
+,{"stream_name":"stdout","time":606.985892901,"data":"seed 6: cv auto@0.1% base 0.854 strat 0.783 margin 0.841 lgbm 0.853 ens 0.854 mono 0.842 inter 0.850 ext 0.850 (298.6s)\n"}
+,{"stream_name":"stdout","time":834.500506609,"data":"seed 9: cv auto@0.1% base 0.842 strat 0.734 margin 0.838 lgbm 0.849 ens 0.848 mono 0.753 inter 0.847 ext 0.757 (263.9s)\n"}
+,{"stream_name":"stdout","time":867.839671411,"data":"seed 11: cv auto@0.1% base 0.831 strat 0.703 margin 0.847 lgbm 0.858 ens 0.856 mono 0.833 inter 0.841 ext 0.846 (260.8s)\n"}
+,{"stream_name":"stdout","time":873.586604751,"data":"seed 8: cv auto@0.1% base 0.692 strat 0.390 margin 0.842 lgbm 0.423 ens 0.423 mono 0.836 inter 0.845 ext 0.765 (304.0s)\n"}
+,{"stream_name":"stdout","time":902.217393354,"data":"seed 10: cv auto@0.1% base 0.849 strat 0.773 margin 0.835 lgbm 0.848 ens 0.848 mono 0.843 inter 0.848 ext 0.849 (304.5s)\n"}
+,{"stream_name":"stdout","time":1125.061142634,"data":"seed 14: cv auto@0.1% base 0.753 strat 0.546 margin 0.843 lgbm 0.855 ens 0.855 mono 0.844 inter 0.851 ext 0.853 (251.4s)\n"}
+,{"stream_name":"stdout","time":1128.150569112,"data":"seed 12: cv auto@0.1% base 0.842 strat 0.764 margin 0.841 lgbm 0.854 ens 0.850 mono 0.844 inter 0.851 ext 0.853 (293.6s)\n"}
+,{"stream_name":"stdout","time":1128.905273403,"data":"seed 13: cv auto@0.1% base 0.798 strat 0.466 margin 0.835 lgbm 0.840 ens 0.841 mono 0.824 inter 0.841 ext 0.758 (261.0s)\n"}
+,{"stream_name":"stdout","time":1191.28721257,"data":"seed 15: cv auto@0.1% base 0.680 strat 0.766 margin 0.668 lgbm 0.850 ens 0.850 mono 0.845 inter 0.675 ext 0.849 (289.0s)\n"}
+,{"stream_name":"stdout","time":1413.827264452,"data":"seed 18: cv auto@0.1% base 0.847 strat 0.773 margin 0.838 lgbm 0.845 ens 0.848 mono 0.840 inter 0.845 ext 0.846 (284.9s)\n"}
+,{"stream_name":"stdout","time":1430.017753962,"data":"seed 16: cv auto@0.1% base 0.853 strat 0.783 margin 0.841 lgbm 0.850 ens 0.853 mono 0.847 inter 0.852 ext 0.853 (304.9s)\n"}
+,{"stream_name":"stdout","time":1430.345637218,"data":"seed 17: cv auto@0.1% base 0.760 strat 0.774 margin 0.743 lgbm 0.849 ens 0.762 mono 0.759 inter 0.845 ext 0.759 (302.2s)\n"}
+,{"stream_name":"stdout","time":1450.780418579,"data":"seed 19: cv auto@0.1% base 0.854 strat 0.781 margin 0.842 lgbm 0.855 ens 0.855 mono 0.848 inter 0.855 ext 0.766 (259.5s)\n"}
+,{"stream_name":"stdout","time":1450.897807952,"data":"base    @0.001: 81.14% (fcr 0.050%, diff +0.00, d +0.00, p None)  @0.01: 86.18% (fcr 0.237%, diff +0.00, d +0.00, p None)\n"}
+,{"stream_name":"stdout","time":1450.897864458,"data":"strat   @0.001: 71.61% (fcr 0.042%, diff -9.53, d -1.00, p 0.9998666720850067)  @0.01: 86.16% (fcr 0.235%, diff -0.01, d -3.51, p 0.9999999999987402)\n"}
+,{"stream_name":"stdout","time":1450.897871785,"data":"margin  @0.001: 82.17% (fcr 0.051%, diff +1.03, d +0.25, p 0.13967545031011136)  @0.01: 86.18% (fcr 0.237%, diff +0.00, d +0.00, p None)\n"}
+,{"stream_name":"stdout","time":1450.89787858,"data":"lgbm    @0.001: 81.00% (fcr 0.053%, diff -0.14, d -0.01, p 0.521575526357453)  @0.01: 86.19% (fcr 0.225%, diff +0.01, d +0.52, p 0.016124381542155907)\n"}
+,{"stream_name":"stdout","time":1450.897888233,"data":"ens     @0.001: 82.36% (fcr 0.053%, diff +1.22, d +0.15, p 0.2513929680505125)  @0.01: 86.19% (fcr 0.228%, diff +0.01, d +1.14, p 3.124832076038506e-05)\n"}
+,{"stream_name":"stdout","time":1450.897891675,"data":"mono    @0.001: 82.87% (fcr 0.056%, diff +1.73, d +0.29, p 0.1073743369516917)  @0.01: 86.21% (fcr 0.300%, diff +0.03, d +1.23, p 1.2577189520831706e-05)\n"}
+,{"stream_name":"stdout","time":1450.897894579,"data":"inter   @0.001: 82.38% (fcr 0.051%, diff +1.24, d +0.15, p 0.2520890732663451)  @0.01: 86.19% (fcr 0.237%, diff +0.01, d +0.33, p 0.07631976239083539)\n"}
+,{"stream_name":"stdout","time":1450.897897471,"data":"ext     @0.001: 82.69% (fcr 0.052%, diff +1.55, d +0.27, p 0.12454442474408484)  @0.01: 86.22% (fcr 0.260%, diff +0.04, d +1.79, p 8.05638671650992e-08)\n"}
+,{"stream_name":"stdout","time":1451.342575452,"data":"cv_explore exit 0\n"}
+,{"stream_name":"stderr","time":1454.921430381,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1454.921467621,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1455.25157806,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1455.251613292,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1456.22519577,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1457.59026851,"data":"[NbConvertApp] Writing 371730 bytes to __results__.html\n"}
+]

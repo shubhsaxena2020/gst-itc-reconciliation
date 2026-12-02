@@ -1,0 +1,49 @@
+{
+ "seed": 6,
+ "small": false,
+ "model": {
+  "0.01": {
+   "certified": true,
+   "automation": 0.8664394855446851,
+   "fcr": 0.0030449124587668104
+  },
+  "0.005": {
+   "certified": true,
+   "automation": 0.8664394855446851,
+   "fcr": 0.0030449124587668104
+  },
+  "0.001": {
+   "certified": true,
+   "automation": 0.6278993074639991,
+   "fcr": 0.00035014005602240897
+  }
+ },
+ "hybrid": {
+  "0.01": {
+   "certified": true,
+   "automation": 0.8663295591953392,
+   "fcr": 0.003933510975764497,
+   "model_added": 4861
+  },
+  "0.005": {
+   "certified": true,
+   "automation": 0.8663295591953392,
+   "fcr": 0.003933510975764497,
+   "model_added": 4861
+  },
+  "0.001": {
+   "certified": false,
+   "automation": 0.0,
+   "fcr": 0.0,
+   "model_added": 0
+  }
+ },
+ "rule": {
+  "automation": 0.3319775750247334,
+  "fcr": 0.003642384105960265,
+  "cleared": 3020,
+  "false_clear": 11
+ },
+ "entries": 9097,
+ "seconds": 65.9
+}

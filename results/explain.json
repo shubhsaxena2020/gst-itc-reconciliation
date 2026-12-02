@@ -1,0 +1,19 @@
+{
+ "train_seconds": 9.84,
+ "seconds_per_case": {
+  "mean": 1.032867395877838,
+  "max": 1.958266258239746
+ },
+ "rows_per_case": {
+  "mean": 413.2,
+  "max": 656
+ },
+ "base_logloss": 0.004910486676993285,
+ "group_importance_logloss_increase": {
+  "Amount, tax and rate agreement": 0.5195799476443951,
+  "Neighbourhood (competition between candidates)": 0.21147204452607002,
+  "Document type and date": 0.06387742799153645,
+  "Invoice-number agreement and similarity": 0.0036207941021175025,
+  "GSTIN / PAN agreement and checksum repair": 2.4170523274955635e-06
+ }
+}
